@@ -1,4 +1,4 @@
-# PS5 — última varredura: 2026-11-28 17:00 (hora de Brasília)
+# PS5 — última varredura: 2026-11-28 17:10 (hora de Brasília)
 
 **Mais barato agora:** PS5 Digital por R$ 3.881 na Magazine Luiza · postado há 22h
 
@@ -15,7 +15,7 @@ Telegram: sem mensagem nesta varredura
 ## Cupons para testar no carrinho (não confirmados para console)
 
 - KaBuM!: `PS100` (Garanta R$ 100 OFF em Fontes de Alimentação com cupom KaBuM!) → PS5 Digital de R$ 4.370,07 por ~R$ 4.270,07
-- Amazon: `INFLUPRIME` (Garanta R$150 OFF em todo o site com cupom #Amazon) → PS5 Digital de R$ 4.399,90 por ~R$ 4.249,90
+- Amazon: `INFLUPRIME` (Garanta R$150 OFF em todo o site com cupom #Amazon) → PS5 Digital de R$ 4.461,03 por ~R$ 4.311,03
 - Magazine Luiza: `INFLU150BLACK` (Cupom de desconto Magalu: R$ 150 OFF em todo o site) → PS5 Digital de R$ 4.500,29 por ~R$ 4.350,29; `INFLU100` (Cupom de desconto Magazine Luiza: R$100 OFF em todo o site) → PS5 Digital de R$ 4.500,29 por ~R$ 4.400,29; `PROMOBIT100` (Cupom de desconto Magazine Luiza: R$ 100 OFF em todo o site) → PS5 Digital de R$ 4.500,29 por ~R$ 4.400,29
 - Americanas: `PROMOBIT` (Cupom de desconto Americanas: R$ 250 OFF em todo o site) → PS5 Digital de R$ 4.654,05 por ~R$ 4.404,05
 - Mercado Livre: `WEUYRUE` (R$120 OFF em compras acima de R$799 Cupom: «WEUYRUE»); `PLSPQEWMAD` (R$60 OFF em compras acima de R$399 Cupom: «PLSPQEWMAD»)
@@ -33,18 +33,18 @@ Telegram: sem mensagem nesta varredura
 
 ## Fontes
 
-- KaBuM!: ok, 37 itens · barrada em 1 de 103 buscas hoje
-- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 83 de 103 buscas hoje
+- KaBuM!: ok, 37 itens · barrada em 1 de 104 buscas hoje
+- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 84 de 104 buscas hoje
 - Americanas: ok, 13 itens
 - Fast Shop: ok, 6 itens
-- Webcontinental: ok, 49 itens
+- Webcontinental: ok, 50 itens
 - Bemol: ok, 3 itens
-- Zoom: ok, 26 itens · barrada em 1 de 103 buscas hoje
+- Zoom: ok, 28 itens · barrada em 1 de 104 buscas hoje
 - Promobit: ok, 11 itens
 - Gatry: ok, 1 itens (40 ofertas no feed)
 - Telegram: ok, 127 itens (23 de 23 canais)
 - Leilões: ok, 1 itens (3 de 3 sites)
 
-Descartados: 177 não é console PS5, 3 preço fora da faixa de PS5 com leitor de disco
+Descartados: 178 não é console PS5, 3 preço fora da faixa de PS5 com leitor de disco
 
 Painel: https://hugovfa2017.github.io/passagens-monitor/ps5/
