@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-11-28 18:24",
+  "quando": "2026-11-28 19:28",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,13 +37,13 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 282,
+    "voos": 317,
     "conferidos": 11,
     "ofertas": 11,
     "bloqueio": null,
     "listas": {
-     "vazias": 1,
-     "repetidas": 2,
+     "vazias": 0,
+     "repetidas": 3,
      "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | São Paulo GRU CGH · Campinas VCP | Recife REC | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
     },
     "diretos": {
@@ -51,7 +51,7 @@
      "lidas": 11
     },
     "sem_preco": {},
-    "seg": 80
+    "seg": 63
    },
    "MaxMilhas": {
     "buscas": 8,
@@ -65,12 +65,11 @@
     "buscas": 8,
     "com_voo": 8
    },
-   "123milhas": {
-    "buscas": 4,
-    "com_voo": 0,
-    "pulado": true
-   },
    "Viaza": {
+    "buscas": 8,
+    "com_voo": 8
+   },
+   "123milhas": {
     "buscas": 4,
     "com_voo": 0,
     "pulado": true
@@ -81,9 +80,8 @@
    "voos": 0
   },
   "taxa_mala": {
-   "Azul": 105,
    "Gol": 136,
-   "LATAM": 97
+   "LATAM": 83
   },
   "grupos": [
    {
@@ -369,7 +367,7 @@
   "d": "2026-12-19",
   "dia": "sáb 19/12",
   "ne": "REC",
-  "pp": 2256,
+  "pp": 2391,
   "conf": true
  },
  {
@@ -379,6 +377,15 @@
   "dia": "dom 20/12",
   "ne": "REC",
   "pp": 1112,
+  "conf": true
+ },
+ {
+  "tipo": "celula",
+  "serie": "r.ida",
+  "d": "2026-12-21",
+  "dia": "seg 21/12",
+  "ne": "REC",
+  "pp": 1058,
   "conf": true
  },
  {
@@ -417,7 +424,7 @@
    "saida": "03:25",
    "chegada": "06:40",
    "tipo": "direto",
-   "pp": 803,
+   "pp": 801,
    "vend": "Vai de Promo",
    "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/RECVCP270112/4/0/0/Y/",
    "dia": "ter 12/01"
@@ -428,7 +435,7 @@
   "momento": {
    "sinal": "acompanhar",
    "motivos": [
-    "R$415 acima do menor de 5 dias (R$388)",
+    "R$413 acima do menor de 5 dias (R$388)",
     "para o Google, preço normal (a rota costuma ficar entre R$1.525 e R$4.250)"
    ]
   },
@@ -689,6 +696,10 @@
    [
     "2026-11-28 15:30",
     803
+   ],
+   [
+    "2026-11-28 19:28",
+    801
    ]
   ]
  },
@@ -698,7 +709,7 @@
   "d": "2027-01-10",
   "dia": "dom 10/01",
   "ne": "REC",
-  "pp": 1065,
+  "pp": 1063,
   "conf": true
  },
  {
@@ -707,7 +718,7 @@
   "d": "2027-01-11",
   "dia": "seg 11/01",
   "ne": "REC",
-  "pp": 896,
+  "pp": 932,
   "conf": true
  },
  {
@@ -716,7 +727,7 @@
   "d": "2027-01-12",
   "dia": "ter 12/01",
   "ne": "REC",
-  "pp": 803,
+  "pp": 801,
   "conf": true
  },
  {
@@ -725,7 +736,7 @@
   "d": "2027-01-13",
   "dia": "qua 13/01",
   "ne": "REC",
-  "pp": 901,
+  "pp": 903,
   "conf": true
  },
  {
@@ -733,7 +744,7 @@
   "grupo": "r",
   "id": "U",
   "nome": "U",
-  "pp": 1718,
+  "pp": 1716,
   "ida": {
    "d": "2026-12-23",
    "orig": "GRU",
@@ -755,7 +766,7 @@
    "saida": "03:25",
    "chegada": "06:40",
    "tipo": "direto",
-   "pp": 803,
+   "pp": 801,
    "vend": "Vai de Promo",
    "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/RECVCP270112/4/0/0/Y/",
    "dia": "ter 12/01"
