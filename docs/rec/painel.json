@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-11-29 15:27",
+  "quando": "2026-11-29 16:27",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,21 +37,21 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 319,
+    "voos": 290,
     "conferidos": 10,
     "ofertas": 11,
     "bloqueio": null,
     "listas": {
-     "vazias": 0,
-     "repetidas": 2,
+     "vazias": 1,
+     "repetidas": 1,
      "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | São Paulo GRU CGH · Campinas VCP | Recife REC | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
     },
     "diretos": {
      "telas": 11,
-     "lidas": 10
+     "lidas": 11
     },
     "sem_preco": {},
-    "seg": 69
+    "seg": 76
    },
    "MaxMilhas": {
     "buscas": 8,
@@ -122,7 +122,7 @@
   "momento": {
    "sinal": "bom",
    "motivos": [
-    "R$81 acima do menor de 5 dias (R$834)",
+    "R$81 acima do menor de 6 dias (R$834)",
     "para o Google, preço baixo (a rota costuma ficar entre R$2.075 e R$3.625)"
    ]
   },
@@ -389,15 +389,6 @@
  {
   "tipo": "celula",
   "serie": "r.ida",
-  "d": "2026-12-19",
-  "dia": "sáb 19/12",
-  "ne": "REC",
-  "pp": 2391,
-  "conf": true
- },
- {
-  "tipo": "celula",
-  "serie": "r.ida",
   "d": "2026-12-20",
   "dia": "dom 20/12",
   "ne": "REC",
@@ -455,7 +446,7 @@
    "dia": "ter 12/01"
   },
   "mais_barata": {
-   "d": "2027-01-12",
+   "d": "2027-01-13",
    "orig": "REC",
    "dest": "VCP",
    "cia": "Azul",
@@ -464,15 +455,15 @@
    "tipo": "direto",
    "pp": 898,
    "vend": "Vai de Promo",
-   "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/RECVCP270112/4/0/0/Y/",
-   "dia": "ter 12/01"
+   "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/RECVCP270113/4/0/0/Y/",
+   "dia": "qua 13/01"
   },
   "comprado": null,
   "lugares": [],
   "momento": {
    "sinal": "acompanhar",
    "motivos": [
-    "R$97 acima da média de 5 dias (R$843)",
+    "R$96 acima da média de 6 dias (R$844)",
     "para o Google, preço baixo (a rota costuma ficar entre R$1.500 e R$3.375)"
    ]
   },
@@ -808,7 +799,7 @@
   "d": "2027-01-12",
   "dia": "ter 12/01",
   "ne": "REC",
-  "pp": 898,
+  "pp": 899,
   "conf": true
  },
  {
