@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-11-29 09:34",
+  "quando": "2026-11-29 10:32",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,45 +37,41 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 287,
-    "conferidos": 12,
-    "ofertas": 9,
+    "voos": 0,
+    "conferidos": 0,
+    "ofertas": 1,
     "bloqueio": null,
     "listas": {
-     "vazias": 1,
-     "repetidas": 5,
+     "vazias": 9,
+     "repetidas": 9,
      "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | São Paulo GRU CGH · Campinas VCP | Recife REC | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
     },
     "diretos": {
-     "telas": 12,
-     "lidas": 9
+     "telas": 2,
+     "lidas": 1
     },
-    "sem_preco": {
-     "tela de compra sem vendedores": 3,
-     "a lista não abriu": 1
-    },
-    "seg": 162
-   },
-   "MaxMilhas": {
-    "buscas": 7,
-    "com_voo": 7
+    "sem_preco": {},
+    "seg": 107
    },
    "Vai de Promo": {
-    "buscas": 7,
-    "com_voo": 7
+    "buscas": 2,
+    "com_voo": 2
+   },
+   "MaxMilhas": {
+    "buscas": 2,
+    "com_voo": 2
    },
    "Zupper": {
-    "buscas": 7,
-    "com_voo": 7
-   },
-   "Viaza": {
-    "buscas": 7,
-    "com_voo": 7
+    "buscas": 2,
+    "com_voo": 2
    },
    "123milhas": {
-    "buscas": 4,
-    "com_voo": 0,
-    "pulado": true
+    "buscas": 2,
+    "com_voo": 0
+   },
+   "Viaza": {
+    "buscas": 2,
+    "com_voo": 0
    }
   },
   "mossoro": {
@@ -84,7 +80,7 @@
   },
   "taxa_mala": {
    "Gol": 136,
-   "LATAM": 79
+   "LATAM": 98
   },
   "grupos": [
    {
@@ -391,42 +387,6 @@
  {
   "tipo": "celula",
   "serie": "r.ida",
-  "d": "2026-12-19",
-  "dia": "sáb 19/12",
-  "ne": "REC",
-  "pp": 2391,
-  "conf": false
- },
- {
-  "tipo": "celula",
-  "serie": "r.ida",
-  "d": "2026-12-20",
-  "dia": "dom 20/12",
-  "ne": "REC",
-  "pp": 1944,
-  "conf": true
- },
- {
-  "tipo": "celula",
-  "serie": "r.ida",
-  "d": "2026-12-21",
-  "dia": "seg 21/12",
-  "ne": "REC",
-  "pp": 1058,
-  "conf": true
- },
- {
-  "tipo": "celula",
-  "serie": "r.ida",
-  "d": "2026-12-22",
-  "dia": "ter 22/12",
-  "ne": "REC",
-  "pp": 1561,
-  "conf": true
- },
- {
-  "tipo": "celula",
-  "serie": "r.ida",
   "d": "2026-12-23",
   "dia": "qua 23/12",
   "ne": "REC",
@@ -451,9 +411,9 @@
    "saida": "03:25",
    "chegada": "06:40",
    "tipo": "direto",
-   "pp": 859,
-   "vend": "MaxMilhas",
-   "link": "https://www.maxmilhas.com.br/busca-passagens-aereas/OW/REC/VCP/2027-01-12/4/0/0/EC",
+   "pp": 898,
+   "vend": "Vai de Promo",
+   "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/RECVCP270112/4/0/0/Y/",
    "dia": "ter 12/01"
   },
   "mais_barata": null,
@@ -462,8 +422,7 @@
   "momento": {
    "sinal": "acompanhar",
    "motivos": [
-    "R$471 acima do menor de 5 dias (R$388)",
-    "para o Google, preço normal (a rota costuma ficar entre R$1.525 e R$4.250)"
+    "R$510 acima do menor de 5 dias (R$388)"
    ]
   },
   "fora": null,
@@ -763,32 +722,18 @@
    [
     "2026-11-29 09:34",
     859
+   ],
+   [
+    "2026-11-29 10:32",
+    898
    ]
   ]
  },
  {
   "tipo": "celula",
   "serie": "r.volta",
-  "d": "2027-01-11",
-  "dia": "seg 11/01",
-  "ne": "REC",
-  "pp": 932,
-  "conf": true
- },
- {
-  "tipo": "celula",
-  "serie": "r.volta",
   "d": "2027-01-12",
   "dia": "ter 12/01",
-  "ne": "REC",
-  "pp": 859,
-  "conf": true
- },
- {
-  "tipo": "celula",
-  "serie": "r.volta",
-  "d": "2027-01-13",
-  "dia": "qua 13/01",
   "ne": "REC",
   "pp": 898,
   "conf": true
@@ -798,7 +743,7 @@
   "grupo": "r",
   "id": "U",
   "nome": "U",
-  "pp": 1774,
+  "pp": 1813,
   "ida": {
    "d": "2026-12-23",
    "orig": "GRU",
@@ -820,9 +765,9 @@
    "saida": "03:25",
    "chegada": "06:40",
    "tipo": "direto",
-   "pp": 859,
-   "vend": "MaxMilhas",
-   "link": "https://www.maxmilhas.com.br/busca-passagens-aereas/OW/REC/VCP/2027-01-12/4/0/0/EC",
+   "pp": 898,
+   "vend": "Vai de Promo",
+   "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/RECVCP270112/4/0/0/Y/",
    "dia": "ter 12/01"
   },
   "juntas": null
