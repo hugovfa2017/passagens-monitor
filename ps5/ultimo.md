@@ -1,4 +1,4 @@
-# PS5 — última varredura: 2026-11-29 13:20 (hora de Brasília)
+# PS5 — última varredura: 2026-11-29 13:30 (hora de Brasília)
 
 **Mais barato agora:** PS5 Digital por R$ 4.101,74 na Magazine Luiza com cupom KABUPLAYSTATION50 · postado há 36h
 
@@ -17,14 +17,14 @@ Telegram: sem mensagem nesta varredura
 
 - Magazine Luiza: `INFLU150BLACK` (Cupom de desconto Magalu: R$ 150 OFF em todo o site) → PS5 Digital de R$ 4.161,42 por ~R$ 4.011,42; `INFLU100` (Cupom de desconto Magazine Luiza: R$100 OFF em todo o site) → PS5 Digital de R$ 4.161,42 por ~R$ 4.061,42; `PROMOBIT100` (Cupom de desconto Magazine Luiza: R$ 100 OFF em todo o site) → PS5 Digital de R$ 4.161,42 por ~R$ 4.061,42
 - KaBuM!: `PS100` (Garanta R$ 100 OFF em Fontes de Alimentação com cupom KaBuM!) → PS5 Digital de R$ 4.299 por ~R$ 4.199
-- Amazon: `INFLUPRIME` (Garanta R$150 OFF em todo o site com cupom #Amazon) → PS5 Digital de R$ 4.369,90 por ~R$ 4.219,90
+- Amazon: `INFLUPRIME` (Garanta R$150 OFF em todo o site com cupom #Amazon) → PS5 Digital de R$ 4.299 por ~R$ 4.149
 - Americanas: `PROMOBIT` (Cupom de desconto Americanas: R$ 250 OFF em todo o site) → PS5 Digital de R$ 4.504,17 por ~R$ 4.254,17
 - Mercado Livre: `WEUYRUE` (R$120 OFF em compras acima de R$799 Cupom: «WEUYRUE»); `PLSPQEWMAD` (R$60 OFF em compras acima de R$399 Cupom: «PLSPQEWMAD»)
 - ?: `LOTE3DE4` (📱 📱 📱 JOGOS com 20% OFF com cupom LOTE3DE4 na NUUVEM 🎮)
 
 ## À parte: importado
 
-- PS5 com leitor de disco: R$ 4.749,90 na Amazon · à vista
+- PS5 com leitor de disco: R$ 4.999,90 na Amazon · à vista
 - PS5 com leitor de disco: R$ 5.699,90 na Amazon · à vista
 
 ## À parte: leilões (lance não é preço final: há taxas, retirada e nenhum teste)
@@ -34,12 +34,12 @@ Telegram: sem mensagem nesta varredura
 ## Fontes
 
 - KaBuM!: ok, 37 itens
-- Amazon: falhou (Bloqueado: a Amazon pediu verificação (página sem resultados)) · barrada em 75 de 81 buscas hoje
+- Amazon: falhou (Bloqueado: a Amazon pediu verificação (página sem resultados)) · barrada em 76 de 82 buscas hoje
 - Americanas: ok, 13 itens
-- Fast Shop: ok, 6 itens
+- Fast Shop: ok, 5 itens
 - Webcontinental: ok, 50 itens
 - Bemol: ok, 3 itens
-- Zoom: ok, 26 itens
+- Zoom: ok, 25 itens
 - Promobit: ok, 10 itens
 - Gatry: ok, 0 itens (38 ofertas no feed)
 - Telegram: ok, 102 itens (23 de 23 canais)

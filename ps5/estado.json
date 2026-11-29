@@ -15,7 +15,7 @@
    "ressalvas": [],
    "id": "promobit-3272317",
    "publicado": "2026-11-28T01:48:04-0300",
-   "idade_h": 35.5
+   "idade_h": 35.7
   },
   "promobit-3272490": {
    "fonte": "Promobit",
@@ -117,7 +117,7 @@
    "ressalvas": [],
    "id": "promobit-3272602",
    "publicado": "2026-11-28T09:16:47-0300",
-   "idade_h": 28.1
+   "idade_h": 28.2
   },
   "promobit-3272641": {
    "fonte": "Promobit",
@@ -185,7 +185,7 @@
    "ressalvas": [],
    "id": "promobit-3272788",
    "publicado": "2026-11-28T10:09:08-0300",
-   "idade_h": 27.2
+   "idade_h": 27.4
   },
   "promobit-3272892": {
    "fonte": "Promobit",
@@ -219,7 +219,7 @@
    "ressalvas": [],
    "id": "promobit-3272957",
    "publicado": "2026-11-28T10:47:13-0300",
-   "idade_h": 26.6
+   "idade_h": 26.7
   },
   "promobit-3273106": {
    "fonte": "Promobit",
@@ -236,7 +236,7 @@
    "ressalvas": [],
    "id": "promobit-3273106",
    "publicado": "2026-11-28T11:22:17-0300",
-   "idade_h": 26.0
+   "idade_h": 26.1
   },
   "promobit-3273308": {
    "fonte": "Promobit",
@@ -253,7 +253,7 @@
    "ressalvas": [],
    "id": "promobit-3273308",
    "publicado": "2026-11-28T12:12:35-0300",
-   "idade_h": 25.1
+   "idade_h": 25.3
   },
   "promobit-3273953": {
    "fonte": "Promobit",
@@ -287,7 +287,7 @@
    "ressalvas": [],
    "id": "promobit-3274489",
    "publicado": "2026-11-28T16:15:26-0300",
-   "idade_h": 21.1
+   "idade_h": 21.2
   },
   "promobit-3274538": {
    "fonte": "Promobit",
@@ -304,7 +304,7 @@
    "ressalvas": [],
    "id": "promobit-3274538",
    "publicado": "2026-11-28T16:30:51-0300",
-   "idade_h": 20.8
+   "idade_h": 21.0
   },
   "promobit-3274664": {
    "fonte": "Promobit",
@@ -338,7 +338,7 @@
    "ressalvas": [],
    "id": "promobit-3275009",
    "publicado": "2026-11-28T18:50:22-0300",
-   "idade_h": 18.5
+   "idade_h": 18.7
   },
   "promobit-3275844": {
    "fonte": "Promobit",
@@ -403,81 +403,81 @@
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 81,
+   "buscas": 82,
    "barradas": 0
   },
   "Amazon": {
-   "falhas": 2,
+   "falhas": 3,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 81,
-   "barradas": 75
+   "buscas": 82,
+   "barradas": 76
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 81,
+   "buscas": 82,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 81,
+   "buscas": 82,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 81,
+   "buscas": 82,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 81,
+   "buscas": 82,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 81,
+   "buscas": 82,
    "barradas": 0
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 81,
+   "buscas": 82,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 81,
+   "buscas": 82,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 81,
+   "buscas": 82,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 81,
+   "buscas": 82,
    "barradas": 0
   }
  },
- "ultima": "2026-11-29T13:20:20-03:00",
+ "ultima": "2026-11-29T13:30:24-03:00",
  "pular": [],
  "resumo_dia": "2026-11-29",
  "encerradas": {},
@@ -485,7 +485,7 @@
   {
    "loja": "Amazon",
    "modelo": "digital",
-   "preco": 4369.9,
+   "preco": 4299,
    "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
    "titulo": "PlayStation®5 Slim Digital 825GB – Pacote ASTRO BOT e Gran Turismo 7"
   },
@@ -509,13 +509,6 @@
    "preco": 4844.05,
    "link": "https://www.americanas.com.br/playstation-5-slim-disk-1tb-1-controle-branco-sony-com-2-jogos-8299908/p",
    "titulo": "Console PlayStation 5 Slim Disk 1TB 1 Controle Branco Sony com 2 Jogos"
-  },
-  {
-   "loja": "Fast Shop",
-   "modelo": "digital",
-   "preco": 5085.9,
-   "link": "https://site.fastshop.com.br/console-playstation-5-slim-edicao-digital-825gb-com-2-jogos-branco-181030/p",
-   "titulo": "Console Playstation 5 Slim Edição Digital 825GB com 2 Jogos Branco"
   },
   {
    "loja": "KaBuM!",
