@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-11-29 12:30",
+  "quando": "2026-11-29 13:29",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,43 +37,43 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 113,
-    "conferidos": 11,
-    "ofertas": 7,
+    "voos": 319,
+    "conferidos": 10,
+    "ofertas": 11,
     "bloqueio": null,
     "listas": {
-     "vazias": 6,
-     "repetidas": 7,
-     "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | São Paulo GRU CGH · Campinas VCP | Recife REC | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
+     "vazias": 0,
+     "repetidas": 0,
+     "exemplo": null
     },
     "diretos": {
-     "telas": 7,
-     "lidas": 7
+     "telas": 11,
+     "lidas": 11
     },
-    "sem_preco": {
-     "a lista não abriu": 4
-    },
-    "seg": 181
-   },
-   "MaxMilhas": {
-    "buscas": 3,
-    "com_voo": 3
+    "sem_preco": {},
+    "seg": 37
    },
    "Vai de Promo": {
-    "buscas": 3,
-    "com_voo": 3
+    "buscas": 8,
+    "com_voo": 8
+   },
+   "MaxMilhas": {
+    "buscas": 8,
+    "com_voo": 8
    },
    "Zupper": {
-    "buscas": 3,
-    "com_voo": 3
+    "buscas": 8,
+    "com_voo": 8
    },
    "123milhas": {
-    "buscas": 3,
-    "com_voo": 0
+    "buscas": 4,
+    "com_voo": 0,
+    "pulado": true
    },
    "Viaza": {
-    "buscas": 3,
-    "com_voo": 0
+    "buscas": 4,
+    "com_voo": 0,
+    "pulado": true
    }
   },
   "mossoro": {
@@ -82,7 +82,7 @@
   },
   "taxa_mala": {
    "Gol": 136,
-   "LATAM": 76
+   "LATAM": 81
   },
   "grupos": [
    {
@@ -389,6 +389,42 @@
  {
   "tipo": "celula",
   "serie": "r.ida",
+  "d": "2026-12-19",
+  "dia": "sáb 19/12",
+  "ne": "REC",
+  "pp": 2391,
+  "conf": true
+ },
+ {
+  "tipo": "celula",
+  "serie": "r.ida",
+  "d": "2026-12-20",
+  "dia": "dom 20/12",
+  "ne": "REC",
+  "pp": 1112,
+  "conf": true
+ },
+ {
+  "tipo": "celula",
+  "serie": "r.ida",
+  "d": "2026-12-21",
+  "dia": "seg 21/12",
+  "ne": "REC",
+  "pp": 1058,
+  "conf": true
+ },
+ {
+  "tipo": "celula",
+  "serie": "r.ida",
+  "d": "2026-12-22",
+  "dia": "ter 22/12",
+  "ne": "REC",
+  "pp": 1655,
+  "conf": true
+ },
+ {
+  "tipo": "celula",
+  "serie": "r.ida",
   "d": "2026-12-23",
   "dia": "qua 23/12",
   "ne": "REC",
@@ -436,7 +472,7 @@
   "momento": {
    "sinal": "acompanhar",
    "motivos": [
-    "R$99 acima da média de 5 dias (R$841)",
+    "R$98 acima da média de 5 dias (R$842)",
     "para o Google, preço baixo (a rota costuma ficar entre R$1.500 e R$3.375)"
    ]
   },
@@ -751,10 +787,19 @@
  {
   "tipo": "celula",
   "serie": "r.volta",
+  "d": "2027-01-10",
+  "dia": "dom 10/01",
+  "ne": "REC",
+  "pp": 1061,
+  "conf": true
+ },
+ {
+  "tipo": "celula",
+  "serie": "r.volta",
   "d": "2027-01-11",
   "dia": "seg 11/01",
   "ne": "REC",
-  "pp": 1286,
+  "pp": 1334,
   "conf": true
  },
  {
@@ -762,6 +807,15 @@
   "serie": "r.volta",
   "d": "2027-01-12",
   "dia": "ter 12/01",
+  "ne": "REC",
+  "pp": 898,
+  "conf": true
+ },
+ {
+  "tipo": "celula",
+  "serie": "r.volta",
+  "d": "2027-01-13",
+  "dia": "qua 13/01",
   "ne": "REC",
   "pp": 898,
   "conf": true
