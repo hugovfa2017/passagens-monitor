@@ -1,9 +1,9 @@
-# PS5 — última varredura: 2026-11-29 13:10 (hora de Brasília)
+# PS5 — última varredura: 2026-11-29 13:20 (hora de Brasília)
 
-**Mais barato agora:** PS5 Digital por R$ 4.101,74 na Magazine Luiza com cupom KABUPLAYSTATION50 · postado há 35h
+**Mais barato agora:** PS5 Digital por R$ 4.101,74 na Magazine Luiza com cupom KABUPLAYSTATION50 · postado há 36h
 
 - **PS5 com leitor de disco**: R$ 4.284 na Webcontinental · Lojas Colombo SA · à vista no Pix, visto em 2 lugares
-- **PS5 Digital**: R$ 4.101,74 na Magazine Luiza com cupom KABUPLAYSTATION50 · postado há 35h
+- **PS5 Digital**: R$ 4.101,74 na Magazine Luiza com cupom KABUPLAYSTATION50 · postado há 36h
    sem cupom: R$ 4.161,42 na Magazine Luiza
 - **PS5 Pro**: R$ 7.999 na KaBuM! · à vista no Pix, visto em 2 lugares
 
@@ -34,7 +34,7 @@ Telegram: sem mensagem nesta varredura
 ## Fontes
 
 - KaBuM!: ok, 37 itens
-- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 74 de 80 buscas hoje
+- Amazon: falhou (Bloqueado: a Amazon pediu verificação (página sem resultados)) · barrada em 75 de 81 buscas hoje
 - Americanas: ok, 13 itens
 - Fast Shop: ok, 6 itens
 - Webcontinental: ok, 50 itens
