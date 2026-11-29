@@ -1,10 +1,10 @@
-# PS5 — última varredura: 2026-11-29 20:40 (hora de Brasília)
+# PS5 — última varredura: 2026-11-29 20:49 (hora de Brasília)
 
-**Mais barato agora:** PS5 Digital por R$ 3.732 na Amazon · visto em 2 lugares, postado há 0h
+**Mais barato agora:** PS5 Digital por R$ 3.732 na Amazon · visto em 4 lugares, postado há 0h
 
 - **PS5 com leitor de disco**: R$ 4.253,76 na Aliexpress com cupom BLACK800 · confira se é a versão nacional, visto em 2 lugares, postado há 4h
    sem cupom: R$ 4.284 na Webcontinental · Lojas Colombo SA
-- **PS5 Digital**: R$ 3.732 na Amazon · visto em 2 lugares, postado há 0h
+- **PS5 Digital**: R$ 3.732 na Amazon · visto em 4 lugares, postado há 0h
 - **PS5 Pro**: R$ 7.999 na KaBuM! · à vista no Pix, visto em 2 lugares
 
 ## Alertas
@@ -15,15 +15,15 @@ Telegram: sem mensagem nesta varredura
 
 ## Cupons para testar no carrinho (não confirmados para console)
 
+- Magazine Luiza: `INFLU150BLACK` (Cupom de desconto Magalu: R$ 150 OFF em todo o site) → PS5 Digital de R$ 4.161,42 por ~R$ 4.011,42; `INFLU100` (Cupom de desconto Magazine Luiza: R$100 OFF em todo o site) → PS5 Digital de R$ 4.161,42 por ~R$ 4.061,42; `PROMOBIT100` (Cupom de desconto Magazine Luiza: R$ 100 OFF em todo o site) → PS5 Digital de R$ 4.161,42 por ~R$ 4.061,42
 - Amazon: `INFLUPRIME` (Garanta R$150 OFF em todo o site com cupom #Amazon) → PS5 Digital de R$ 4.299 por ~R$ 4.149
 - KaBuM!: `PS100` (Garanta R$ 100 OFF em Fontes de Alimentação com cupom KaBuM!) → PS5 Digital de R$ 4.370,07 por ~R$ 4.270,07
 - Americanas: `PROMOBIT` (Cupom de desconto Americanas: R$ 250 OFF em todo o site) → PS5 Digital de R$ 4.504,17 por ~R$ 4.254,17
-- Magazine Luiza: `INFLU150BLACK` (Cupom de desconto Magalu: R$ 150 OFF em todo o site) → PS5 com leitor de disco de R$ 5.403,85 por ~R$ 5.253,85; `INFLU100` (Cupom de desconto Magazine Luiza: R$100 OFF em todo o site) → PS5 com leitor de disco de R$ 5.403,85 por ~R$ 5.303,85; `PROMOBIT100` (Cupom de desconto Magazine Luiza: R$ 100 OFF em todo o site) → PS5 com leitor de disco de R$ 5.403,85 por ~R$ 5.303,85
 - Aliexpress: `BLACKAE9` (Aliexpress: cupom de R$ 750 OFF acima de R$ 4.800)
 
 ## À parte: importado
 
-- PS5 com leitor de disco: R$ 4.999,90 na Amazon · à vista
+- PS5 com leitor de disco: R$ 4.749,90 na Amazon · à vista
 - PS5 com leitor de disco: R$ 5.699,90 na Amazon · à vista
 - PS5 Digital: R$ 6.999 na Amazon · à vista
 
@@ -33,8 +33,8 @@ Telegram: sem mensagem nesta varredura
 
 ## Fontes
 
-- KaBuM!: ok, 36 itens
-- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 114 de 125 buscas hoje
+- KaBuM!: ok, 37 itens
+- Amazon: falhou (Bloqueado: a Amazon pediu verificação (página sem resultados)) · barrada em 115 de 126 buscas hoje
 - Americanas: ok, 13 itens
 - Fast Shop: ok, 6 itens
 - Webcontinental: ok, 50 itens
@@ -42,7 +42,7 @@ Telegram: sem mensagem nesta varredura
 - Zoom: ok, 25 itens
 - Promobit: ok, 12 itens
 - Gatry: ok, 0 itens (39 ofertas no feed)
-- Telegram: ok, 65 itens (23 de 23 canais)
+- Telegram: ok, 66 itens (23 de 23 canais)
 - Leilões: ok, 1 itens (3 de 3 sites)
 
 Descartados: 116 não é console PS5, 2 preço fora da faixa de PS5 com leitor de disco
