@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-11-29 18:27",
+  "quando": "2026-11-29 19:27",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,21 +37,21 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 321,
+    "voos": 322,
     "conferidos": 10,
     "ofertas": 11,
     "bloqueio": null,
     "listas": {
      "vazias": 0,
-     "repetidas": 2,
-     "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | São Paulo GRU CGH · Campinas VCP | Recife REC | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
+     "repetidas": 0,
+     "exemplo": null
     },
     "diretos": {
-     "telas": 11,
-     "lidas": 11
+     "telas": 10,
+     "lidas": 10
     },
     "sem_preco": {},
-    "seg": 62
+    "seg": 44
    },
    "MaxMilhas": {
     "buscas": 8,
@@ -65,11 +65,12 @@
     "buscas": 8,
     "com_voo": 8
    },
-   "Viaza": {
-    "buscas": 8,
-    "com_voo": 8
-   },
    "123milhas": {
+    "buscas": 4,
+    "com_voo": 0,
+    "pulado": true
+   },
+   "Viaza": {
     "buscas": 4,
     "com_voo": 0,
     "pulado": true
@@ -418,7 +419,7 @@
   "d": "2026-12-22",
   "dia": "ter 22/12",
   "ne": "REC",
-  "pp": 1655,
+  "pp": 1693,
   "conf": true
  },
  {
@@ -461,9 +462,9 @@
    "saida": "03:25",
    "chegada": "06:40",
    "tipo": "direto",
-   "pp": 882,
-   "vend": "Viaza",
-   "link": "https://www.viaza.com.br/busca/passagens/ow/rec/vcp?p=4-0-0&dd=2027-01-13",
+   "pp": 898,
+   "vend": "Vai de Promo",
+   "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/RECVCP270113/4/0/0/Y/",
    "dia": "qua 13/01"
   },
   "comprado": null,
@@ -471,7 +472,7 @@
   "momento": {
    "sinal": "acompanhar",
    "motivos": [
-    "R$95 acima da média de 6 dias (R$845)",
+    "R$94 acima da média de 6 dias (R$846)",
     "para o Google, preço baixo (a rota costuma ficar entre R$1.500 e R$3.375)"
    ]
   },
@@ -789,7 +790,7 @@
   "d": "2027-01-10",
   "dia": "dom 10/01",
   "ne": "REC",
-  "pp": 1061,
+  "pp": 1063,
   "conf": true
  },
  {
@@ -798,7 +799,7 @@
   "d": "2027-01-11",
   "dia": "seg 11/01",
   "ne": "REC",
-  "pp": 1117,
+  "pp": 1001,
   "conf": true
  },
  {
@@ -807,7 +808,7 @@
   "d": "2027-01-12",
   "dia": "ter 12/01",
   "ne": "REC",
-  "pp": 914,
+  "pp": 930,
   "conf": true
  },
  {
@@ -816,7 +817,7 @@
   "d": "2027-01-13",
   "dia": "qua 13/01",
   "ne": "REC",
-  "pp": 882,
+  "pp": 898,
   "conf": true
  },
  {
