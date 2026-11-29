@@ -1,9 +1,9 @@
-# PS5 — última varredura: 2026-11-29 14:00 (hora de Brasília)
+# PS5 — última varredura: 2026-11-29 14:10 (hora de Brasília)
 
-**Mais barato agora:** PS5 Digital por R$ 4.161,42 na Magazine Luiza · à vista
+**Mais barato agora:** PS5 com leitor de disco por R$ 4.284 na Webcontinental · Lojas Colombo SA · à vista no Pix, visto em 2 lugares
 
 - **PS5 com leitor de disco**: R$ 4.284 na Webcontinental · Lojas Colombo SA · à vista no Pix, visto em 2 lugares
-- **PS5 Digital**: R$ 4.161,42 na Magazine Luiza · à vista
+- **PS5 Digital**: R$ 4.299 na KaBuM! · à vista no Pix, visto em 2 lugares
 - **PS5 Pro**: R$ 7.999 na KaBuM! · à vista no Pix, visto em 2 lugares
 
 ## Alertas
@@ -14,10 +14,10 @@ Telegram: sem mensagem nesta varredura
 
 ## Cupons para testar no carrinho (não confirmados para console)
 
-- Magazine Luiza: `INFLU150BLACK` (Cupom de desconto Magalu: R$ 150 OFF em todo o site) → PS5 Digital de R$ 4.161,42 por ~R$ 4.011,42; `INFLU100` (Cupom de desconto Magazine Luiza: R$100 OFF em todo o site) → PS5 Digital de R$ 4.161,42 por ~R$ 4.061,42; `PROMOBIT100` (Cupom de desconto Magazine Luiza: R$ 100 OFF em todo o site) → PS5 Digital de R$ 4.161,42 por ~R$ 4.061,42
 - KaBuM!: `PS100` (Garanta R$ 100 OFF em Fontes de Alimentação com cupom KaBuM!) → PS5 Digital de R$ 4.299 por ~R$ 4.199
 - Amazon: `INFLUPRIME` (Garanta R$150 OFF em todo o site com cupom #Amazon) → PS5 Digital de R$ 4.299 por ~R$ 4.149
 - Americanas: `PROMOBIT` (Cupom de desconto Americanas: R$ 250 OFF em todo o site) → PS5 Digital de R$ 4.504,17 por ~R$ 4.254,17
+- Magazine Luiza: `INFLU150BLACK` (Cupom de desconto Magalu: R$ 150 OFF em todo o site) → PS5 com leitor de disco de R$ 4.691,08 por ~R$ 4.541,08; `INFLU100` (Cupom de desconto Magazine Luiza: R$100 OFF em todo o site) → PS5 com leitor de disco de R$ 4.691,08 por ~R$ 4.591,08; `PROMOBIT100` (Cupom de desconto Magazine Luiza: R$ 100 OFF em todo o site) → PS5 com leitor de disco de R$ 4.691,08 por ~R$ 4.591,08
 - Mercado Livre: `WEUYRUE` (R$120 OFF em compras acima de R$799 Cupom: «WEUYRUE»); `PLSPQEWMAD` (R$60 OFF em compras acima de R$399 Cupom: «PLSPQEWMAD»)
 - ?: `LOTE3DE4` (📱 📱 📱 JOGOS com 20% OFF com cupom LOTE3DE4 na NUUVEM 🎮)
 
@@ -33,12 +33,12 @@ Telegram: sem mensagem nesta varredura
 ## Fontes
 
 - KaBuM!: ok, 39 itens
-- Amazon: falhou (Bloqueado: a Amazon pediu verificação (página sem resultados)) · barrada em 79 de 85 buscas hoje
+- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 80 de 86 buscas hoje
 - Americanas: ok, 13 itens
 - Fast Shop: ok, 6 itens
 - Webcontinental: ok, 50 itens
 - Bemol: ok, 3 itens
-- Zoom: ok, 26 itens
+- Zoom: ok, 25 itens
 - Promobit: ok, 10 itens
 - Gatry: ok, 0 itens (38 ofertas no feed)
 - Telegram: ok, 101 itens (23 de 23 canais)
