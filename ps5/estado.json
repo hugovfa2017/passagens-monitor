@@ -270,7 +270,7 @@
    "ressalvas": [],
    "id": "promobit-3274489",
    "publicado": "2026-11-28T16:15:26-0300",
-   "idade_h": 25.1
+   "idade_h": 25.2
   },
   "promobit-3274538": {
    "fonte": "Promobit",
@@ -287,7 +287,7 @@
    "ressalvas": [],
    "id": "promobit-3274538",
    "publicado": "2026-11-28T16:30:51-0300",
-   "idade_h": 24.8
+   "idade_h": 25.0
   },
   "promobit-3274664": {
    "fonte": "Promobit",
@@ -321,7 +321,7 @@
    "ressalvas": [],
    "id": "promobit-3275009",
    "publicado": "2026-11-28T18:50:22-0300",
-   "idade_h": 22.5
+   "idade_h": 22.6
   },
   "promobit-3275844": {
    "fonte": "Promobit",
@@ -357,7 +357,7 @@
    "publicado": "2026-11-29T14:48:35-0300",
    "canal": "Jogo Barato",
    "preco_de": null,
-   "idade_h": 2.5
+   "idade_h": 2.7
   },
   "promobit-3276873": {
    "fonte": "Promobit",
@@ -374,7 +374,7 @@
    "ressalvas": [],
    "id": "promobit-3276873",
    "publicado": "2026-11-29T14:49:04-0300",
-   "idade_h": 2.5
+   "idade_h": 2.7
   },
   "promobit-3276934": {
    "fonte": "Promobit",
@@ -391,7 +391,7 @@
    "ressalvas": [],
    "id": "promobit-3276934",
    "publicado": "2026-11-29T15:18:15-0300",
-   "idade_h": 2.0
+   "idade_h": 2.2
   },
   "tg-promobyteacheips5/7054-0": {
    "fonte": "Telegram",
@@ -410,7 +410,7 @@
    "publicado": "2026-11-29T15:57:42-0300",
    "canal": "Promobyte Achei PS5",
    "preco_de": null,
-   "idade_h": 1.4
+   "idade_h": 1.5
   },
   "promobit-3277161": {
    "fonte": "Promobit",
@@ -427,7 +427,7 @@
    "ressalvas": [],
    "id": "promobit-3277161",
    "publicado": "2026-11-29T16:24:04-0300",
-   "idade_h": 0.9
+   "idade_h": 1.1
   },
   "tg-jogobarato/112910-0": {
    "fonte": "Telegram",
@@ -446,7 +446,7 @@
    "publicado": "2026-11-29T16:57:46-0300",
    "canal": "Jogo Barato",
    "preco_de": null,
-   "idade_h": 0.4
+   "idade_h": 0.5
   },
   "tg-jogobarato/112911-0": {
    "fonte": "Telegram",
@@ -465,7 +465,7 @@
    "publicado": "2026-11-29T16:59:06-0300",
    "canal": "Jogo Barato",
    "preco_de": null,
-   "idade_h": 0.4
+   "idade_h": 0.5
   },
   "promobit-3277264": {
    "fonte": "Promobit",
@@ -482,7 +482,7 @@
    "ressalvas": [],
    "id": "promobit-3277264",
    "publicado": "2026-11-29T17:04:02-0300",
-   "idade_h": 0.3
+   "idade_h": 0.4
   },
   "promobit-3277262": {
    "fonte": "Promobit",
@@ -499,7 +499,7 @@
    "ressalvas": [],
    "id": "promobit-3277262",
    "publicado": "2026-11-29T17:03:34-0300",
-   "idade_h": 0.3
+   "idade_h": 0.4
   }
  },
  "alertados": {
@@ -547,81 +547,81 @@
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 105,
+   "buscas": 106,
    "barradas": 0
   },
   "Amazon": {
-   "falhas": 6,
+   "falhas": 7,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 105,
-   "barradas": 97
+   "buscas": 106,
+   "barradas": 98
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 105,
+   "buscas": 106,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 105,
+   "buscas": 106,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 105,
+   "buscas": 106,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 105,
+   "buscas": 106,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 105,
+   "buscas": 106,
    "barradas": 0
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 105,
+   "buscas": 106,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 105,
+   "buscas": 106,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 105,
+   "buscas": 106,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 105,
+   "buscas": 106,
    "barradas": 0
   }
  },
- "ultima": "2026-11-29T17:20:21-03:00",
+ "ultima": "2026-11-29T17:28:18-03:00",
  "pular": [],
  "resumo_dia": "2026-11-29",
  "encerradas": {},
