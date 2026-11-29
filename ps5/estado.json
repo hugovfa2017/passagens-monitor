@@ -1,22 +1,5 @@
 {
  "postadas": {
-  "promobit-3272317": {
-   "fonte": "Promobit",
-   "loja": "Magazine Luiza",
-   "titulo": "PS5 Edição Digital + 2 Jogos - SSD 825GB",
-   "preco": 4101.74,
-   "link": "https://www.promobit.com.br/oferta/ps5-edicao-digital-2-jogos-ssd-825gb-3272317/",
-   "tipo": "postada",
-   "origem": "promobit",
-   "cupom": "KABUPLAYSTATION50",
-   "cupom_origem": "postado",
-   "preco_sem_cupom": null,
-   "obs": "postado no Promobit",
-   "ressalvas": [],
-   "id": "promobit-3272317",
-   "publicado": "2026-11-28T01:48:04-0300",
-   "idade_h": 35.9
-  },
   "promobit-3272490": {
    "fonte": "Promobit",
    "loja": "Amazon",
@@ -117,7 +100,7 @@
    "ressalvas": [],
    "id": "promobit-3272602",
    "publicado": "2026-11-28T09:16:47-0300",
-   "idade_h": 28.4
+   "idade_h": 28.6
   },
   "promobit-3272641": {
    "fonte": "Promobit",
@@ -185,7 +168,7 @@
    "ressalvas": [],
    "id": "promobit-3272788",
    "publicado": "2026-11-28T10:09:08-0300",
-   "idade_h": 27.5
+   "idade_h": 27.7
   },
   "promobit-3272892": {
    "fonte": "Promobit",
@@ -219,7 +202,7 @@
    "ressalvas": [],
    "id": "promobit-3272957",
    "publicado": "2026-11-28T10:47:13-0300",
-   "idade_h": 26.9
+   "idade_h": 27.1
   },
   "promobit-3273106": {
    "fonte": "Promobit",
@@ -236,7 +219,7 @@
    "ressalvas": [],
    "id": "promobit-3273106",
    "publicado": "2026-11-28T11:22:17-0300",
-   "idade_h": 26.3
+   "idade_h": 26.5
   },
   "promobit-3273308": {
    "fonte": "Promobit",
@@ -253,7 +236,7 @@
    "ressalvas": [],
    "id": "promobit-3273308",
    "publicado": "2026-11-28T12:12:35-0300",
-   "idade_h": 25.5
+   "idade_h": 25.6
   },
   "promobit-3273953": {
    "fonte": "Promobit",
@@ -287,7 +270,7 @@
    "ressalvas": [],
    "id": "promobit-3274489",
    "publicado": "2026-11-28T16:15:26-0300",
-   "idade_h": 21.4
+   "idade_h": 21.6
   },
   "promobit-3274538": {
    "fonte": "Promobit",
@@ -304,7 +287,7 @@
    "ressalvas": [],
    "id": "promobit-3274538",
    "publicado": "2026-11-28T16:30:51-0300",
-   "idade_h": 21.2
+   "idade_h": 21.3
   },
   "promobit-3274664": {
    "fonte": "Promobit",
@@ -338,7 +321,7 @@
    "ressalvas": [],
    "id": "promobit-3275009",
    "publicado": "2026-11-28T18:50:22-0300",
-   "idade_h": 18.8
+   "idade_h": 19.0
   },
   "promobit-3275844": {
    "fonte": "Promobit",
@@ -403,81 +386,81 @@
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 83,
+   "buscas": 84,
    "barradas": 0
   },
   "Amazon": {
-   "falhas": 4,
+   "falhas": 5,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 83,
-   "barradas": 77
+   "buscas": 84,
+   "barradas": 78
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 83,
+   "buscas": 84,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 83,
+   "buscas": 84,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 83,
+   "buscas": 84,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 83,
+   "buscas": 84,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 83,
+   "buscas": 84,
    "barradas": 0
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 83,
+   "buscas": 84,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 83,
+   "buscas": 84,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 83,
+   "buscas": 84,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 83,
+   "buscas": 84,
    "barradas": 0
   }
  },
- "ultima": "2026-11-29T13:40:20-03:00",
+ "ultima": "2026-11-29T13:50:27-03:00",
  "pular": [],
  "resumo_dia": "2026-11-29",
  "encerradas": {},
@@ -511,6 +494,13 @@
    "titulo": "Console PlayStation 5 Slim Disk 1TB 1 Controle Branco Sony com 2 Jogos"
   },
   {
+   "loja": "Fast Shop",
+   "modelo": "digital",
+   "preco": 5085.9,
+   "link": "https://site.fastshop.com.br/console-playstation-5-slim-edicao-digital-825gb-com-2-jogos-branco-181030/p",
+   "titulo": "Console Playstation 5 Slim Edição Digital 825GB com 2 Jogos Branco"
+  },
+  {
    "loja": "KaBuM!",
    "modelo": "digital",
    "preco": 4299,
@@ -520,9 +510,9 @@
   {
    "loja": "KaBuM!",
    "modelo": "leitor",
-   "preco": 4698,
-   "link": "https://www.kabum.com.br/produto/1095505/console-sony-playstation-5-com-leitor-de-discos-ssd-1tb-jogo-ea-sports-fc-26-ps5",
-   "titulo": "Console Sony PlayStation 5, Com Leitor de Discos, SSD 1TB + Jogo EA Sports FC 26, PS5"
+   "preco": 4691.08,
+   "link": "https://www.kabum.com.br/produto/953110/console-playstation-5-slim-sony-1tb-midia-fisica-cfi-2114a",
+   "titulo": "Console Sony Playstation 5 Cfi-2114a, Leitor De Disco, SSD 1TB, 16gb Gddr6"
   },
   {
    "loja": "Magazine Luiza",
@@ -534,9 +524,9 @@
   {
    "loja": "Magazine Luiza",
    "modelo": "leitor",
-   "preco": 5438.35,
-   "link": "https://www.zoom.com.br/console-de-video-game/playstation-5-slim-1tb-bundle-astro-bot-gran-turismo-7",
-   "titulo": "Console Sony PlayStation 5, Com Leitor de Discos, SSD 1TB, Controle Se"
+   "preco": 4691.08,
+   "link": "https://www.zoom.com.br/console-de-video-game/pre-venda-console-playstation-5-slim-1-tb-sony-1214a-4k",
+   "titulo": "PlayStation 5 Slim Disk 1TB 1 Controle Branco Sony, Branco"
   },
   {
    "loja": "Webcontinental",
