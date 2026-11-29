@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-11-29 11:27",
+  "quando": "2026-11-29 12:30",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,40 +37,42 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 0,
-    "conferidos": 0,
-    "ofertas": 2,
+    "voos": 113,
+    "conferidos": 11,
+    "ofertas": 7,
     "bloqueio": null,
     "listas": {
-     "vazias": 9,
-     "repetidas": 9,
+     "vazias": 6,
+     "repetidas": 7,
      "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | São Paulo GRU CGH · Campinas VCP | Recife REC | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
     },
     "diretos": {
-     "telas": 2,
-     "lidas": 2
+     "telas": 7,
+     "lidas": 7
     },
-    "sem_preco": {},
-    "seg": 104
+    "sem_preco": {
+     "a lista não abriu": 4
+    },
+    "seg": 181
    },
    "MaxMilhas": {
-    "buscas": 2,
-    "com_voo": 2
+    "buscas": 3,
+    "com_voo": 3
    },
    "Vai de Promo": {
-    "buscas": 2,
-    "com_voo": 2
+    "buscas": 3,
+    "com_voo": 3
    },
    "Zupper": {
-    "buscas": 2,
-    "com_voo": 2
+    "buscas": 3,
+    "com_voo": 3
    },
    "123milhas": {
-    "buscas": 2,
+    "buscas": 3,
     "com_voo": 0
    },
    "Viaza": {
-    "buscas": 2,
+    "buscas": 3,
     "com_voo": 0
    }
   },
@@ -80,7 +82,7 @@
   },
   "taxa_mala": {
    "Gol": 136,
-   "LATAM": 81
+   "LATAM": 76
   },
   "grupos": [
    {
@@ -406,6 +408,19 @@
   "recomendada": {
    "d": "2027-01-12",
    "orig": "REC",
+   "dest": "GRU",
+   "cia": "Gol",
+   "saida": "12:35",
+   "chegada": "18:30",
+   "tipo": "escala 0h40",
+   "pp": 940,
+   "vend": "CIA Gol",
+   "link": "https://www.google.com/travel/flights/booking?tfs=CBwQAhp0EgoyMDI3LTAxLTEyIiAKA1JFQxIKMjAyNy0wMS0xMhoDRkVOKgJHMzIEMTc3NiIgCgNGRU4SCjIwMjctMDEtMTIaA0dSVSoCRzMyBDE3NzVqBwgBEgNSRUNyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABQAFAAUgBcAGCAQsI____________AZgBAg&hl=pt-BR&gl=BR&curr=BRL",
+   "dia": "ter 12/01"
+  },
+  "mais_barata": {
+   "d": "2027-01-12",
+   "orig": "REC",
    "dest": "VCP",
    "cia": "Azul",
    "saida": "03:25",
@@ -416,14 +431,13 @@
    "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/RECVCP270112/4/0/0/Y/",
    "dia": "ter 12/01"
   },
-  "mais_barata": null,
   "comprado": null,
   "lugares": [],
   "momento": {
    "sinal": "acompanhar",
    "motivos": [
-    "R$510 acima do menor de 5 dias (R$388)",
-    "para o Google, preço normal (a rota costuma ficar entre R$1.525 e R$4.250)"
+    "R$99 acima da média de 5 dias (R$841)",
+    "para o Google, preço baixo (a rota costuma ficar entre R$1.500 e R$3.375)"
    ]
   },
   "fora": null,
@@ -727,8 +741,21 @@
    [
     "2026-11-29 10:32",
     898
+   ],
+   [
+    "2026-11-29 12:30",
+    940
    ]
   ]
+ },
+ {
+  "tipo": "celula",
+  "serie": "r.volta",
+  "d": "2027-01-11",
+  "dia": "seg 11/01",
+  "ne": "REC",
+  "pp": 1286,
+  "conf": true
  },
  {
   "tipo": "celula",
@@ -744,7 +771,7 @@
   "grupo": "r",
   "id": "U",
   "nome": "U",
-  "pp": 1813,
+  "pp": 1855,
   "ida": {
    "d": "2026-12-23",
    "orig": "GRU",
@@ -761,14 +788,14 @@
   "volta": {
    "d": "2027-01-12",
    "orig": "REC",
-   "dest": "VCP",
-   "cia": "Azul",
-   "saida": "03:25",
-   "chegada": "06:40",
-   "tipo": "direto",
-   "pp": 898,
-   "vend": "Vai de Promo",
-   "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/RECVCP270112/4/0/0/Y/",
+   "dest": "GRU",
+   "cia": "Gol",
+   "saida": "12:35",
+   "chegada": "18:30",
+   "tipo": "escala 0h40",
+   "pp": 940,
+   "vend": "CIA Gol",
+   "link": "https://www.google.com/travel/flights/booking?tfs=CBwQAhp0EgoyMDI3LTAxLTEyIiAKA1JFQxIKMjAyNy0wMS0xMhoDRkVOKgJHMzIEMTc3NiIgCgNGRU4SCjIwMjctMDEtMTIaA0dSVSoCRzMyBDE3NzVqBwgBEgNSRUNyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABQAFAAUgBcAGCAQsI____________AZgBAg&hl=pt-BR&gl=BR&curr=BRL",
    "dia": "ter 12/01"
   },
   "juntas": null
