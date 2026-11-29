@@ -1,9 +1,9 @@
-# PS5 — última varredura: 2026-11-29 07:00 (hora de Brasília)
+# PS5 — última varredura: 2026-11-29 07:10 (hora de Brasília)
 
-**Mais barato agora:** PS5 Digital por R$ 3.955,91 na Shopee · confira se é a versão nacional, postado há 19h
+**Mais barato agora:** PS5 Digital por R$ 3.955,91 na Shopee · confira se é a versão nacional, postado há 20h
 
 - **PS5 com leitor de disco**: R$ 4.284 na Webcontinental · Lojas Colombo SA · à vista no Pix, visto em 2 lugares
-- **PS5 Digital**: R$ 3.955,91 na Shopee · confira se é a versão nacional, postado há 19h
+- **PS5 Digital**: R$ 3.955,91 na Shopee · confira se é a versão nacional, postado há 20h
 - **PS5 Pro**: R$ 7.899 na KaBuM! · à vista no Pix, visto em 2 lugares
 
 ## Alertas
@@ -33,10 +33,10 @@ Telegram: sem mensagem nesta varredura
 ## Fontes
 
 - KaBuM!: ok, 37 itens
-- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 39 de 43 buscas hoje
+- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 40 de 44 buscas hoje
 - Americanas: ok, 13 itens
 - Fast Shop: ok, 6 itens
-- Webcontinental: ok, 49 itens
+- Webcontinental: ok, 50 itens
 - Bemol: ok, 3 itens
 - Zoom: ok, 27 itens
 - Promobit: ok, 11 itens
@@ -44,6 +44,6 @@ Telegram: sem mensagem nesta varredura
 - Telegram: ok, 122 itens (23 de 23 canais)
 - Leilões: ok, 1 itens (3 de 3 sites)
 
-Descartados: 130 não é console PS5, 2 preço fora da faixa de PS5 com leitor de disco
+Descartados: 131 não é console PS5, 2 preço fora da faixa de PS5 com leitor de disco
 
 Painel: https://hugovfa2017.github.io/passagens-monitor/ps5/
