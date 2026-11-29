@@ -1,4 +1,4 @@
-# PS5 — última varredura: 2026-11-29 16:20 (hora de Brasília)
+# PS5 — última varredura: 2026-11-29 16:30 (hora de Brasília)
 
 **Mais barato agora:** PS5 Digital por R$ 4.161,42 na Magazine Luiza · à vista
 
@@ -18,14 +18,11 @@ Telegram: sem mensagem nesta varredura
 - KaBuM!: `PS100` (Garanta R$ 100 OFF em Fontes de Alimentação com cupom KaBuM!) → PS5 Digital de R$ 4.299 por ~R$ 4.199
 - Amazon: `INFLUPRIME` (Garanta R$150 OFF em todo o site com cupom #Amazon) → PS5 Digital de R$ 4.299 por ~R$ 4.149
 - Americanas: `PROMOBIT` (Cupom de desconto Americanas: R$ 250 OFF em todo o site) → PS5 Digital de R$ 4.504,17 por ~R$ 4.254,17
-- Mercado Livre: `WEUYRUE` (R$120 OFF em compras acima de R$799 Cupom: «WEUYRUE»); `PLSPQEWMAD` (R$60 OFF em compras acima de R$399 Cupom: «PLSPQEWMAD»)
 
 ## À parte: importado
 
 - PS5 com leitor de disco: R$ 4.749,90 na Amazon · à vista
-- PS5 Digital: R$ 5.034,05 na Amazon
-- PS5 com leitor de disco: R$ 5.699,90 na Amazon · visto em 2 lugares
-- PS5 com leitor de disco: R$ 5.699,90 na Amazon
+- PS5 com leitor de disco: R$ 5.699,90 na Amazon · à vista
 
 ## À parte: leilões (lance não é preço final: há taxas, retirada e nenhum teste)
 
@@ -34,7 +31,7 @@ Telegram: sem mensagem nesta varredura
 ## Fontes
 
 - KaBuM!: ok, 39 itens
-- Amazon: ok, 44 itens · barrada em 91 de 99 buscas hoje
+- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 92 de 100 buscas hoje
 - Americanas: ok, 13 itens
 - Fast Shop: ok, 6 itens
 - Webcontinental: ok, 50 itens
@@ -42,9 +39,9 @@ Telegram: sem mensagem nesta varredura
 - Zoom: ok, 27 itens
 - Promobit: ok, 10 itens
 - Gatry: ok, 0 itens (38 ofertas no feed)
-- Telegram: ok, 100 itens (23 de 23 canais)
+- Telegram: ok, 96 itens (23 de 23 canais)
 - Leilões: ok, 1 itens (3 de 3 sites)
 
-Descartados: 138 não é console PS5, 3 preço fora da faixa de PS5 com leitor de disco
+Descartados: 113 não é console PS5, 2 preço fora da faixa de PS5 com leitor de disco
 
 Painel: https://hugovfa2017.github.io/passagens-monitor/ps5/
