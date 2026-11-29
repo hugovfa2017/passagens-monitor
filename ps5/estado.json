@@ -357,7 +357,7 @@
    "publicado": "2026-11-29T14:48:35-0300",
    "canal": "Jogo Barato",
    "preco_de": null,
-   "idade_h": 5.4
+   "idade_h": 5.5
   },
   "promobit-3276873": {
    "fonte": "Promobit",
@@ -374,7 +374,7 @@
    "ressalvas": [],
    "id": "promobit-3276873",
    "publicado": "2026-11-29T14:49:04-0300",
-   "idade_h": 5.4
+   "idade_h": 5.5
   },
   "promobit-3276934": {
    "fonte": "Promobit",
@@ -391,7 +391,7 @@
    "ressalvas": [],
    "id": "promobit-3276934",
    "publicado": "2026-11-29T15:18:15-0300",
-   "idade_h": 4.9
+   "idade_h": 5.0
   },
   "tg-promobyteacheips5/7054-0": {
    "fonte": "Telegram",
@@ -410,7 +410,7 @@
    "publicado": "2026-11-29T15:57:42-0300",
    "canal": "Promobyte Achei PS5",
    "preco_de": null,
-   "idade_h": 4.2
+   "idade_h": 4.4
   },
   "promobit-3277161": {
    "fonte": "Promobit",
@@ -446,7 +446,7 @@
    "publicado": "2026-11-29T16:57:46-0300",
    "canal": "Jogo Barato",
    "preco_de": null,
-   "idade_h": 3.2
+   "idade_h": 3.4
   },
   "tg-jogobarato/112911-0": {
    "fonte": "Telegram",
@@ -465,7 +465,7 @@
    "publicado": "2026-11-29T16:59:06-0300",
    "canal": "Jogo Barato",
    "preco_de": null,
-   "idade_h": 3.2
+   "idade_h": 3.4
   },
   "promobit-3277264": {
    "fonte": "Promobit",
@@ -482,7 +482,7 @@
    "ressalvas": [],
    "id": "promobit-3277264",
    "publicado": "2026-11-29T17:04:02-0300",
-   "idade_h": 3.1
+   "idade_h": 3.3
   },
   "promobit-3277262": {
    "fonte": "Promobit",
@@ -499,7 +499,7 @@
    "ressalvas": [],
    "id": "promobit-3277262",
    "publicado": "2026-11-29T17:03:34-0300",
-   "idade_h": 3.1
+   "idade_h": 3.3
   },
   "promobit-3277345": {
    "fonte": "Promobit",
@@ -516,7 +516,7 @@
    "ressalvas": [],
    "id": "promobit-3277345",
    "publicado": "2026-11-29T17:41:05-0300",
-   "idade_h": 2.5
+   "idade_h": 2.7
   },
   "promobit-3277333": {
    "fonte": "Promobit",
@@ -533,7 +533,7 @@
    "ressalvas": [],
    "id": "promobit-3277333",
    "publicado": "2026-11-29T17:35:06-0300",
-   "idade_h": 2.6
+   "idade_h": 2.8
   },
   "promobit-3277395": {
    "fonte": "Promobit",
@@ -550,7 +550,7 @@
    "ressalvas": [],
    "id": "promobit-3277395",
    "publicado": "2026-11-29T18:01:06-0300",
-   "idade_h": 2.2
+   "idade_h": 2.3
   },
   "promobit-3277531": {
    "fonte": "Promobit",
@@ -567,7 +567,43 @@
    "ressalvas": [],
    "id": "promobit-3277531",
    "publicado": "2026-11-29T18:34:12-0300",
-   "idade_h": 1.6
+   "idade_h": 1.8
+  },
+  "promobit-3277837": {
+   "fonte": "Promobit",
+   "loja": "Amazon",
+   "titulo": "The Last of Us Part II Remastered - PS5 (Mídia Física)",
+   "preco": 145.9,
+   "link": "https://www.promobit.com.br/oferta/the-last-of-us-part-ii-remastered-ps5-midia-fisica-3277837/",
+   "tipo": "postada",
+   "origem": "promobit",
+   "cupom": null,
+   "cupom_origem": null,
+   "preco_sem_cupom": null,
+   "obs": "postado no Promobit",
+   "ressalvas": [],
+   "id": "promobit-3277837",
+   "publicado": "2026-11-29T20:14:07-0300",
+   "idade_h": 0.1
+  },
+  "tg-jogobarato/112914-0": {
+   "fonte": "Telegram",
+   "loja": "Amazon",
+   "titulo": "Console PlayStation 5 Slim Digital",
+   "preco": 3732.55,
+   "link": "https://t.me/jogobarato/112914",
+   "tipo": "grupo",
+   "origem": "jogobarato",
+   "cupom": null,
+   "cupom_origem": null,
+   "preco_sem_cupom": null,
+   "obs": "postado no canal Jogo Barato",
+   "ressalvas": [],
+   "id": "tg-jogobarato/112914-0",
+   "publicado": "2026-11-29T20:16:28-0300",
+   "canal": "Jogo Barato",
+   "preco_de": null,
+   "idade_h": 0.1
   }
  },
  "alertados": {
@@ -615,81 +651,81 @@
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 122,
+   "buscas": 123,
    "barradas": 0
   },
   "Amazon": {
-   "falhas": 3,
+   "falhas": 4,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 122,
-   "barradas": 111
+   "buscas": 123,
+   "barradas": 112
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 122,
+   "buscas": 123,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 122,
+   "buscas": 123,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 122,
+   "buscas": 123,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 122,
+   "buscas": 123,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 122,
+   "buscas": 123,
    "barradas": 0
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 122,
+   "buscas": 123,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 122,
+   "buscas": 123,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 122,
+   "buscas": 123,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 122,
+   "buscas": 123,
    "barradas": 0
   }
  },
- "ultima": "2026-11-29T20:10:20-03:00",
+ "ultima": "2026-11-29T20:20:22-03:00",
  "pular": [],
  "resumo_dia": "2026-11-29",
  "encerradas": {},
