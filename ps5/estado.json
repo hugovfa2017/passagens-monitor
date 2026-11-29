@@ -1,22 +1,5 @@
 {
  "postadas": {
-  "promobit-3272284": {
-   "fonte": "Promobit",
-   "loja": "Amazon",
-   "titulo": "Star Wars Galactic Racer: Deluxe Edition - PlayStation 5",
-   "preco": 252.0,
-   "link": "https://www.promobit.com.br/oferta/star-wars-galactic-racer-deluxe-edition-playstation-5-3272284/",
-   "tipo": "postada",
-   "origem": "promobit",
-   "cupom": null,
-   "cupom_origem": null,
-   "preco_sem_cupom": null,
-   "obs": "postado no Promobit",
-   "ressalvas": [],
-   "id": "promobit-3272284",
-   "publicado": "2026-11-28T01:09:06-0300",
-   "idade_h": 9.0
-  },
   "promobit-3272317": {
    "fonte": "Promobit",
    "loja": "Magazine Luiza",
@@ -32,7 +15,7 @@
    "ressalvas": [],
    "id": "promobit-3272317",
    "publicado": "2026-11-28T01:48:04-0300",
-   "idade_h": 35.2
+   "idade_h": 35.4
   },
   "promobit-3272490": {
    "fonte": "Promobit",
@@ -134,7 +117,7 @@
    "ressalvas": [],
    "id": "promobit-3272602",
    "publicado": "2026-11-28T09:16:47-0300",
-   "idade_h": 27.7
+   "idade_h": 27.9
   },
   "promobit-3272641": {
    "fonte": "Promobit",
@@ -202,7 +185,7 @@
    "ressalvas": [],
    "id": "promobit-3272788",
    "publicado": "2026-11-28T10:09:08-0300",
-   "idade_h": 26.9
+   "idade_h": 27.0
   },
   "promobit-3272892": {
    "fonte": "Promobit",
@@ -236,7 +219,7 @@
    "ressalvas": [],
    "id": "promobit-3272957",
    "publicado": "2026-11-28T10:47:13-0300",
-   "idade_h": 26.2
+   "idade_h": 26.4
   },
   "promobit-3273106": {
    "fonte": "Promobit",
@@ -253,7 +236,7 @@
    "ressalvas": [],
    "id": "promobit-3273106",
    "publicado": "2026-11-28T11:22:17-0300",
-   "idade_h": 25.6
+   "idade_h": 25.8
   },
   "promobit-3273308": {
    "fonte": "Promobit",
@@ -270,7 +253,7 @@
    "ressalvas": [],
    "id": "promobit-3273308",
    "publicado": "2026-11-28T12:12:35-0300",
-   "idade_h": 24.8
+   "idade_h": 25.0
   },
   "promobit-3273953": {
    "fonte": "Promobit",
@@ -304,7 +287,7 @@
    "ressalvas": [],
    "id": "promobit-3274489",
    "publicado": "2026-11-28T16:15:26-0300",
-   "idade_h": 20.8
+   "idade_h": 20.9
   },
   "promobit-3274538": {
    "fonte": "Promobit",
@@ -321,7 +304,7 @@
    "ressalvas": [],
    "id": "promobit-3274538",
    "publicado": "2026-11-28T16:30:51-0300",
-   "idade_h": 20.5
+   "idade_h": 20.7
   },
   "promobit-3274664": {
    "fonte": "Promobit",
@@ -355,7 +338,7 @@
    "ressalvas": [],
    "id": "promobit-3275009",
    "publicado": "2026-11-28T18:50:22-0300",
-   "idade_h": 18.2
+   "idade_h": 18.3
   },
   "promobit-3275844": {
    "fonte": "Promobit",
@@ -420,81 +403,81 @@
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 79,
+   "buscas": 80,
    "barradas": 0
   },
   "Amazon": {
-   "falhas": 0,
+   "falhas": 1,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 79,
-   "barradas": 73
+   "buscas": 80,
+   "barradas": 74
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 79,
+   "buscas": 80,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 79,
+   "buscas": 80,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 79,
+   "buscas": 80,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 79,
+   "buscas": 80,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 79,
+   "buscas": 80,
    "barradas": 0
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 79,
+   "buscas": 80,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 79,
+   "buscas": 80,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 79,
+   "buscas": 80,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 79,
+   "buscas": 80,
    "barradas": 0
   }
  },
- "ultima": "2026-11-29T13:00:32-03:00",
+ "ultima": "2026-11-29T13:10:21-03:00",
  "pular": [],
  "resumo_dia": "2026-11-29",
  "encerradas": {},
@@ -503,14 +486,14 @@
    "loja": "Amazon",
    "modelo": "digital",
    "preco": 4369.9,
-   "link": "https://www.amazon.com.br/dp/B0FPGF9J2J",
+   "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
    "titulo": "PlayStation®5 Slim Digital 825GB – Pacote ASTRO BOT e Gran Turismo 7"
   },
   {
    "loja": "Amazon",
    "modelo": "leitor",
-   "preco": 4699.0,
-   "link": "https://www.amazon.com.br/dp/B0F8R9NDXC",
+   "preco": 4699,
+   "link": "https://www.zoom.com.br/console-de-video-game/playstation-5-slim-1tb-bundle-astro-bot-gran-turismo-7",
    "titulo": "PlayStation®5 Slim Disk - Pacote ASTRO BOT e Gran Turismo 7"
   },
   {
