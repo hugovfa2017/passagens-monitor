@@ -219,7 +219,7 @@
    "ressalvas": [],
    "id": "promobit-3273106",
    "publicado": "2026-11-28T11:22:17-0300",
-   "idade_h": 29.5
+   "idade_h": 29.6
   },
   "promobit-3273308": {
    "fonte": "Promobit",
@@ -236,7 +236,7 @@
    "ressalvas": [],
    "id": "promobit-3273308",
    "publicado": "2026-11-28T12:12:35-0300",
-   "idade_h": 28.6
+   "idade_h": 28.8
   },
   "promobit-3273953": {
    "fonte": "Promobit",
@@ -270,7 +270,7 @@
    "ressalvas": [],
    "id": "promobit-3274489",
    "publicado": "2026-11-28T16:15:26-0300",
-   "idade_h": 24.6
+   "idade_h": 24.8
   },
   "promobit-3274538": {
    "fonte": "Promobit",
@@ -287,7 +287,7 @@
    "ressalvas": [],
    "id": "promobit-3274538",
    "publicado": "2026-11-28T16:30:51-0300",
-   "idade_h": 24.3
+   "idade_h": 24.5
   },
   "promobit-3274664": {
    "fonte": "Promobit",
@@ -321,7 +321,7 @@
    "ressalvas": [],
    "id": "promobit-3275009",
    "publicado": "2026-11-28T18:50:22-0300",
-   "idade_h": 22.0
+   "idade_h": 22.2
   },
   "promobit-3275844": {
    "fonte": "Promobit",
@@ -357,7 +357,7 @@
    "publicado": "2026-11-29T14:48:35-0300",
    "canal": "Jogo Barato",
    "preco_de": null,
-   "idade_h": 2.0
+   "idade_h": 2.2
   },
   "promobit-3276873": {
    "fonte": "Promobit",
@@ -374,7 +374,7 @@
    "ressalvas": [],
    "id": "promobit-3276873",
    "publicado": "2026-11-29T14:49:04-0300",
-   "idade_h": 2.0
+   "idade_h": 2.2
   },
   "promobit-3276934": {
    "fonte": "Promobit",
@@ -391,7 +391,7 @@
    "ressalvas": [],
    "id": "promobit-3276934",
    "publicado": "2026-11-29T15:18:15-0300",
-   "idade_h": 1.5
+   "idade_h": 1.7
   },
   "tg-promobyteacheips5/7054-0": {
    "fonte": "Telegram",
@@ -410,7 +410,7 @@
    "publicado": "2026-11-29T15:57:42-0300",
    "canal": "Promobyte Achei PS5",
    "preco_de": null,
-   "idade_h": 0.9
+   "idade_h": 1.0
   },
   "promobit-3277161": {
    "fonte": "Promobit",
@@ -427,7 +427,45 @@
    "ressalvas": [],
    "id": "promobit-3277161",
    "publicado": "2026-11-29T16:24:04-0300",
-   "idade_h": 0.4
+   "idade_h": 0.6
+  },
+  "tg-jogobarato/112910-0": {
+   "fonte": "Telegram",
+   "loja": "Aliexpress",
+   "titulo": "Console Playstation 5 Slim (com leitor)",
+   "preco": 4303.0,
+   "link": "https://t.me/jogobarato/112910",
+   "tipo": "grupo",
+   "origem": "jogobarato",
+   "cupom": "BLACKAE9",
+   "cupom_origem": "postado",
+   "preco_sem_cupom": null,
+   "obs": "postado no canal Jogo Barato",
+   "ressalvas": [],
+   "id": "tg-jogobarato/112910-0",
+   "publicado": "2026-11-29T16:57:46-0300",
+   "canal": "Jogo Barato",
+   "preco_de": null,
+   "idade_h": 0.0
+  },
+  "tg-jogobarato/112911-0": {
+   "fonte": "Telegram",
+   "loja": "Aliexpress",
+   "titulo": "Console Playstation 5 Slim (com leitor)",
+   "preco": 4253.76,
+   "link": "https://t.me/jogobarato/112911",
+   "tipo": "grupo",
+   "origem": "jogobarato",
+   "cupom": "BLACK800",
+   "cupom_origem": "postado",
+   "preco_sem_cupom": null,
+   "obs": "postado no canal Jogo Barato",
+   "ressalvas": [],
+   "id": "tg-jogobarato/112911-0",
+   "publicado": "2026-11-29T16:59:06-0300",
+   "canal": "Jogo Barato",
+   "preco_de": null,
+   "idade_h": 0.0
   }
  },
  "alertados": {
@@ -475,81 +513,81 @@
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 102,
+   "buscas": 103,
    "barradas": 0
   },
   "Amazon": {
-   "falhas": 3,
+   "falhas": 4,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 102,
-   "barradas": 94
+   "buscas": 103,
+   "barradas": 95
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 102,
+   "buscas": 103,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 102,
+   "buscas": 103,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 102,
+   "buscas": 103,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 102,
+   "buscas": 103,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 102,
+   "buscas": 103,
    "barradas": 0
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 102,
+   "buscas": 103,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 102,
+   "buscas": 103,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 102,
+   "buscas": 103,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 102,
+   "buscas": 103,
    "barradas": 0
   }
  },
- "ultima": "2026-11-29T16:49:17-03:00",
+ "ultima": "2026-11-29T17:00:28-03:00",
  "pular": [],
  "resumo_dia": "2026-11-29",
  "encerradas": {},
@@ -606,9 +644,9 @@
   {
    "loja": "Magazine Luiza",
    "modelo": "digital",
-   "preco": 4161.42,
-   "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
-   "titulo": "Console Sony PlayStation 5, SSD 825GB, Controle Sem Fio DualSense + 2"
+   "preco": 5403.85,
+   "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-4k",
+   "titulo": "Console Sony PlayStation 5 Edição Digital Slim, SSD 825GB, Controle Du"
   },
   {
    "loja": "Magazine Luiza",
