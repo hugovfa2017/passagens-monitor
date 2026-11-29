@@ -357,7 +357,7 @@
    "publicado": "2026-11-29T14:48:35-0300",
    "canal": "Jogo Barato",
    "preco_de": null,
-   "idade_h": 3.7
+   "idade_h": 3.9
   },
   "promobit-3276873": {
    "fonte": "Promobit",
@@ -374,7 +374,7 @@
    "ressalvas": [],
    "id": "promobit-3276873",
    "publicado": "2026-11-29T14:49:04-0300",
-   "idade_h": 3.7
+   "idade_h": 3.9
   },
   "promobit-3276934": {
    "fonte": "Promobit",
@@ -391,7 +391,7 @@
    "ressalvas": [],
    "id": "promobit-3276934",
    "publicado": "2026-11-29T15:18:15-0300",
-   "idade_h": 3.2
+   "idade_h": 3.4
   },
   "tg-promobyteacheips5/7054-0": {
    "fonte": "Telegram",
@@ -410,7 +410,7 @@
    "publicado": "2026-11-29T15:57:42-0300",
    "canal": "Promobyte Achei PS5",
    "preco_de": null,
-   "idade_h": 2.5
+   "idade_h": 2.7
   },
   "promobit-3277161": {
    "fonte": "Promobit",
@@ -427,7 +427,7 @@
    "ressalvas": [],
    "id": "promobit-3277161",
    "publicado": "2026-11-29T16:24:04-0300",
-   "idade_h": 2.1
+   "idade_h": 2.3
   },
   "tg-jogobarato/112910-0": {
    "fonte": "Telegram",
@@ -446,7 +446,7 @@
    "publicado": "2026-11-29T16:57:46-0300",
    "canal": "Jogo Barato",
    "preco_de": null,
-   "idade_h": 1.5
+   "idade_h": 1.7
   },
   "tg-jogobarato/112911-0": {
    "fonte": "Telegram",
@@ -465,7 +465,7 @@
    "publicado": "2026-11-29T16:59:06-0300",
    "canal": "Jogo Barato",
    "preco_de": null,
-   "idade_h": 1.5
+   "idade_h": 1.7
   },
   "promobit-3277264": {
    "fonte": "Promobit",
@@ -482,7 +482,7 @@
    "ressalvas": [],
    "id": "promobit-3277264",
    "publicado": "2026-11-29T17:04:02-0300",
-   "idade_h": 1.4
+   "idade_h": 1.6
   },
   "promobit-3277262": {
    "fonte": "Promobit",
@@ -499,7 +499,7 @@
    "ressalvas": [],
    "id": "promobit-3277262",
    "publicado": "2026-11-29T17:03:34-0300",
-   "idade_h": 1.4
+   "idade_h": 1.6
   },
   "promobit-3277345": {
    "fonte": "Promobit",
@@ -516,7 +516,7 @@
    "ressalvas": [],
    "id": "promobit-3277345",
    "publicado": "2026-11-29T17:41:05-0300",
-   "idade_h": 0.8
+   "idade_h": 1.0
   },
   "promobit-3277333": {
    "fonte": "Promobit",
@@ -533,7 +533,7 @@
    "ressalvas": [],
    "id": "promobit-3277333",
    "publicado": "2026-11-29T17:35:06-0300",
-   "idade_h": 0.9
+   "idade_h": 1.1
   },
   "promobit-3277395": {
    "fonte": "Promobit",
@@ -550,7 +550,7 @@
    "ressalvas": [],
    "id": "promobit-3277395",
    "publicado": "2026-11-29T18:01:06-0300",
-   "idade_h": 0.5
+   "idade_h": 0.7
   }
  },
  "alertados": {
@@ -598,81 +598,81 @@
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 112,
+   "buscas": 113,
    "barradas": 0
   },
   "Amazon": {
-   "falhas": 13,
+   "falhas": 14,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 112,
-   "barradas": 104
+   "buscas": 113,
+   "barradas": 105
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 112,
+   "buscas": 113,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 112,
+   "buscas": 113,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 112,
+   "buscas": 113,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 112,
+   "buscas": 113,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 112,
+   "buscas": 113,
    "barradas": 0
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 112,
+   "buscas": 113,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 112,
+   "buscas": 113,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 112,
+   "buscas": 113,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 112,
+   "buscas": 113,
    "barradas": 0
   }
  },
- "ultima": "2026-11-29T18:30:25-03:00",
+ "ultima": "2026-11-29T18:40:20-03:00",
  "pular": [],
  "resumo_dia": "2026-11-29",
  "encerradas": {},
@@ -723,8 +723,8 @@
    "loja": "KaBuM!",
    "modelo": "leitor",
    "preco": 4698,
-   "link": "https://www.kabum.com.br/produto/1095505/console-sony-playstation-5-com-leitor-de-discos-ssd-1tb-jogo-ea-sports-fc-26-ps5",
-   "titulo": "Console Sony PlayStation 5, Com Leitor de Discos, SSD 1TB + Jogo EA Sports FC 26, PS5"
+   "link": "https://www.kabum.com.br/produto/1095506/console-sony-playstation-5-com-leitor-de-discos-ssd-1tb-jogo-marvels-wolverine-ps5",
+   "titulo": "Console Sony PlayStation 5, Com Leitor de Discos, SSD 1TB + Jogo Marvel's Wolverine, PS5"
   },
   {
    "loja": "Magazine Luiza",
