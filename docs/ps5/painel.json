@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29 15:20",
+ "atualizado": "2026-11-29 15:30",
  "mais_barato": {
   "modelo": "digital",
   "fonte": "Zoom",
@@ -159,7 +159,7 @@
      "link": "https://t.me/jogobarato/112908",
      "obs": "postado no canal Jogo Barato",
      "detalhes": "",
-     "idade_h": 0.5,
+     "idade_h": 0.7,
      "tipo": "grupo",
      "condicao": "novo",
      "confianca": "C",
@@ -168,7 +168,7 @@
       {
        "fonte": "Jogo Barato",
        "link": "https://t.me/jogobarato/112908",
-       "idade_h": 0.5,
+       "idade_h": 0.7,
        "tipo": "grupo"
       }
      ],
@@ -659,27 +659,27 @@
     },
     {
      "modelo": "leitor",
-     "fonte": "Zoom",
-     "loja": "Amazon",
-     "titulo": "Console PlayStation 5",
-     "preco": 5699.9,
+     "fonte": "KaBuM!",
+     "loja": "KaBuM! · MM SANTOS DO BRASIL",
+     "titulo": "Console Sony Playstation 5 Standard 825gb E Leitor De Blue Ray",
+     "preco": 5799,
      "preco_sem_cupom": null,
      "cupom": null,
      "cupom_origem": null,
-     "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-sony",
-     "obs": "à vista",
+     "link": "https://www.kabum.com.br/produto/1064155/console-sony-playstation-5-standard-825gb-e-leitor-de-blue-ray",
+     "obs": "à vista no Pix",
      "detalhes": "",
      "idade_h": null,
-     "tipo": "comparador",
+     "tipo": "loja",
      "condicao": "novo",
      "confianca": "A",
      "ressalvas": [],
      "visto_em": [
       {
-       "fonte": "Zoom",
-       "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-sony",
+       "fonte": "KaBuM!",
+       "link": "https://www.kabum.com.br/produto/1064155/console-sony-playstation-5-standard-825gb-e-leitor-de-blue-ray",
        "idade_h": null,
-       "tipo": "comparador"
+       "tipo": "loja"
       }
      ],
      "n_vistos": 1,
@@ -860,7 +860,7 @@
      "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
      "obs": "à vista",
      "detalhes": "com jogo/extra",
-     "idade_h": null,
+     "idade_h": 0.2,
      "tipo": "comparador",
      "condicao": "novo",
      "confianca": "A",
@@ -871,9 +871,15 @@
        "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
        "idade_h": null,
        "tipo": "comparador"
+      },
+      {
+       "fonte": "Promobit",
+       "link": "https://www.promobit.com.br/oferta/playstation5-slim-digital-825gb-pacote-astro-bot-e-gran-turismo-7-3276934/",
+       "idade_h": 0.2,
+       "tipo": "postada"
       }
      ],
-     "n_vistos": 1,
+     "n_vistos": 2,
      "cupom_citado": null
     },
     {
@@ -1062,7 +1068,7 @@
      "link": "https://www.promobit.com.br/oferta/sony-playstation-5-slim-cfi-2015b-825gb-digital-cor-branco-2023-3273953/",
      "obs": "postado no Promobit (saiu da lista; pode ter acabado)",
      "detalhes": "",
-     "idade_h": 25.2,
+     "idade_h": 25.4,
      "tipo": "postada",
      "condicao": "novo",
      "confianca": "B",
@@ -1071,7 +1077,7 @@
       {
        "fonte": "Promobit",
        "link": "https://www.promobit.com.br/oferta/sony-playstation-5-slim-cfi-2015b-825gb-digital-cor-branco-2023-3273953/",
-       "idade_h": 25.2,
+       "idade_h": 25.4,
        "tipo": "postada"
       }
      ],
@@ -16617,6 +16623,18 @@
    "pro": "7999",
    "pro_cupom": "",
    "pro_loja": "KaBuM!"
+  },
+  {
+   "data_hora": "2026-11-29 15:30",
+   "leitor": "4284.0",
+   "leitor_cupom": "",
+   "leitor_loja": "Webcontinental · Lojas Colombo SA",
+   "digital": "4161.42",
+   "digital_cupom": "4458.03",
+   "digital_loja": "Magazine Luiza",
+   "pro": "7999",
+   "pro_cupom": "",
+   "pro_loja": "KaBuM!"
   }
  ],
  "cupons_teste": {
@@ -16845,105 +16863,105 @@
  "fontes": {
   "KaBuM!": {
    "ok": true,
-   "segundos": 0.4,
+   "segundos": 0.5,
    "ofertas": 39,
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 93
+   "buscas_hoje": 94
   },
   "Amazon": {
    "ok": false,
    "erro": "Bloqueado: HTTP 503 (barrou o robô)",
-   "segundos": 0.2,
+   "segundos": 0.4,
    "tipo": "loja",
-   "falhas_seguidas": 3,
-   "barradas_hoje": 86,
-   "buscas_hoje": 93
+   "falhas_seguidas": 4,
+   "barradas_hoje": 87,
+   "buscas_hoje": 94
   },
   "Americanas": {
    "ok": true,
-   "segundos": 1.0,
+   "segundos": 1.6,
    "ofertas": 13,
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 93
+   "buscas_hoje": 94
   },
   "Fast Shop": {
    "ok": true,
-   "segundos": 1.4,
+   "segundos": 0.8,
    "ofertas": 6,
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 93
+   "buscas_hoje": 94
   },
   "Webcontinental": {
    "ok": true,
-   "segundos": 0.9,
+   "segundos": 1.3,
    "ofertas": 50,
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 93
+   "buscas_hoje": 94
   },
   "Bemol": {
    "ok": true,
-   "segundos": 1.2,
+   "segundos": 1.8,
    "ofertas": 3,
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 93
+   "buscas_hoje": 94
   },
   "Zoom": {
    "ok": true,
-   "segundos": 4.6,
+   "segundos": 4.7,
    "ofertas": 27,
    "tipo": "comparador",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 93
+   "buscas_hoje": 94
   },
   "Promobit": {
    "ok": true,
-   "segundos": 1.3,
+   "segundos": 1.5,
    "ofertas": 10,
    "tipo": "postada",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 93
+   "buscas_hoje": 94
   },
   "Gatry": {
    "ok": true,
-   "segundos": 0.1,
+   "segundos": 0.3,
    "ofertas": 0,
    "tipo": "postada",
    "detalhe": "38 ofertas no feed",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 93
+   "buscas_hoje": 94
   },
   "Telegram": {
    "ok": true,
-   "segundos": 20.2,
+   "segundos": 25.7,
    "ofertas": 101,
    "tipo": "grupo",
    "detalhe": "23 de 23 canais",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 93
+   "buscas_hoje": 94
   },
   "Leilões": {
    "ok": true,
-   "segundos": 4.6,
+   "segundos": 5.1,
    "ofertas": 1,
    "tipo": "leilão",
    "detalhe": "3 de 3 sites",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 93
+   "buscas_hoje": 94
   },
   "Cupons (Promobit)": {
    "ok": true,
