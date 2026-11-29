@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-11-29 10:32",
+  "quando": "2026-11-29 11:27",
   "alerta": null,
   "ordem": [
    "REC"
@@ -39,7 +39,7 @@
     "buscas": 9,
     "voos": 0,
     "conferidos": 0,
-    "ofertas": 1,
+    "ofertas": 2,
     "bloqueio": null,
     "listas": {
      "vazias": 9,
@@ -48,16 +48,16 @@
     },
     "diretos": {
      "telas": 2,
-     "lidas": 1
+     "lidas": 2
     },
     "sem_preco": {},
-    "seg": 107
+    "seg": 104
    },
-   "Vai de Promo": {
+   "MaxMilhas": {
     "buscas": 2,
     "com_voo": 2
    },
-   "MaxMilhas": {
+   "Vai de Promo": {
     "buscas": 2,
     "com_voo": 2
    },
@@ -80,7 +80,7 @@
   },
   "taxa_mala": {
    "Gol": 136,
-   "LATAM": 98
+   "LATAM": 81
   },
   "grupos": [
    {
@@ -422,7 +422,8 @@
   "momento": {
    "sinal": "acompanhar",
    "motivos": [
-    "R$510 acima do menor de 5 dias (R$388)"
+    "R$510 acima do menor de 5 dias (R$388)",
+    "para o Google, preço normal (a rota costuma ficar entre R$1.525 e R$4.250)"
    ]
   },
   "fora": null,
