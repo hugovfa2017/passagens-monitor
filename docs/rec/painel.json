@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-11-29 14:28",
+  "quando": "2026-11-29 15:27",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,33 +37,33 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 240,
+    "voos": 319,
     "conferidos": 10,
-    "ofertas": 12,
+    "ofertas": 11,
     "bloqueio": null,
     "listas": {
-     "vazias": 2,
-     "repetidas": 4,
-     "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | Recife REC | São Paulo GRU CGH · Campinas VCP | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
+     "vazias": 0,
+     "repetidas": 2,
+     "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | São Paulo GRU CGH · Campinas VCP | Recife REC | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
     },
     "diretos": {
      "telas": 11,
-     "lidas": 11
+     "lidas": 10
     },
     "sem_preco": {},
-    "seg": 121
+    "seg": 69
    },
    "MaxMilhas": {
-    "buscas": 7,
-    "com_voo": 6
+    "buscas": 8,
+    "com_voo": 8
    },
    "Vai de Promo": {
-    "buscas": 7,
-    "com_voo": 7
+    "buscas": 8,
+    "com_voo": 8
    },
    "Zupper": {
-    "buscas": 7,
-    "com_voo": 7
+    "buscas": 8,
+    "com_voo": 8
    },
    "123milhas": {
     "buscas": 4,
@@ -82,7 +82,7 @@
   },
   "taxa_mala": {
    "Gol": 136,
-   "LATAM": 83
+   "LATAM": 81
   },
   "grupos": [
    {
@@ -401,7 +401,7 @@
   "d": "2026-12-20",
   "dia": "dom 20/12",
   "ne": "REC",
-  "pp": 1112,
+  "pp": 1525,
   "conf": true
  },
  {
@@ -790,7 +790,7 @@
   "d": "2027-01-10",
   "dia": "dom 10/01",
   "ne": "REC",
-  "pp": 1144,
+  "pp": 1061,
   "conf": true
  },
  {
@@ -799,7 +799,7 @@
   "d": "2027-01-11",
   "dia": "seg 11/01",
   "ne": "REC",
-  "pp": 1334,
+  "pp": 1001,
   "conf": true
  },
  {
@@ -807,6 +807,15 @@
   "serie": "r.volta",
   "d": "2027-01-12",
   "dia": "ter 12/01",
+  "ne": "REC",
+  "pp": 898,
+  "conf": true
+ },
+ {
+  "tipo": "celula",
+  "serie": "r.volta",
+  "d": "2027-01-13",
+  "dia": "qua 13/01",
   "ne": "REC",
   "pp": 898,
   "conf": true
