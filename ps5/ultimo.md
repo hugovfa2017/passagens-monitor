@@ -1,9 +1,9 @@
-# PS5 — última varredura: 2026-11-29 10:50 (hora de Brasília)
+# PS5 — última varredura: 2026-11-29 10:57 (hora de Brasília)
 
-**Mais barato agora:** PS5 Digital por R$ 3.999 na Amazon · assinante Prime, parcelado, post com mais de um preço, visto em 7 lugares, postado há 10h
+**Mais barato agora:** PS5 Digital por R$ 3.999 na Amazon · assinante Prime, parcelado, post com mais de um preço, visto em 7 lugares, postado há 11h
 
 - **PS5 com leitor de disco**: R$ 4.284 na Webcontinental · Lojas Colombo SA · à vista no Pix, visto em 2 lugares
-- **PS5 Digital**: R$ 3.999 na Amazon · assinante Prime, parcelado, post com mais de um preço, visto em 7 lugares, postado há 10h
+- **PS5 Digital**: R$ 3.999 na Amazon · assinante Prime, parcelado, post com mais de um preço, visto em 7 lugares, postado há 11h
 - **PS5 Pro**: R$ 7.999 na KaBuM! · à vista no Pix, visto em 2 lugares
 
 ## Alertas
@@ -33,7 +33,7 @@ Telegram: sem mensagem nesta varredura
 ## Fontes
 
 - KaBuM!: ok, 37 itens
-- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 61 de 66 buscas hoje
+- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 62 de 67 buscas hoje
 - Americanas: ok, 13 itens
 - Fast Shop: ok, 6 itens
 - Webcontinental: ok, 50 itens
