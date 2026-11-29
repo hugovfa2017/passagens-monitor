@@ -1,4 +1,4 @@
-# PS5 — última varredura: 2026-11-29 11:50 (hora de Brasília)
+# PS5 — última varredura: 2026-11-29 12:00 (hora de Brasília)
 
 **Mais barato agora:** PS5 Digital por R$ 3.999 na Amazon · assinante Prime, parcelado, post com mais de um preço, visto em 7 lugares, postado há 12h
 
@@ -15,8 +15,8 @@ Telegram: sem mensagem nesta varredura
 ## Cupons para testar no carrinho (não confirmados para console)
 
 - Magazine Luiza: `INFLU150BLACK` (Cupom de desconto Magalu: R$ 150 OFF em todo o site) → PS5 Digital de R$ 4.258,22 por ~R$ 4.108,22; `INFLU100` (Cupom de desconto Magazine Luiza: R$100 OFF em todo o site) → PS5 Digital de R$ 4.258,22 por ~R$ 4.158,22; `PROMOBIT100` (Cupom de desconto Magazine Luiza: R$ 100 OFF em todo o site) → PS5 Digital de R$ 4.258,22 por ~R$ 4.158,22
+- KaBuM!: `PS100` (Garanta R$ 100 OFF em Fontes de Alimentação com cupom KaBuM!) → PS5 Digital de R$ 4.299 por ~R$ 4.199
 - Amazon: `INFLUPRIME` (Garanta R$150 OFF em todo o site com cupom #Amazon) → PS5 Digital de R$ 4.369,90 por ~R$ 4.219,90
-- KaBuM!: `PS100` (Garanta R$ 100 OFF em Fontes de Alimentação com cupom KaBuM!) → PS5 Digital de R$ 4.370,07 por ~R$ 4.270,07
 - Americanas: `PROMOBIT` (Cupom de desconto Americanas: R$ 250 OFF em todo o site) → PS5 Digital de R$ 4.654,05 por ~R$ 4.404,05
 - Mercado Livre: `WEUYRUE` (R$120 OFF em compras acima de R$799 Cupom: «WEUYRUE»); `PLSPQEWMAD` (R$60 OFF em compras acima de R$399 Cupom: «PLSPQEWMAD»)
 - ?: `LOTE3DE4` (📱 📱 📱 JOGOS com 20% OFF com cupom LOTE3DE4 na NUUVEM 🎮)
@@ -33,7 +33,7 @@ Telegram: sem mensagem nesta varredura
 ## Fontes
 
 - KaBuM!: ok, 37 itens
-- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 67 de 72 buscas hoje
+- Amazon: falhou (Bloqueado: a Amazon pediu verificação (página sem resultados)) · barrada em 68 de 73 buscas hoje
 - Americanas: ok, 13 itens
 - Fast Shop: ok, 6 itens
 - Webcontinental: ok, 50 itens
