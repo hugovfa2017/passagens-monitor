@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-11-29 16:40",
+ "atualizado": "2026-11-29 16:49",
  "mais_barato": {
   "modelo": "digital",
   "fonte": "Zoom",
@@ -114,7 +114,7 @@
     "link": "https://t.me/promobyteacheips5/7054",
     "obs": "postado no canal Promobyte Achei PS5",
     "detalhes": "com jogo/extra",
-    "idade_h": 0.7,
+    "idade_h": 0.9,
     "tipo": "grupo",
     "condicao": "novo",
     "confianca": "B",
@@ -123,13 +123,13 @@
      {
       "fonte": "Promobyte Achei PS5",
       "link": "https://t.me/promobyteacheips5/7054",
-      "idade_h": 0.7,
+      "idade_h": 0.9,
       "tipo": "grupo"
      },
      {
       "fonte": "Jogo Barato",
       "link": "https://t.me/jogobarato/112908",
-      "idade_h": 1.9,
+      "idade_h": 2.0,
       "tipo": "grupo"
      }
     ],
@@ -192,7 +192,7 @@
      "link": "https://t.me/promobyteacheips5/7054",
      "obs": "postado no canal Promobyte Achei PS5",
      "detalhes": "com jogo/extra",
-     "idade_h": 0.7,
+     "idade_h": 0.9,
      "tipo": "grupo",
      "condicao": "novo",
      "confianca": "B",
@@ -201,13 +201,13 @@
       {
        "fonte": "Promobyte Achei PS5",
        "link": "https://t.me/promobyteacheips5/7054",
-       "idade_h": 0.7,
+       "idade_h": 0.9,
        "tipo": "grupo"
       },
       {
        "fonte": "Jogo Barato",
        "link": "https://t.me/jogobarato/112908",
-       "idade_h": 1.9,
+       "idade_h": 2.0,
        "tipo": "grupo"
       }
      ],
@@ -899,7 +899,7 @@
      "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
      "obs": "à vista",
      "detalhes": "com jogo/extra",
-     "idade_h": 1.4,
+     "idade_h": 1.5,
      "tipo": "comparador",
      "condicao": "novo",
      "confianca": "A",
@@ -914,7 +914,7 @@
       {
        "fonte": "Promobit",
        "link": "https://www.promobit.com.br/oferta/playstation5-slim-digital-825gb-pacote-astro-bot-e-gran-turismo-7-3276934/",
-       "idade_h": 1.4,
+       "idade_h": 1.5,
        "tipo": "postada"
       }
      ],
@@ -1107,7 +1107,7 @@
      "link": "https://www.promobit.com.br/oferta/sony-playstation-5-slim-cfi-2015b-825gb-digital-cor-branco-2023-3273953/",
      "obs": "postado no Promobit (saiu da lista; pode ter acabado)",
      "detalhes": "",
-     "idade_h": 26.6,
+     "idade_h": 26.7,
      "tipo": "postada",
      "condicao": "novo",
      "confianca": "B",
@@ -1116,7 +1116,7 @@
       {
        "fonte": "Promobit",
        "link": "https://www.promobit.com.br/oferta/sony-playstation-5-slim-cfi-2015b-825gb-digital-cor-branco-2023-3273953/",
-       "idade_h": 26.6,
+       "idade_h": 26.7,
        "tipo": "postada"
       }
      ],
@@ -16758,6 +16758,18 @@
    "pro": "7999",
    "pro_cupom": "",
    "pro_loja": "KaBuM!"
+  },
+  {
+   "data_hora": "2026-11-29 16:49",
+   "leitor": "4284.0",
+   "leitor_cupom": "4391.0",
+   "leitor_loja": "Webcontinental · Lojas Colombo SA",
+   "digital": "4161.42",
+   "digital_cupom": "4458.03",
+   "digital_loja": "Magazine Luiza",
+   "pro": "7999",
+   "pro_cupom": "",
+   "pro_loja": "KaBuM!"
   }
  ],
  "cupons_teste": {
@@ -16940,75 +16952,75 @@
  "fontes": {
   "KaBuM!": {
    "ok": true,
-   "segundos": 0.8,
+   "segundos": 0.4,
    "ofertas": 39,
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 101
+   "buscas_hoje": 102
   },
   "Amazon": {
    "ok": false,
    "erro": "Bloqueado: a Amazon pediu verificação (página sem resultados)",
-   "segundos": 0.1,
+   "segundos": 0.3,
    "tipo": "loja",
-   "falhas_seguidas": 2,
-   "barradas_hoje": 93,
-   "buscas_hoje": 101
+   "falhas_seguidas": 3,
+   "barradas_hoje": 94,
+   "buscas_hoje": 102
   },
   "Americanas": {
    "ok": true,
-   "segundos": 1.1,
+   "segundos": 1.4,
    "ofertas": 13,
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 101
+   "buscas_hoje": 102
   },
   "Fast Shop": {
    "ok": true,
-   "segundos": 0.9,
+   "segundos": 0.8,
    "ofertas": 6,
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 101
+   "buscas_hoje": 102
   },
   "Webcontinental": {
    "ok": true,
-   "segundos": 1.1,
+   "segundos": 1.7,
    "ofertas": 50,
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 101
+   "buscas_hoje": 102
   },
   "Bemol": {
    "ok": true,
-   "segundos": 1.4,
+   "segundos": 1.3,
    "ofertas": 3,
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 101
+   "buscas_hoje": 102
   },
   "Zoom": {
    "ok": true,
-   "segundos": 4.3,
+   "segundos": 5.1,
    "ofertas": 27,
    "tipo": "comparador",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 101
+   "buscas_hoje": 102
   },
   "Promobit": {
    "ok": true,
-   "segundos": 1.4,
+   "segundos": 2.6,
    "ofertas": 10,
    "tipo": "postada",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 101
+   "buscas_hoje": 102
   },
   "Gatry": {
    "ok": true,
@@ -17018,27 +17030,27 @@
    "detalhe": "38 ofertas no feed",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 101
+   "buscas_hoje": 102
   },
   "Telegram": {
    "ok": true,
-   "segundos": 27.3,
+   "segundos": 27.0,
    "ofertas": 96,
    "tipo": "grupo",
    "detalhe": "23 de 23 canais",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 101
+   "buscas_hoje": 102
   },
   "Leilões": {
    "ok": true,
-   "segundos": 5.2,
+   "segundos": 5.6,
    "ofertas": 1,
    "tipo": "leilão",
    "detalhe": "3 de 3 sites",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 101
+   "buscas_hoje": 102
   },
   "Cupons (Promobit)": {
    "ok": true,
