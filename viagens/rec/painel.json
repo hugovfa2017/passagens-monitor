@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-11-29 17:27",
+  "quando": "2026-11-29 18:27",
   "alerta": null,
   "ordem": [
    "REC"
@@ -43,15 +43,15 @@
     "bloqueio": null,
     "listas": {
      "vazias": 0,
-     "repetidas": 0,
-     "exemplo": null
+     "repetidas": 2,
+     "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | São Paulo GRU CGH · Campinas VCP | Recife REC | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
     },
     "diretos": {
      "telas": 11,
      "lidas": 11
     },
     "sem_preco": {},
-    "seg": 51
+    "seg": 62
    },
    "MaxMilhas": {
     "buscas": 8,
@@ -65,12 +65,11 @@
     "buscas": 8,
     "com_voo": 8
    },
-   "123milhas": {
-    "buscas": 4,
-    "com_voo": 0,
-    "pulado": true
-   },
    "Viaza": {
+    "buscas": 8,
+    "com_voo": 8
+   },
+   "123milhas": {
     "buscas": 4,
     "com_voo": 0,
     "pulado": true
@@ -462,9 +461,9 @@
    "saida": "03:25",
    "chegada": "06:40",
    "tipo": "direto",
-   "pp": 898,
-   "vend": "Vai de Promo",
-   "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/RECVCP270113/4/0/0/Y/",
+   "pp": 882,
+   "vend": "Viaza",
+   "link": "https://www.viaza.com.br/busca/passagens/ow/rec/vcp?p=4-0-0&dd=2027-01-13",
    "dia": "qua 13/01"
   },
   "comprado": null,
@@ -799,7 +798,7 @@
   "d": "2027-01-11",
   "dia": "seg 11/01",
   "ne": "REC",
-  "pp": 1001,
+  "pp": 1117,
   "conf": true
  },
  {
@@ -808,7 +807,7 @@
   "d": "2027-01-12",
   "dia": "ter 12/01",
   "ne": "REC",
-  "pp": 930,
+  "pp": 914,
   "conf": true
  },
  {
@@ -817,7 +816,7 @@
   "d": "2027-01-13",
   "dia": "qua 13/01",
   "ne": "REC",
-  "pp": 898,
+  "pp": 882,
   "conf": true
  },
  {
