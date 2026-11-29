@@ -1,4 +1,4 @@
-# PS5 — última varredura: 2026-11-29 07:40 (hora de Brasília)
+# PS5 — última varredura: 2026-11-29 07:50 (hora de Brasília)
 
 **Mais barato agora:** PS5 Digital por R$ 3.955,91 na Shopee · confira se é a versão nacional, postado há 20h
 
@@ -33,7 +33,7 @@ Telegram: sem mensagem nesta varredura
 ## Fontes
 
 - KaBuM!: ok, 37 itens
-- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 43 de 47 buscas hoje
+- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 44 de 48 buscas hoje
 - Americanas: ok, 13 itens
 - Fast Shop: ok, 6 itens
 - Webcontinental: ok, 50 itens
@@ -41,7 +41,7 @@ Telegram: sem mensagem nesta varredura
 - Zoom: ok, 27 itens
 - Promobit: ok, 11 itens
 - Gatry: ok, 0 itens (39 ofertas no feed)
-- Telegram: ok, 121 itens (23 de 23 canais)
+- Telegram: ok, 120 itens (23 de 23 canais)
 - Leilões: ok, 1 itens (3 de 3 sites)
 
 Descartados: 129 não é console PS5, 2 preço fora da faixa de PS5 com leitor de disco
