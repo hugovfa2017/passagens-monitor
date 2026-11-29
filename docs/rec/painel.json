@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-11-29 04:33",
+  "quando": "2026-11-29 05:33",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,35 +37,33 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 283,
-    "conferidos": 10,
-    "ofertas": 10,
+    "voos": 287,
+    "conferidos": 11,
+    "ofertas": 11,
     "bloqueio": null,
     "listas": {
      "vazias": 1,
-     "repetidas": 2,
+     "repetidas": 1,
      "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | Recife REC | São Paulo GRU CGH · Campinas VCP | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
     },
     "diretos": {
      "telas": 11,
-     "lidas": 10
+     "lidas": 11
     },
-    "sem_preco": {
-     "tela de compra sem vendedores": 1
-    },
-    "seg": 133
-   },
-   "MaxMilhas": {
-    "buscas": 8,
-    "com_voo": 8
+    "sem_preco": {},
+    "seg": 88
    },
    "Vai de Promo": {
-    "buscas": 8,
-    "com_voo": 8
+    "buscas": 7,
+    "com_voo": 7
+   },
+   "MaxMilhas": {
+    "buscas": 7,
+    "com_voo": 7
    },
    "Zupper": {
-    "buscas": 8,
-    "com_voo": 8
+    "buscas": 7,
+    "com_voo": 7
    },
    "123milhas": {
     "buscas": 4,
@@ -84,7 +82,7 @@
   },
   "taxa_mala": {
    "Gol": 136,
-   "LATAM": 68
+   "LATAM": 69
   },
   "grupos": [
    {
@@ -430,6 +428,19 @@
   "recomendada": {
    "d": "2027-01-12",
    "orig": "REC",
+   "dest": "GRU",
+   "cia": "Gol",
+   "saida": "12:35",
+   "chegada": "18:30",
+   "tipo": "escala 0h40",
+   "pp": 940,
+   "vend": "CIA Gol",
+   "link": "https://www.google.com/travel/flights/booking?tfs=CBwQAhp0EgoyMDI3LTAxLTEyIiAKA1JFQxIKMjAyNy0wMS0xMhoDRkVOKgJHMzIEMTc3NiIgCgNGRU4SCjIwMjctMDEtMTIaA0dSVSoCRzMyBDE3NzVqBwgBEgNSRUNyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABQAFAAUgBcAGCAQsI____________AZgBAg&hl=pt-BR&gl=BR&curr=BRL",
+   "dia": "ter 12/01"
+  },
+  "mais_barata": {
+   "d": "2027-01-12",
+   "orig": "REC",
    "dest": "VCP",
    "cia": "Azul",
    "saida": "03:25",
@@ -440,14 +451,13 @@
    "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/RECVCP270112/4/0/0/Y/",
    "dia": "ter 12/01"
   },
-  "mais_barata": null,
   "comprado": null,
   "lugares": [],
   "momento": {
    "sinal": "acompanhar",
    "motivos": [
-    "R$511 acima do menor de 5 dias (R$388)",
-    "para o Google, preço normal (a rota costuma ficar entre R$1.525 e R$4.250)"
+    "R$103 acima da média de 5 dias (R$837)",
+    "para o Google, preço baixo (a rota costuma ficar entre R$1.500 e R$3.375)"
    ]
   },
   "fora": null,
@@ -735,6 +745,10 @@
    [
     "2026-11-29 04:33",
     899
+   ],
+   [
+    "2026-11-29 05:33",
+    940
    ]
   ]
  },
@@ -745,15 +759,6 @@
   "dia": "dom 10/01",
   "ne": "REC",
   "pp": 1061,
-  "conf": true
- },
- {
-  "tipo": "celula",
-  "serie": "r.volta",
-  "d": "2027-01-11",
-  "dia": "seg 11/01",
-  "ne": "REC",
-  "pp": 930,
   "conf": true
  },
  {
@@ -771,7 +776,7 @@
   "d": "2027-01-13",
   "dia": "qua 13/01",
   "ne": "REC",
-  "pp": 898,
+  "pp": 899,
   "conf": true
  },
  {
@@ -779,7 +784,7 @@
   "grupo": "r",
   "id": "U",
   "nome": "U",
-  "pp": 1814,
+  "pp": 1855,
   "ida": {
    "d": "2026-12-23",
    "orig": "GRU",
@@ -796,14 +801,14 @@
   "volta": {
    "d": "2027-01-12",
    "orig": "REC",
-   "dest": "VCP",
-   "cia": "Azul",
-   "saida": "03:25",
-   "chegada": "06:40",
-   "tipo": "direto",
-   "pp": 899,
-   "vend": "Vai de Promo",
-   "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/RECVCP270112/4/0/0/Y/",
+   "dest": "GRU",
+   "cia": "Gol",
+   "saida": "12:35",
+   "chegada": "18:30",
+   "tipo": "escala 0h40",
+   "pp": 940,
+   "vend": "CIA Gol",
+   "link": "https://www.google.com/travel/flights/booking?tfs=CBwQAhp0EgoyMDI3LTAxLTEyIiAKA1JFQxIKMjAyNy0wMS0xMhoDRkVOKgJHMzIEMTc3NiIgCgNGRU4SCjIwMjctMDEtMTIaA0dSVSoCRzMyBDE3NzVqBwgBEgNSRUNyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABQAFAAUgBcAGCAQsI____________AZgBAg&hl=pt-BR&gl=BR&curr=BRL",
    "dia": "ter 12/01"
   },
   "juntas": null
