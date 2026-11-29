@@ -1,9 +1,9 @@
-# PS5 — última varredura: 2026-11-29 12:00 (hora de Brasília)
+# PS5 — última varredura: 2026-11-29 12:10 (hora de Brasília)
 
-**Mais barato agora:** PS5 Digital por R$ 3.999 na Amazon · assinante Prime, parcelado, post com mais de um preço, visto em 7 lugares, postado há 12h
+**Mais barato agora:** PS5 Digital por R$ 3.999 na Amazon · assinante Prime, parcelado, visto em 4 lugares, postado há 12h
 
 - **PS5 com leitor de disco**: R$ 4.284 na Webcontinental · Lojas Colombo SA · à vista no Pix, visto em 2 lugares
-- **PS5 Digital**: R$ 3.999 na Amazon · assinante Prime, parcelado, post com mais de um preço, visto em 7 lugares, postado há 12h
+- **PS5 Digital**: R$ 3.999 na Amazon · assinante Prime, parcelado, visto em 4 lugares, postado há 12h
 - **PS5 Pro**: R$ 7.999 na KaBuM! · à vista no Pix, visto em 2 lugares
 
 ## Alertas
@@ -33,10 +33,10 @@ Telegram: sem mensagem nesta varredura
 ## Fontes
 
 - KaBuM!: ok, 37 itens
-- Amazon: falhou (Bloqueado: a Amazon pediu verificação (página sem resultados)) · barrada em 68 de 73 buscas hoje
+- Amazon: falhou (Bloqueado: a Amazon pediu verificação (página sem resultados)) · barrada em 69 de 74 buscas hoje
 - Americanas: ok, 13 itens
-- Fast Shop: ok, 6 itens
-- Webcontinental: ok, 50 itens
+- Fast Shop: ok, 5 itens
+- Webcontinental: ok, 49 itens
 - Bemol: ok, 3 itens
 - Zoom: ok, 26 itens
 - Promobit: ok, 10 itens
@@ -44,6 +44,6 @@ Telegram: sem mensagem nesta varredura
 - Telegram: ok, 102 itens (23 de 23 canais)
 - Leilões: ok, 1 itens (3 de 3 sites)
 
-Descartados: 113 não é console PS5, 2 preço fora da faixa de PS5 com leitor de disco
+Descartados: 112 não é console PS5, 2 preço fora da faixa de PS5 com leitor de disco
 
 Painel: https://hugovfa2017.github.io/passagens-monitor/ps5/
