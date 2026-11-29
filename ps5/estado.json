@@ -202,7 +202,7 @@
    "ressalvas": [],
    "id": "promobit-3272957",
    "publicado": "2026-11-28T10:47:13-0300",
-   "idade_h": 29.2
+   "idade_h": 29.4
   },
   "promobit-3273106": {
    "fonte": "Promobit",
@@ -219,7 +219,7 @@
    "ressalvas": [],
    "id": "promobit-3273106",
    "publicado": "2026-11-28T11:22:17-0300",
-   "idade_h": 28.6
+   "idade_h": 28.8
   },
   "promobit-3273308": {
    "fonte": "Promobit",
@@ -236,7 +236,7 @@
    "ressalvas": [],
    "id": "promobit-3273308",
    "publicado": "2026-11-28T12:12:35-0300",
-   "idade_h": 27.8
+   "idade_h": 28.0
   },
   "promobit-3273953": {
    "fonte": "Promobit",
@@ -270,7 +270,7 @@
    "ressalvas": [],
    "id": "promobit-3274489",
    "publicado": "2026-11-28T16:15:26-0300",
-   "idade_h": 23.8
+   "idade_h": 23.9
   },
   "promobit-3274538": {
    "fonte": "Promobit",
@@ -287,7 +287,7 @@
    "ressalvas": [],
    "id": "promobit-3274538",
    "publicado": "2026-11-28T16:30:51-0300",
-   "idade_h": 23.5
+   "idade_h": 23.7
   },
   "promobit-3274664": {
    "fonte": "Promobit",
@@ -321,7 +321,7 @@
    "ressalvas": [],
    "id": "promobit-3275009",
    "publicado": "2026-11-28T18:50:22-0300",
-   "idade_h": 21.2
+   "idade_h": 21.3
   },
   "promobit-3275844": {
    "fonte": "Promobit",
@@ -357,7 +357,7 @@
    "publicado": "2026-11-29T14:48:35-0300",
    "canal": "Jogo Barato",
    "preco_de": null,
-   "idade_h": 1.2
+   "idade_h": 1.4
   },
   "promobit-3276873": {
    "fonte": "Promobit",
@@ -374,7 +374,7 @@
    "ressalvas": [],
    "id": "promobit-3276873",
    "publicado": "2026-11-29T14:49:04-0300",
-   "idade_h": 1.2
+   "idade_h": 1.4
   },
   "promobit-3276934": {
    "fonte": "Promobit",
@@ -391,7 +391,26 @@
    "ressalvas": [],
    "id": "promobit-3276934",
    "publicado": "2026-11-29T15:18:15-0300",
-   "idade_h": 0.7
+   "idade_h": 0.9
+  },
+  "tg-promobyteacheips5/7054-0": {
+   "fonte": "Telegram",
+   "loja": "Magazine Luiza",
+   "titulo": "PS5 SLIM 1TB COM LEITOR DE DISCO DE MÍDIA FÍSICA (SEM JOGOS)💿",
+   "preco": 4391.0,
+   "link": "https://t.me/promobyteacheips5/7054",
+   "tipo": "grupo",
+   "origem": "promobyteacheips5",
+   "cupom": "MAGALU300",
+   "cupom_origem": "postado",
+   "preco_sem_cupom": null,
+   "obs": "postado no canal Promobyte Achei PS5",
+   "ressalvas": [],
+   "id": "tg-promobyteacheips5/7054-0",
+   "publicado": "2026-11-29T15:57:42-0300",
+   "canal": "Promobyte Achei PS5",
+   "preco_de": null,
+   "idade_h": 0.2
   }
  },
  "alertados": {
@@ -439,81 +458,81 @@
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 97,
+   "buscas": 98,
    "barradas": 0
   },
   "Amazon": {
-   "falhas": 7,
+   "falhas": 8,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 97,
-   "barradas": 90
+   "buscas": 98,
+   "barradas": 91
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 97,
+   "buscas": 98,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 97,
+   "buscas": 98,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 97,
+   "buscas": 98,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 97,
+   "buscas": 98,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 97,
+   "buscas": 98,
    "barradas": 0
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 97,
+   "buscas": 98,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 97,
+   "buscas": 98,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 97,
+   "buscas": 98,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 97,
+   "buscas": 98,
    "barradas": 0
   }
  },
- "ultima": "2026-11-29T16:00:28-03:00",
+ "ultima": "2026-11-29T16:10:21-03:00",
  "pular": [],
  "resumo_dia": "2026-11-29",
  "encerradas": {},
