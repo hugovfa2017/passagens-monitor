@@ -100,7 +100,7 @@
    "ressalvas": [],
    "id": "promobit-3272602",
    "publicado": "2026-11-28T09:16:47-0300",
-   "idade_h": 29.2
+   "idade_h": 29.4
   },
   "promobit-3272641": {
    "fonte": "Promobit",
@@ -168,7 +168,7 @@
    "ressalvas": [],
    "id": "promobit-3272788",
    "publicado": "2026-11-28T10:09:08-0300",
-   "idade_h": 28.4
+   "idade_h": 28.5
   },
   "promobit-3272892": {
    "fonte": "Promobit",
@@ -202,7 +202,7 @@
    "ressalvas": [],
    "id": "promobit-3272957",
    "publicado": "2026-11-28T10:47:13-0300",
-   "idade_h": 27.7
+   "idade_h": 27.9
   },
   "promobit-3273106": {
    "fonte": "Promobit",
@@ -219,7 +219,7 @@
    "ressalvas": [],
    "id": "promobit-3273106",
    "publicado": "2026-11-28T11:22:17-0300",
-   "idade_h": 27.1
+   "idade_h": 27.3
   },
   "promobit-3273308": {
    "fonte": "Promobit",
@@ -236,7 +236,7 @@
    "ressalvas": [],
    "id": "promobit-3273308",
    "publicado": "2026-11-28T12:12:35-0300",
-   "idade_h": 26.3
+   "idade_h": 26.5
   },
   "promobit-3273953": {
    "fonte": "Promobit",
@@ -270,7 +270,7 @@
    "ressalvas": [],
    "id": "promobit-3274489",
    "publicado": "2026-11-28T16:15:26-0300",
-   "idade_h": 22.2
+   "idade_h": 22.4
   },
   "promobit-3274538": {
    "fonte": "Promobit",
@@ -287,7 +287,7 @@
    "ressalvas": [],
    "id": "promobit-3274538",
    "publicado": "2026-11-28T16:30:51-0300",
-   "idade_h": 22.0
+   "idade_h": 22.2
   },
   "promobit-3274664": {
    "fonte": "Promobit",
@@ -321,7 +321,7 @@
    "ressalvas": [],
    "id": "promobit-3275009",
    "publicado": "2026-11-28T18:50:22-0300",
-   "idade_h": 19.7
+   "idade_h": 19.8
   },
   "promobit-3275844": {
    "fonte": "Promobit",
@@ -386,81 +386,81 @@
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 88,
+   "buscas": 89,
    "barradas": 0
   },
   "Amazon": {
-   "falhas": 9,
+   "falhas": 10,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 88,
-   "barradas": 82
+   "buscas": 89,
+   "barradas": 83
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 88,
+   "buscas": 89,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 88,
+   "buscas": 89,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 88,
+   "buscas": 89,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 88,
+   "buscas": 89,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 88,
+   "buscas": 89,
    "barradas": 0
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 88,
+   "buscas": 89,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 88,
+   "buscas": 89,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 88,
+   "buscas": 89,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-29",
-   "buscas": 88,
+   "buscas": 89,
    "barradas": 0
   }
  },
- "ultima": "2026-11-29T14:30:24-03:00",
+ "ultima": "2026-11-29T14:40:22-03:00",
  "pular": [],
  "resumo_dia": "2026-11-29",
  "encerradas": {},
@@ -492,6 +492,13 @@
    "preco": 4844.05,
    "link": "https://www.americanas.com.br/playstation-5-slim-disk-1tb-1-controle-branco-sony-com-2-jogos-8299908/p",
    "titulo": "Console PlayStation 5 Slim Disk 1TB 1 Controle Branco Sony com 2 Jogos"
+  },
+  {
+   "loja": "Fast Shop",
+   "modelo": "digital",
+   "preco": 5085.9,
+   "link": "https://site.fastshop.com.br/console-playstation-5-slim-edicao-digital-825gb-com-2-jogos-branco-181030/p",
+   "titulo": "Console Playstation 5 Slim Edição Digital 825GB com 2 Jogos Branco"
   },
   {
    "loja": "KaBuM!",
