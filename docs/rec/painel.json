@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-11-29 02:32",
+  "quando": "2026-11-29 03:31",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,46 +37,41 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 177,
-    "conferidos": 10,
-    "ofertas": 7,
+    "voos": 0,
+    "conferidos": 0,
+    "ofertas": 2,
     "bloqueio": null,
     "listas": {
-     "vazias": 4,
-     "repetidas": 5,
+     "vazias": 9,
+     "repetidas": 9,
      "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | São Paulo GRU CGH · Campinas VCP | Recife REC | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
     },
     "diretos": {
-     "telas": 11,
-     "lidas": 6
+     "telas": 2,
+     "lidas": 2
     },
-    "sem_preco": {
-     "a lista não abriu": 2,
-     "tela de compra sem vendedores": 1
-    },
-    "seg": 172
+    "sem_preco": {},
+    "seg": 107
    },
    "MaxMilhas": {
-    "buscas": 6,
-    "com_voo": 6
+    "buscas": 2,
+    "com_voo": 2
    },
    "Vai de Promo": {
-    "buscas": 6,
-    "com_voo": 6
+    "buscas": 2,
+    "com_voo": 2
    },
    "Zupper": {
-    "buscas": 6,
-    "com_voo": 6
+    "buscas": 2,
+    "com_voo": 2
    },
    "123milhas": {
-    "buscas": 4,
-    "com_voo": 0,
-    "pulado": true
+    "buscas": 2,
+    "com_voo": 0
    },
    "Viaza": {
-    "buscas": 4,
-    "com_voo": 0,
-    "pulado": true
+    "buscas": 2,
+    "com_voo": 0
    }
   },
   "mossoro": {
@@ -85,7 +80,7 @@
   },
   "taxa_mala": {
    "Gol": 136,
-   "LATAM": 69
+   "LATAM": 88
   },
   "grupos": [
    {
@@ -380,33 +375,6 @@
   "conf": true
  },
  {
-  "tipo": "celula",
-  "serie": "r.ida",
-  "d": "2026-12-21",
-  "dia": "seg 21/12",
-  "ne": "REC",
-  "pp": 1516,
-  "conf": true
- },
- {
-  "tipo": "celula",
-  "serie": "r.ida",
-  "d": "2026-12-22",
-  "dia": "ter 22/12",
-  "ne": "REC",
-  "pp": 1516,
-  "conf": true
- },
- {
-  "tipo": "celula",
-  "serie": "r.ida",
-  "d": "2026-12-23",
-  "dia": "qua 23/12",
-  "ne": "REC",
-  "pp": 1315,
-  "conf": true
- },
- {
   "tipo": "trecho",
   "serie": "r.volta",
   "grupo": "r",
@@ -424,9 +392,9 @@
    "saida": "03:25",
    "chegada": "06:40",
    "tipo": "direto",
-   "pp": 859,
-   "vend": "MaxMilhas",
-   "link": "https://www.maxmilhas.com.br/busca-passagens-aereas/OW/REC/VCP/2027-01-12/4/0/0/EC",
+   "pp": 898,
+   "vend": "Vai de Promo",
+   "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/RECVCP270112/4/0/0/Y/",
    "dia": "ter 12/01"
   },
   "mais_barata": null,
@@ -435,7 +403,7 @@
   "momento": {
    "sinal": "acompanhar",
    "motivos": [
-    "R$471 acima do menor de 5 dias (R$388)",
+    "R$510 acima do menor de 5 dias (R$388)",
     "para o Google, preço normal (a rota costuma ficar entre R$1.525 e R$4.250)"
    ]
   },
@@ -716,17 +684,12 @@
    [
     "2026-11-29 02:32",
     859
+   ],
+   [
+    "2026-11-29 03:31",
+    898
    ]
   ]
- },
- {
-  "tipo": "celula",
-  "serie": "r.volta",
-  "d": "2027-01-11",
-  "dia": "seg 11/01",
-  "ne": "REC",
-  "pp": 930,
-  "conf": true
  },
  {
   "tipo": "celula",
@@ -734,7 +697,7 @@
   "d": "2027-01-12",
   "dia": "ter 12/01",
   "ne": "REC",
-  "pp": 859,
+  "pp": 898,
   "conf": true
  },
  {
@@ -742,7 +705,7 @@
   "grupo": "r",
   "id": "U",
   "nome": "U",
-  "pp": 1971,
+  "pp": 2010,
   "ida": {
    "d": "2026-12-20",
    "orig": "GRU",
@@ -764,9 +727,9 @@
    "saida": "03:25",
    "chegada": "06:40",
    "tipo": "direto",
-   "pp": 859,
-   "vend": "MaxMilhas",
-   "link": "https://www.maxmilhas.com.br/busca-passagens-aereas/OW/REC/VCP/2027-01-12/4/0/0/EC",
+   "pp": 898,
+   "vend": "Vai de Promo",
+   "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/RECVCP270112/4/0/0/Y/",
    "dia": "ter 12/01"
   },
   "juntas": null
