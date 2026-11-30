@@ -1,10 +1,10 @@
-# PS5 — última varredura: 2026-11-30 08:30 (hora de Brasília)
+# PS5 — última varredura: 2026-11-30 08:40 (hora de Brasília)
 
-**Mais barato agora:** PS5 Digital por R$ 3.732 na Amazon · visto em 4 lugares, postado há 0h
+**Mais barato agora:** PS5 Digital por R$ 3.732 na Amazon · visto em 2 lugares, postado há 1h
 
-- **PS5 com leitor de disco**: R$ 4.253,76 na Aliexpress com cupom BLACK800 · confira se é a versão nacional, postado há 15h
+- **PS5 com leitor de disco**: R$ 4.253,76 na Aliexpress com cupom BLACK800 · confira se é a versão nacional, postado há 16h
    sem cupom: R$ 4.284 na Webcontinental · Lojas Colombo SA
-- **PS5 Digital**: R$ 3.732 na Amazon · visto em 4 lugares, postado há 0h
+- **PS5 Digital**: R$ 3.732 na Amazon · visto em 2 lugares, postado há 1h
 - **PS5 Pro**: R$ 7.999 na KaBuM! · à vista no Pix, visto em 2 lugares
 
 ## Alertas
@@ -33,13 +33,13 @@ Telegram: sem mensagem nesta varredura
 
 ## Fontes
 
-- KaBuM!: ok, 38 itens · barrada em 1 de 52 buscas hoje
-- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 44 de 52 buscas hoje
+- KaBuM!: ok, 38 itens · barrada em 1 de 53 buscas hoje
+- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 45 de 53 buscas hoje
 - Americanas: ok, 14 itens
 - Fast Shop: ok, 6 itens
 - Webcontinental: ok, 50 itens
 - Bemol: ok, 3 itens
-- Zoom: ok, 28 itens · barrada em 1 de 52 buscas hoje
+- Zoom: ok, 28 itens · barrada em 1 de 53 buscas hoje
 - Promobit: ok, 12 itens
 - Gatry: ok, 0 itens (39 ofertas no feed)
 - Telegram: ok, 60 itens (23 de 23 canais)
