@@ -1,4 +1,4 @@
-# PS5 — última varredura: 2026-11-30 13:00 (hora de Brasília)
+# PS5 — última varredura: 2026-11-30 13:10 (hora de Brasília)
 
 **Mais barato agora:** PS5 Digital por R$ 4.161,42 na Magazine Luiza · à vista
 
@@ -23,30 +23,28 @@ Telegram: sem mensagem nesta varredura
 
 ## À parte: importado
 
-- PS5 com leitor de disco: R$ 4.749,90 na Amazon
 - PS5 com leitor de disco: R$ 4.999,90 na Amazon · à vista
-- PS5 com leitor de disco: R$ 5.699,90 na Amazon · visto em 2 lugares
-- PS5 com leitor de disco: R$ 5.699,90 na Amazon
-- PS5 Digital: R$ 6.999 na Amazon · à vista
+- PS5 com leitor de disco: R$ 5.699,90 na Amazon · à vista
+- PS5 Digital: R$ 6.649,05 na Amazon · à vista
 
 ## À parte: leilões (lance não é preço final: há taxas, retirada e nenhum teste)
 
-- HISA Leilões: PLAYSTATION 5 1TB MIDIA FÍSICA - HS 710 — último lance R$ 1.770,90, encerramento em (https://www.hisaleiloes.com.br/lote/65144)
+- HISA Leilões: PLAYSTATION 5 1TB MIDIA FÍSICA - HS 710 — último lance R$ 2.020,90, encerramento em (https://www.hisaleiloes.com.br/lote/65144)
 
 ## Fontes
 
-- KaBuM!: ok, 36 itens · barrada em 1 de 79 buscas hoje
-- Amazon: ok, 41 itens · barrada em 66 de 79 buscas hoje
+- KaBuM!: ok, 36 itens · barrada em 1 de 80 buscas hoje
+- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 67 de 80 buscas hoje
 - Americanas: ok, 14 itens
 - Fast Shop: ok, 6 itens
 - Webcontinental: ok, 50 itens
 - Bemol: ok, 3 itens
-- Zoom: ok, 27 itens · barrada em 1 de 79 buscas hoje
+- Zoom: ok, 28 itens · barrada em 1 de 80 buscas hoje
 - Promobit: ok, 11 itens
 - Gatry: ok, 1 itens (40 ofertas no feed)
 - Telegram: ok, 52 itens (23 de 23 canais)
 - Leilões: ok, 1 itens (3 de 3 sites)
 
-Descartados: 163 não é console PS5, 2 preço fora da faixa de PS5 com leitor de disco
+Descartados: 138 não é console PS5, 2 preço fora da faixa de PS5 com leitor de disco
 
 Painel: https://hugovfa2017.github.io/passagens-monitor/ps5/
