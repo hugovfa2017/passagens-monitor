@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-11-30 07:32",
+  "quando": "2026-11-30 08:34",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,30 +37,29 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 289,
-    "conferidos": 11,
-    "ofertas": 9,
+    "voos": 282,
+    "conferidos": 10,
+    "ofertas": 10,
     "bloqueio": null,
     "listas": {
      "vazias": 1,
-     "repetidas": 2,
+     "repetidas": 3,
      "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | São Paulo GRU CGH · Campinas VCP | Recife REC | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
     },
     "diretos": {
-     "telas": 10,
-     "lidas": 9
+     "telas": 11,
+     "lidas": 7
     },
     "sem_preco": {
-     "a lista não abriu": 1,
      "tela de compra sem vendedores": 1
     },
-    "seg": 152
+    "seg": 156
    },
-   "Vai de Promo": {
+   "MaxMilhas": {
     "buscas": 8,
     "com_voo": 8
    },
-   "MaxMilhas": {
+   "Vai de Promo": {
     "buscas": 8,
     "com_voo": 8
    },
@@ -408,7 +407,16 @@
   "d": "2026-12-19",
   "dia": "sáb 19/12",
   "ne": "REC",
-  "pp": 2256,
+  "pp": 2406,
+  "conf": true
+ },
+ {
+  "tipo": "celula",
+  "serie": "r.ida",
+  "d": "2026-12-20",
+  "dia": "dom 20/12",
+  "ne": "REC",
+  "pp": 1625,
   "conf": true
  },
  {
@@ -456,7 +464,7 @@
    "saida": "04:30",
    "chegada": "07:45",
    "tipo": "direto",
-   "pp": 947,
+   "pp": 948,
    "vend": "Vai de Promo",
    "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/RECGRU270112/4/0/0/Y/",
    "dia": "ter 12/01"
@@ -467,7 +475,7 @@
   "momento": {
    "sinal": "esperar",
    "motivos": [
-    "R$94 acima da média de 6 dias (R$853)",
+    "R$94 acima da média de 6 dias (R$854)",
     "para o Google, preço normal (a rota costuma ficar entre R$1.375 e R$3.875)"
    ]
   },
@@ -792,6 +800,10 @@
    [
     "2026-11-30 05:27",
     947
+   ],
+   [
+    "2026-11-30 08:34",
+    948
    ]
   ]
  },
@@ -801,7 +813,7 @@
   "d": "2027-01-10",
   "dia": "dom 10/01",
   "ne": "REC",
-  "pp": 1700,
+  "pp": 1172,
   "conf": true
  },
  {
@@ -819,7 +831,7 @@
   "d": "2027-01-12",
   "dia": "ter 12/01",
   "ne": "REC",
-  "pp": 930,
+  "pp": 932,
   "conf": true
  },
  {
@@ -836,7 +848,7 @@
   "grupo": "r",
   "id": "U",
   "nome": "U",
-  "pp": 2005,
+  "pp": 2006,
   "ida": {
    "d": "2026-12-21",
    "orig": "GRU",
@@ -858,7 +870,7 @@
    "saida": "04:30",
    "chegada": "07:45",
    "tipo": "direto",
-   "pp": 947,
+   "pp": 948,
    "vend": "Vai de Promo",
    "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/RECGRU270112/4/0/0/Y/",
    "dia": "ter 12/01"
