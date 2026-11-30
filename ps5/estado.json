@@ -83,7 +83,7 @@
    "ressalvas": [],
    "id": "promobit-3277264",
    "publicado": "2026-11-29T17:04:02-0300",
-   "idade_h": 17.6
+   "idade_h": 17.8
   },
   "promobit-3277262": {
    "fonte": "Promobit",
@@ -389,7 +389,7 @@
    "ressalvas": [],
    "id": "promobit-3278363",
    "publicado": "2026-11-30T00:12:41-0300",
-   "idade_h": 10.5
+   "idade_h": 10.6
   },
   "promobit-3278331": {
    "fonte": "Promobit",
@@ -491,7 +491,7 @@
    "ressalvas": [],
    "id": "promobit-3278469",
    "publicado": "2026-11-30T00:34:50-0300",
-   "idade_h": 10.1
+   "idade_h": 10.3
   },
   "promobit-3278523": {
    "fonte": "Promobit",
@@ -527,7 +527,7 @@
    "publicado": "2026-11-30T07:57:04-0300",
    "canal": "Promobyte Achei PS5",
    "preco_de": null,
-   "idade_h": 2.7
+   "idade_h": 2.9
   },
   "tg-jogobarato/112954-0": {
    "fonte": "Telegram",
@@ -548,7 +548,7 @@
    "publicado": "2026-11-30T08:42:20-0300",
    "canal": "Jogo Barato",
    "preco_de": null,
-   "idade_h": 2.0
+   "idade_h": 2.1
   },
   "promobit-3279072": {
    "fonte": "Promobit",
@@ -582,7 +582,7 @@
    "ressalvas": [],
    "id": "promobit-3279060",
    "publicado": "2026-11-30T09:12:28-0300",
-   "idade_h": 1.5
+   "idade_h": 1.6
   },
   "promobit-3279050": {
    "fonte": "Promobit",
@@ -616,7 +616,7 @@
    "ressalvas": [],
    "id": "promobit-3279145",
    "publicado": "2026-11-30T09:20:12-0300",
-   "idade_h": 1.3
+   "idade_h": 1.5
   },
   "promobit-3279090": {
    "fonte": "Promobit",
@@ -633,7 +633,7 @@
    "ressalvas": [],
    "id": "promobit-3279090",
    "publicado": "2026-11-30T09:15:16-0300",
-   "idade_h": 1.4
+   "idade_h": 1.6
   },
   "promobit-3279088": {
    "fonte": "Promobit",
@@ -650,7 +650,7 @@
    "ressalvas": [],
    "id": "promobit-3279088",
    "publicado": "2026-11-30T09:15:08-0300",
-   "idade_h": 1.4
+   "idade_h": 1.6
   },
   "promobit-3278887": {
    "fonte": "Promobit",
@@ -667,7 +667,7 @@
    "ressalvas": [],
    "id": "promobit-3278887",
    "publicado": "2026-11-30T09:51:30-0300",
-   "idade_h": 0.8
+   "idade_h": 1.0
   },
   "promobit-3279432": {
    "fonte": "Promobit",
@@ -684,7 +684,7 @@
    "ressalvas": [],
    "id": "promobit-3279432",
    "publicado": "2026-11-30T10:09:29-0300",
-   "idade_h": 0.5
+   "idade_h": 0.7
   },
   "promobit-3279543": {
    "fonte": "Promobit",
@@ -701,6 +701,23 @@
    "ressalvas": [],
    "id": "promobit-3279543",
    "publicado": "2026-11-30T10:28:12-0300",
+   "idade_h": 0.4
+  },
+  "promobit-3279607": {
+   "fonte": "Promobit",
+   "loja": "Amazon",
+   "titulo": "Street Fighter 6 - Year 1 - 2 | Fighters Edition - PlayStation 5",
+   "preco": 107.91,
+   "link": "https://www.promobit.com.br/oferta/street-fighter-6-year-1-2-fighters-edition-playstation-5-3279607/",
+   "tipo": "postada",
+   "origem": "promobit",
+   "cupom": "cupom Ativar 10% Off (na página)",
+   "cupom_origem": "postado",
+   "preco_sem_cupom": null,
+   "obs": "postado no Promobit",
+   "ressalvas": [],
+   "id": "promobit-3279607",
+   "publicado": "2026-11-30T10:38:30-0300",
    "idade_h": 0.2
   }
  },
@@ -750,81 +767,81 @@
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-30",
-   "buscas": 65,
+   "buscas": 66,
    "barradas": 1
   },
   "Amazon": {
-   "falhas": 0,
+   "falhas": 1,
    "ja_funcionou": true,
    "dia": "2026-11-30",
-   "buscas": 65,
-   "barradas": 56
+   "buscas": 66,
+   "barradas": 57
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-30",
-   "buscas": 65,
+   "buscas": 66,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-30",
-   "buscas": 65,
+   "buscas": 66,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-30",
-   "buscas": 65,
+   "buscas": 66,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-30",
-   "buscas": 65,
+   "buscas": 66,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-30",
-   "buscas": 65,
+   "buscas": 66,
    "barradas": 1
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-30",
-   "buscas": 65,
+   "buscas": 66,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-30",
-   "buscas": 65,
+   "buscas": 66,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-30",
-   "buscas": 65,
+   "buscas": 66,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-30",
-   "buscas": 65,
+   "buscas": 66,
    "barradas": 0
   }
  },
- "ultima": "2026-11-30T10:40:24-03:00",
+ "ultima": "2026-11-30T10:50:21-03:00",
  "pular": [],
  "resumo_dia": "2026-11-30",
  "encerradas": {},
@@ -833,20 +850,20 @@
    "loja": "Amazon",
    "modelo": "digital",
    "preco": 4369.9,
-   "link": "https://www.amazon.com.br/dp/B0FPGF9J2J",
+   "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
    "titulo": "PlayStation®5 Slim Digital 825GB – Pacote ASTRO BOT e Gran Turismo 7"
   },
   {
    "loja": "Amazon",
    "modelo": "leitor",
-   "preco": 4699.0,
-   "link": "https://www.amazon.com.br/dp/B0F8R9NDXC",
+   "preco": 4699,
+   "link": "https://www.zoom.com.br/console-de-video-game/playstation-5-slim-1tb-bundle-astro-bot-gran-turismo-7",
    "titulo": "PlayStation®5 Slim Disk - Pacote ASTRO BOT e Gran Turismo 7"
   },
   {
    "loja": "Americanas",
    "modelo": "digital",
-   "preco": 4504.17,
+   "preco": 4369.05,
    "link": "https://www.americanas.com.br/playstation-5-edicao-digital-825gb-1-controle-branco-sony-8299917/p",
    "titulo": "Console PlayStation 5 Edição Digital 825GB 1 Controle Branco Sony"
   },
