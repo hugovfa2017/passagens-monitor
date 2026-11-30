@@ -1,11 +1,10 @@
-# PS5 — última varredura: 2026-11-30 09:30 (hora de Brasília)
+# PS5 — última varredura: 2026-11-30 09:40 (hora de Brasília)
 
-**Mais barato agora:** PS5 com leitor de disco por R$ 4.253,76 na Aliexpress com cupom BLACK800 · confira se é a versão nacional, postado há 16h
+**Mais barato agora:** PS5 com leitor de disco por R$ 4.253,76 na Aliexpress com cupom BLACK800 · confira se é a versão nacional, postado há 17h
 
-- **PS5 com leitor de disco**: R$ 4.253,76 na Aliexpress com cupom BLACK800 · confira se é a versão nacional, postado há 16h
+- **PS5 com leitor de disco**: R$ 4.253,76 na Aliexpress com cupom BLACK800 · confira se é a versão nacional, postado há 17h
    sem cupom: R$ 4.284 na Webcontinental · Lojas Colombo SA
 - **PS5 Digital**: R$ 4.299 na Amazon · postado há 18h
-   não confirmada: R$ 3.732 na Amazon · postado há 12h
 - **PS5 Pro**: R$ 7.999 na KaBuM! · à vista no Pix, visto em 2 lugares
 
 ## Alertas
@@ -34,19 +33,19 @@ Telegram: sem mensagem nesta varredura
 
 ## Fontes
 
-- KaBuM!: ok, 38 itens · barrada em 1 de 58 buscas hoje
-- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 50 de 58 buscas hoje
+- KaBuM!: ok, 38 itens · barrada em 1 de 59 buscas hoje
+- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 51 de 59 buscas hoje
 - Americanas: ok, 14 itens
 - Fast Shop: ok, 6 itens
-- Webcontinental: ok, 49 itens
+- Webcontinental: ok, 50 itens
 - Bemol: ok, 3 itens
-- Zoom: ok, 27 itens · barrada em 1 de 58 buscas hoje
+- Zoom: ok, 27 itens · barrada em 1 de 59 buscas hoje
 - Promobit: ok, 12 itens
 - Gatry: ok, 0 itens (39 ofertas no feed)
 - Telegram: ok, 61 itens (23 de 23 canais)
 - Leilões: ok, 1 itens (3 de 3 sites)
 
-Descartados: 125 não é console PS5, 1 preço fora da faixa de PS5 com leitor de disco
+Descartados: 126 não é console PS5, 1 preço fora da faixa de PS5 com leitor de disco
 
 Painel: https://hugovfa2017.github.io/passagens-monitor/ps5/
 

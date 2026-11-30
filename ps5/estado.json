@@ -272,25 +272,6 @@
    "publicado": "2026-11-29T21:25:12-0300",
    "idade_h": 2.8
   },
-  "tg-cupons_desconto/84948-0": {
-   "fonte": "Telegram",
-   "loja": "Amazon",
-   "titulo": "PlayStation 5 Digital 825GB 1 Controle Branco",
-   "preco": 3732.0,
-   "link": "https://t.me/cupons_desconto/84948",
-   "tipo": "grupo",
-   "origem": "promobit",
-   "cupom": null,
-   "cupom_origem": null,
-   "preco_sem_cupom": null,
-   "obs": "postado no canal Promobit (Telegram)",
-   "ressalvas": [],
-   "id": "tg-cupons_desconto/84948-0",
-   "publicado": "2026-11-29T21:40:15-0300",
-   "canal": "Promobit (Telegram)",
-   "preco_de": null,
-   "idade_h": 11.8
-  },
   "promobit-3278149": {
    "fonte": "Promobit",
    "loja": "Amazon",
@@ -408,7 +389,7 @@
    "ressalvas": [],
    "id": "promobit-3278363",
    "publicado": "2026-11-30T00:12:41-0300",
-   "idade_h": 9.3
+   "idade_h": 9.5
   },
   "promobit-3278331": {
    "fonte": "Promobit",
@@ -425,7 +406,7 @@
    "ressalvas": [],
    "id": "promobit-3278331",
    "publicado": "2026-11-30T00:09:21-0300",
-   "idade_h": 9.4
+   "idade_h": 9.5
   },
   "promobit-3278325": {
    "fonte": "Promobit",
@@ -442,7 +423,7 @@
    "ressalvas": [],
    "id": "promobit-3278325",
    "publicado": "2026-11-30T00:09:12-0300",
-   "idade_h": 9.4
+   "idade_h": 9.5
   },
   "promobit-3278324": {
    "fonte": "Promobit",
@@ -459,7 +440,7 @@
    "ressalvas": [],
    "id": "promobit-3278324",
    "publicado": "2026-11-30T00:09:06-0300",
-   "idade_h": 9.4
+   "idade_h": 9.5
   },
   "promobit-3278349": {
    "fonte": "Promobit",
@@ -476,7 +457,7 @@
    "ressalvas": [],
    "id": "promobit-3278349",
    "publicado": "2026-11-30T00:11:15-0300",
-   "idade_h": 9.3
+   "idade_h": 9.5
   },
   "promobit-3278316": {
    "fonte": "Promobit",
@@ -493,7 +474,7 @@
    "ressalvas": [],
    "id": "promobit-3278316",
    "publicado": "2026-11-30T00:08:07-0300",
-   "idade_h": 9.4
+   "idade_h": 9.5
   },
   "promobit-3278469": {
    "fonte": "Promobit",
@@ -510,7 +491,7 @@
    "ressalvas": [],
    "id": "promobit-3278469",
    "publicado": "2026-11-30T00:34:50-0300",
-   "idade_h": 8.9
+   "idade_h": 9.1
   },
   "promobit-3278523": {
    "fonte": "Promobit",
@@ -546,7 +527,7 @@
    "publicado": "2026-11-30T07:57:04-0300",
    "canal": "Promobyte Achei PS5",
    "preco_de": null,
-   "idade_h": 1.6
+   "idade_h": 1.7
   },
   "tg-jogobarato/112954-0": {
    "fonte": "Telegram",
@@ -567,7 +548,7 @@
    "publicado": "2026-11-30T08:42:20-0300",
    "canal": "Jogo Barato",
    "preco_de": null,
-   "idade_h": 0.8
+   "idade_h": 1.0
   },
   "promobit-3279072": {
    "fonte": "Promobit",
@@ -601,7 +582,7 @@
    "ressalvas": [],
    "id": "promobit-3279060",
    "publicado": "2026-11-30T09:12:28-0300",
-   "idade_h": 0.3
+   "idade_h": 0.5
   },
   "promobit-3279050": {
    "fonte": "Promobit",
@@ -618,7 +599,7 @@
    "ressalvas": [],
    "id": "promobit-3279050",
    "publicado": "2026-11-30T09:11:34-0300",
-   "idade_h": 0.3
+   "idade_h": 0.5
   },
   "promobit-3279145": {
    "fonte": "Promobit",
@@ -635,7 +616,7 @@
    "ressalvas": [],
    "id": "promobit-3279145",
    "publicado": "2026-11-30T09:20:12-0300",
-   "idade_h": 0.2
+   "idade_h": 0.3
   },
   "promobit-3279090": {
    "fonte": "Promobit",
@@ -652,7 +633,7 @@
    "ressalvas": [],
    "id": "promobit-3279090",
    "publicado": "2026-11-30T09:15:16-0300",
-   "idade_h": 0.3
+   "idade_h": 0.4
   },
   "promobit-3279088": {
    "fonte": "Promobit",
@@ -669,7 +650,7 @@
    "ressalvas": [],
    "id": "promobit-3279088",
    "publicado": "2026-11-30T09:15:08-0300",
-   "idade_h": 0.3
+   "idade_h": 0.4
   }
  },
  "alertados": {
@@ -718,81 +699,81 @@
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-30",
-   "buscas": 58,
+   "buscas": 59,
    "barradas": 1
   },
   "Amazon": {
-   "falhas": 10,
+   "falhas": 11,
    "ja_funcionou": true,
    "dia": "2026-11-30",
-   "buscas": 58,
-   "barradas": 50
+   "buscas": 59,
+   "barradas": 51
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-30",
-   "buscas": 58,
+   "buscas": 59,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-30",
-   "buscas": 58,
+   "buscas": 59,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-30",
-   "buscas": 58,
+   "buscas": 59,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-30",
-   "buscas": 58,
+   "buscas": 59,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-30",
-   "buscas": 58,
+   "buscas": 59,
    "barradas": 1
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-30",
-   "buscas": 58,
+   "buscas": 59,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-30",
-   "buscas": 58,
+   "buscas": 59,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-30",
-   "buscas": 58,
+   "buscas": 59,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-30",
-   "buscas": 58,
+   "buscas": 59,
    "barradas": 0
   }
  },
- "ultima": "2026-11-30T09:30:25-03:00",
+ "ultima": "2026-11-30T09:40:20-03:00",
  "pular": [],
  "resumo_dia": "2026-11-30",
  "encerradas": {},
