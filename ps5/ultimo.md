@@ -1,4 +1,4 @@
-# PS5 — última varredura: 2026-11-30 17:10 (hora de Brasília)
+# PS5 — última varredura: 2026-11-30 17:20 (hora de Brasília)
 
 **Mais barato agora:** PS5 com leitor de disco por R$ 4.253,76 na Aliexpress com cupom BLACK800 · confira se é a versão nacional, postado há 24h
 
@@ -35,13 +35,13 @@ Telegram: sem mensagem nesta varredura
 
 ## Fontes
 
-- KaBuM!: ok, 34 itens · barrada em 1 de 104 buscas hoje
-- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 84 de 104 buscas hoje
+- KaBuM!: ok, 34 itens · barrada em 1 de 105 buscas hoje
+- Amazon: falhou (Bloqueado: a Amazon pediu verificação (página sem resultados)) · barrada em 85 de 105 buscas hoje
 - Americanas: ok, 14 itens
 - Fast Shop: ok, 5 itens
 - Webcontinental: ok, 50 itens
 - Bemol: ok, 3 itens
-- Zoom: ok, 27 itens · barrada em 1 de 104 buscas hoje
+- Zoom: ok, 27 itens · barrada em 1 de 105 buscas hoje
 - Promobit: ok, 11 itens
 - Gatry: ok, 1 itens (40 ofertas no feed)
 - Telegram: ok, 54 itens (23 de 23 canais)
