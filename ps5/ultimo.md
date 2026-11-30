@@ -1,9 +1,10 @@
-# PS5 — última varredura: 2026-11-30 13:20 (hora de Brasília)
+# PS5 — última varredura: 2026-11-30 13:30 (hora de Brasília)
 
 **Mais barato agora:** PS5 Digital por R$ 4.161,42 na Magazine Luiza · à vista
 
 - **PS5 com leitor de disco**: R$ 4.253,76 na Aliexpress com cupom BLACK800 · confira se é a versão nacional, postado há 20h
    sem cupom: R$ 4.284 na Webcontinental · Lojas Colombo SA
+   não confirmada: R$ 2.699 na Shopee · confira se é a versão nacional, o post não diz o modelo, preço muito abaixo do normal, postado há 0h
 - **PS5 Digital**: R$ 4.161,42 na Magazine Luiza · à vista
 - **PS5 Pro**: R$ 7.899 na KaBuM! · à vista no Pix, visto em 2 lugares
 
@@ -29,20 +30,20 @@ Telegram: sem mensagem nesta varredura
 
 ## À parte: leilões (lance não é preço final: há taxas, retirada e nenhum teste)
 
-- HISA Leilões: PLAYSTATION 5 1TB MIDIA FÍSICA - HS 710 — último lance R$ 2.020,90, encerramento em (https://www.hisaleiloes.com.br/lote/65144)
+- HISA Leilões: PLAYSTATION 5 1TB MIDIA FÍSICA - HS 710 — último lance R$ 2.070,90, encerramento em (https://www.hisaleiloes.com.br/lote/65144)
 
 ## Fontes
 
-- KaBuM!: ok, 36 itens · barrada em 1 de 81 buscas hoje
-- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 68 de 81 buscas hoje
+- KaBuM!: ok, 36 itens · barrada em 1 de 82 buscas hoje
+- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 69 de 82 buscas hoje
 - Americanas: ok, 14 itens
 - Fast Shop: ok, 6 itens
 - Webcontinental: ok, 50 itens
 - Bemol: ok, 3 itens
-- Zoom: ok, 28 itens · barrada em 1 de 81 buscas hoje
+- Zoom: ok, 28 itens · barrada em 1 de 82 buscas hoje
 - Promobit: ok, 11 itens
 - Gatry: ok, 1 itens (40 ofertas no feed)
-- Telegram: ok, 52 itens (23 de 23 canais)
+- Telegram: ok, 54 itens (23 de 23 canais)
 - Leilões: ok, 1 itens (3 de 3 sites)
 
 Descartados: 140 não é console PS5, 2 preço fora da faixa de PS5 com leitor de disco
