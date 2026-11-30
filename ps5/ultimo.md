@@ -1,10 +1,10 @@
-# PS5 — última varredura: 2026-11-30 01:00 (hora de Brasília)
+# PS5 — última varredura: 2026-11-30 01:10 (hora de Brasília)
 
-**Mais barato agora:** PS5 Digital por R$ 3.732 na Amazon · visto em 5 lugares, postado há 3h
+**Mais barato agora:** PS5 Digital por R$ 3.732 na Amazon · visto em 5 lugares, postado há 4h
 
 - **PS5 com leitor de disco**: R$ 4.253,76 na Aliexpress com cupom BLACK800 · confira se é a versão nacional, visto em 2 lugares, postado há 8h
    sem cupom: R$ 4.284 na Webcontinental · Lojas Colombo SA
-- **PS5 Digital**: R$ 3.732 na Amazon · visto em 5 lugares, postado há 3h
+- **PS5 Digital**: R$ 3.732 na Amazon · visto em 5 lugares, postado há 4h
 - **PS5 Pro**: R$ 7.999 na KaBuM! · à vista no Pix, visto em 2 lugares
 
 ## Alertas
@@ -15,15 +15,15 @@ Telegram: sem mensagem nesta varredura
 
 ## Cupons para testar no carrinho (não confirmados para console)
 
-- Amazon: `INFLUPRIME` (Garanta R$150 OFF em todo o site com cupom #Amazon) → PS5 Digital de R$ 4.299 por ~R$ 4.149
 - KaBuM!: `PS100` (Garanta R$ 100 OFF em Fontes de Alimentação com cupom KaBuM!) → PS5 Digital de R$ 4.370,07 por ~R$ 4.270,07
 - Magazine Luiza: `INFLU150BLACK` (Cupom de desconto Magalu: R$ 150 OFF em todo o site) → PS5 Digital de R$ 4.500,29 por ~R$ 4.350,29; `INFLU100` (Cupom de desconto Magazine Luiza: R$100 OFF em todo o site) → PS5 Digital de R$ 4.500,29 por ~R$ 4.400,29; `PROMOBIT100` (Cupom de desconto Magazine Luiza: R$ 100 OFF em todo o site) → PS5 Digital de R$ 4.500,29 por ~R$ 4.400,29
 - Americanas: `PROMOBIT` (Cupom de desconto Americanas: R$ 250 OFF em todo o site) → PS5 Digital de R$ 4.504,17 por ~R$ 4.254,17
+- Amazon: `INFLUPRIME` (Garanta R$150 OFF em todo o site com cupom #Amazon) → PS5 Digital de R$ 4.599 por ~R$ 4.449
 - Aliexpress: `BLACKAE9` (Aliexpress: cupom de R$ 750 OFF acima de R$ 4.800)
 
 ## À parte: importado
 
-- PS5 com leitor de disco: R$ 4.749,90 na Amazon · à vista
+- PS5 com leitor de disco: R$ 4.999,90 na Amazon · à vista
 - PS5 com leitor de disco: R$ 5.699,90 na Amazon · à vista
 - PS5 Digital: R$ 6.649,05 na Amazon · à vista
 
@@ -34,7 +34,7 @@ Telegram: sem mensagem nesta varredura
 ## Fontes
 
 - KaBuM!: ok, 37 itens
-- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 6 de 7 buscas hoje
+- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 7 de 8 buscas hoje
 - Americanas: ok, 13 itens
 - Fast Shop: ok, 6 itens
 - Webcontinental: ok, 50 itens
