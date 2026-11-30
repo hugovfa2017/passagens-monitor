@@ -1,4 +1,4 @@
-# PS5 — última varredura: 2026-11-30 14:20 (hora de Brasília)
+# PS5 — última varredura: 2026-11-30 14:30 (hora de Brasília)
 
 **Mais barato agora:** PS5 com leitor de disco por R$ 4.253,76 na Aliexpress com cupom BLACK800 · confira se é a versão nacional, postado há 21h
 
@@ -34,18 +34,18 @@ Telegram: sem mensagem nesta varredura
 
 ## Fontes
 
-- KaBuM!: ok, 36 itens · barrada em 1 de 87 buscas hoje
-- Amazon: falhou (Bloqueado: a Amazon pediu verificação (página sem resultados)) · barrada em 72 de 87 buscas hoje
+- KaBuM!: ok, 36 itens · barrada em 1 de 88 buscas hoje
+- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 73 de 88 buscas hoje
 - Americanas: ok, 14 itens
-- Fast Shop: ok, 6 itens
-- Webcontinental: ok, 50 itens
+- Fast Shop: ok, 5 itens
+- Webcontinental: ok, 49 itens
 - Bemol: ok, 3 itens
-- Zoom: ok, 27 itens · barrada em 1 de 87 buscas hoje
-- Promobit: ok, 11 itens
+- Zoom: ok, 27 itens · barrada em 1 de 88 buscas hoje
+- Promobit: ok, 12 itens
 - Gatry: ok, 1 itens (40 ofertas no feed)
 - Telegram: ok, 54 itens (23 de 23 canais)
 - Leilões: ok, 1 itens (3 de 3 sites)
 
-Descartados: 143 não é console PS5, 2 preço fora da faixa de PS5 com leitor de disco
+Descartados: 150 não é console PS5, 2 preço fora da faixa de PS5 com leitor de disco
 
 Painel: https://hugovfa2017.github.io/passagens-monitor/ps5/
