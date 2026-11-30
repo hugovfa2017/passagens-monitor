@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-11-30 06:30",
+  "quando": "2026-11-30 07:32",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,43 +37,46 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 73,
+    "voos": 289,
     "conferidos": 11,
-    "ofertas": 10,
+    "ofertas": 9,
     "bloqueio": null,
     "listas": {
-     "vazias": 7,
-     "repetidas": 8,
+     "vazias": 1,
+     "repetidas": 2,
      "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | São Paulo GRU CGH · Campinas VCP | Recife REC | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
     },
     "diretos": {
-     "telas": 9,
-     "lidas": 6
+     "telas": 10,
+     "lidas": 9
     },
     "sem_preco": {
-     "a lista não abriu": 1
+     "a lista não abriu": 1,
+     "tela de compra sem vendedores": 1
     },
-    "seg": 199
-   },
-   "MaxMilhas": {
-    "buscas": 2,
-    "com_voo": 2
+    "seg": 152
    },
    "Vai de Promo": {
-    "buscas": 2,
-    "com_voo": 2
+    "buscas": 8,
+    "com_voo": 8
+   },
+   "MaxMilhas": {
+    "buscas": 8,
+    "com_voo": 8
    },
    "Zupper": {
-    "buscas": 2,
-    "com_voo": 2
+    "buscas": 8,
+    "com_voo": 8
    },
    "123milhas": {
-    "buscas": 2,
-    "com_voo": 0
+    "buscas": 4,
+    "com_voo": 0,
+    "pulado": true
    },
    "Viaza": {
-    "buscas": 2,
-    "com_voo": 0
+    "buscas": 4,
+    "com_voo": 0,
+    "pulado": true
    }
   },
   "mossoro": {
@@ -82,7 +85,7 @@
   },
   "taxa_mala": {
    "Gol": 136,
-   "LATAM": 82
+   "LATAM": 81
   },
   "grupos": [
    {
@@ -402,10 +405,37 @@
  {
   "tipo": "celula",
   "serie": "r.ida",
+  "d": "2026-12-19",
+  "dia": "sáb 19/12",
+  "ne": "REC",
+  "pp": 2256,
+  "conf": true
+ },
+ {
+  "tipo": "celula",
+  "serie": "r.ida",
   "d": "2026-12-21",
   "dia": "seg 21/12",
   "ne": "REC",
   "pp": 1058,
+  "conf": true
+ },
+ {
+  "tipo": "celula",
+  "serie": "r.ida",
+  "d": "2026-12-22",
+  "dia": "ter 22/12",
+  "ne": "REC",
+  "pp": 1789,
+  "conf": true
+ },
+ {
+  "tipo": "celula",
+  "serie": "r.ida",
+  "d": "2026-12-23",
+  "dia": "qua 23/12",
+  "ne": "REC",
+  "pp": 1112,
   "conf": true
  },
  {
@@ -768,10 +798,37 @@
  {
   "tipo": "celula",
   "serie": "r.volta",
+  "d": "2027-01-10",
+  "dia": "dom 10/01",
+  "ne": "REC",
+  "pp": 1700,
+  "conf": true
+ },
+ {
+  "tipo": "celula",
+  "serie": "r.volta",
+  "d": "2027-01-11",
+  "dia": "seg 11/01",
+  "ne": "REC",
+  "pp": 1334,
+  "conf": true
+ },
+ {
+  "tipo": "celula",
+  "serie": "r.volta",
   "d": "2027-01-12",
   "dia": "ter 12/01",
   "ne": "REC",
   "pp": 930,
+  "conf": true
+ },
+ {
+  "tipo": "celula",
+  "serie": "r.volta",
+  "d": "2027-01-13",
+  "dia": "qua 13/01",
+  "ne": "REC",
+  "pp": 947,
   "conf": true
  },
  {
