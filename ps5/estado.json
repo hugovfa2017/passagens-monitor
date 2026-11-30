@@ -527,7 +527,7 @@
    "publicado": "2026-11-30T07:57:04-0300",
    "canal": "Promobyte Achei PS5",
    "preco_de": null,
-   "idade_h": 4.6
+   "idade_h": 4.7
   },
   "tg-jogobarato/112954-0": {
    "fonte": "Telegram",
@@ -548,7 +548,7 @@
    "publicado": "2026-11-30T08:42:20-0300",
    "canal": "Jogo Barato",
    "preco_de": null,
-   "idade_h": 3.8
+   "idade_h": 4.0
   },
   "promobit-3279072": {
    "fonte": "Promobit",
@@ -684,7 +684,7 @@
    "ressalvas": [],
    "id": "promobit-3279432",
    "publicado": "2026-11-30T10:09:29-0300",
-   "idade_h": 2.4
+   "idade_h": 2.5
   },
   "promobit-3279543": {
    "fonte": "Promobit",
@@ -701,7 +701,7 @@
    "ressalvas": [],
    "id": "promobit-3279543",
    "publicado": "2026-11-30T10:28:12-0300",
-   "idade_h": 2.0
+   "idade_h": 2.2
   },
   "promobit-3279607": {
    "fonte": "Promobit",
@@ -718,7 +718,7 @@
    "ressalvas": [],
    "id": "promobit-3279607",
    "publicado": "2026-11-30T10:38:30-0300",
-   "idade_h": 1.9
+   "idade_h": 2.0
   },
   "tg-meups4/56313-0": {
    "fonte": "Telegram",
@@ -739,7 +739,7 @@
    "publicado": "2026-11-30T10:41:06-0300",
    "canal": "MeuPlayStation",
    "preco_de": null,
-   "idade_h": 1.8
+   "idade_h": 2.0
   },
   "tg-jogobarato/112982-0": {
    "fonte": "Telegram",
@@ -760,7 +760,7 @@
    "publicado": "2026-11-30T11:04:05-0300",
    "canal": "Jogo Barato",
    "preco_de": null,
-   "idade_h": 1.4
+   "idade_h": 1.6
   },
   "promobit-3280008": {
    "fonte": "Promobit",
@@ -777,7 +777,7 @@
    "ressalvas": [],
    "id": "promobit-3280008",
    "publicado": "2026-11-30T11:33:12-0300",
-   "idade_h": 1.0
+   "idade_h": 1.1
   },
   "promobit-3279995": {
    "fonte": "Promobit",
@@ -794,7 +794,7 @@
    "ressalvas": [],
    "id": "promobit-3279995",
    "publicado": "2026-11-30T11:31:54-0300",
-   "idade_h": 1.0
+   "idade_h": 1.1
   },
   "promobit-3280026": {
    "fonte": "Promobit",
@@ -811,7 +811,7 @@
    "ressalvas": [],
    "id": "promobit-3280026",
    "publicado": "2026-11-30T11:45:08-0300",
-   "idade_h": 0.8
+   "idade_h": 0.9
   },
   "promobit-3280039": {
    "fonte": "Promobit",
@@ -828,7 +828,7 @@
    "ressalvas": [],
    "id": "promobit-3280039",
    "publicado": "2026-11-30T11:39:27-0300",
-   "idade_h": 0.9
+   "idade_h": 1.0
   },
   "promobit-3280141": {
    "fonte": "Promobit",
@@ -862,7 +862,7 @@
    "ressalvas": [],
    "id": "promobit-3280158",
    "publicado": "2026-11-30T12:02:15-0300",
-   "idade_h": 0.5
+   "idade_h": 0.6
   },
   "promobit-3280140": {
    "fonte": "Promobit",
@@ -879,7 +879,24 @@
    "ressalvas": [],
    "id": "promobit-3280140",
    "publicado": "2026-11-30T11:58:03-0300",
-   "idade_h": 0.5
+   "idade_h": 0.7
+  },
+  "promobit-3280328": {
+   "fonte": "Promobit",
+   "loja": "Amazon",
+   "titulo": "Controle De Playstation 5 PS5",
+   "preco": 379.04,
+   "link": "https://www.promobit.com.br/oferta/controle-de-playstation-5-ps5-3280328/",
+   "tipo": "postada",
+   "origem": "promobit",
+   "cupom": null,
+   "cupom_origem": null,
+   "preco_sem_cupom": null,
+   "obs": "postado no Promobit",
+   "ressalvas": [],
+   "id": "promobit-3280328",
+   "publicado": "2026-11-30T12:34:56-0300",
+   "idade_h": 0.1
   }
  },
  "alertados": {
@@ -928,81 +945,81 @@
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-30",
-   "buscas": 76,
+   "buscas": 77,
    "barradas": 1
   },
   "Amazon": {
-   "falhas": 0,
+   "falhas": 1,
    "ja_funcionou": true,
    "dia": "2026-11-30",
-   "buscas": 76,
-   "barradas": 65
+   "buscas": 77,
+   "barradas": 66
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-30",
-   "buscas": 76,
+   "buscas": 77,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-30",
-   "buscas": 76,
+   "buscas": 77,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-30",
-   "buscas": 76,
+   "buscas": 77,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-30",
-   "buscas": 76,
+   "buscas": 77,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-30",
-   "buscas": 76,
+   "buscas": 77,
    "barradas": 1
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-30",
-   "buscas": 76,
+   "buscas": 77,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-30",
-   "buscas": 76,
+   "buscas": 77,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-30",
-   "buscas": 76,
+   "buscas": 77,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-11-30",
-   "buscas": 76,
+   "buscas": 77,
    "barradas": 0
   }
  },
- "ultima": "2026-11-30T12:30:35-03:00",
+ "ultima": "2026-11-30T12:40:23-03:00",
  "pular": [],
  "resumo_dia": "2026-11-30",
  "encerradas": {},
@@ -1011,14 +1028,14 @@
    "loja": "Amazon",
    "modelo": "digital",
    "preco": 4461.03,
-   "link": "https://www.amazon.com.br/dp/B0FPGF9J2J",
+   "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
    "titulo": "PlayStation®5 Slim Digital 825GB – Pacote ASTRO BOT e Gran Turismo 7"
   },
   {
    "loja": "Amazon",
    "modelo": "leitor",
-   "preco": 4946.02,
-   "link": "https://www.amazon.com.br/dp/B0F8R9NDXC",
+   "preco": 5099,
+   "link": "https://www.zoom.com.br/console-de-video-game/playstation-5-slim-1tb-bundle-astro-bot-gran-turismo-7",
    "titulo": "PlayStation®5 Slim Disk - Pacote ASTRO BOT e Gran Turismo 7"
   },
   {
