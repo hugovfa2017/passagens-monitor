@@ -1,13 +1,14 @@
-# Passagens: última busca em 2026-11-29 21:23
+# Passagens: última busca em 2026-11-29 22:26
 
-✈️ Passagens · dom 29/11, 21:23 · por pessoa, sem mala
+✈️ Passagens · dom 29/11, 22:26 · por pessoa, sem mala
+📈 São Paulo ⇄ Recife, ida +R$143
 
 🧳 São Paulo ⇄ Recife
-🛫 Ida: R$915 · qua 23/12 · Gol, 1 conexão (espera de 0h45)
+🛫 Ida: R$1.058 · seg 21/12 · Gol, 1 conexão (espera de 0h45)
 └ 08h55 Guarulhos → 14h35 Recife · clique aqui (Gol)
 🛬 Volta: R$940 · ter 12/01 · Gol, 1 conexão (espera de 0h40)
 └ 12h35 Recife → 18h30 Guarulhos · clique aqui (Gol)
-📦 Ida + volta: R$1.855
+📦 Ida + volta: R$1.998
 
 Telegram: TELEGRAM_ENVIADO
 

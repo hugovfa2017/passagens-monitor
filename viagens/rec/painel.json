@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-11-29 21:23",
+  "quando": "2026-11-29 22:26",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,7 +37,7 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 319,
+    "voos": 318,
     "conferidos": 10,
     "ofertas": 11,
     "bloqueio": null,
@@ -51,13 +51,13 @@
      "lidas": 11
     },
     "sem_preco": {},
-    "seg": 44
+    "seg": 37
    },
-   "Vai de Promo": {
+   "MaxMilhas": {
     "buscas": 8,
     "com_voo": 8
    },
-   "MaxMilhas": {
+   "Vai de Promo": {
     "buscas": 8,
     "com_voo": 8
    },
@@ -82,7 +82,7 @@
   },
   "taxa_mala": {
    "Gol": 136,
-   "LATAM": 82
+   "LATAM": 81
   },
   "grupos": [
    {
@@ -104,17 +104,17 @@
   "alvo": null,
   "igual_a": null,
   "recomendada": {
-   "d": "2026-12-23",
+   "d": "2026-12-21",
    "orig": "GRU",
    "dest": "REC",
    "cia": "Gol",
    "saida": "08:55",
    "chegada": "14:35",
    "tipo": "escala 0h45",
-   "pp": 915,
+   "pp": 1058,
    "vend": "CIA Gol",
-   "link": "https://www.google.com/travel/flights/booking?tfs=CBwQAhp0EgoyMDI2LTEyLTIzIiAKA0dSVRIKMjAyNi0xMi0yMxoDRkVOKgJHMzIEMTc3NCIgCgNGRU4SCjIwMjYtMTItMjMaA1JFQyoCRzMyBDE3NzdqBwgBEgNHUlVqBwgBEgNDR0hqBwgBEgNWQ1ByBwgBEgNSRUNAAUABQAFAAUgBcAGCAQsI____________AZgBAg&hl=pt-BR&gl=BR&curr=BRL",
-   "dia": "qua 23/12"
+   "link": "https://www.google.com/travel/flights/booking?tfs=CBwQAhp0EgoyMDI2LTEyLTIxIiAKA0dSVRIKMjAyNi0xMi0yMRoDRkVOKgJHMzIEMTc3NCIgCgNGRU4SCjIwMjYtMTItMjEaA1JFQyoCRzMyBDE3NzdqBwgBEgNHUlVqBwgBEgNDR0hqBwgBEgNWQ1ByBwgBEgNSRUNAAUABQAFAAUgBcAGCAQsI____________AZgBAg&hl=pt-BR&gl=BR&curr=BRL",
+   "dia": "seg 21/12"
   },
   "mais_barata": null,
   "comprado": null,
@@ -122,7 +122,7 @@
   "momento": {
    "sinal": "bom",
    "motivos": [
-    "R$81 acima do menor de 6 dias (R$834)",
+    "R$224 acima do menor de 6 dias (R$834)",
     "para o Google, preço baixo (a rota costuma ficar entre R$2.075 e R$3.625)"
    ]
   },
@@ -383,6 +383,10 @@
    [
     "2026-11-29 09:34",
     915
+   ],
+   [
+    "2026-11-29 22:26",
+    1058
    ]
   ]
  },
@@ -428,7 +432,7 @@
   "d": "2026-12-23",
   "dia": "qua 23/12",
   "ne": "REC",
-  "pp": 915,
+  "pp": 1112,
   "conf": true
  },
  {
@@ -472,7 +476,7 @@
   "momento": {
    "sinal": "acompanhar",
    "motivos": [
-    "R$93 acima da média de 6 dias (R$847)",
+    "R$92 acima da média de 6 dias (R$848)",
     "para o Google, preço baixo (a rota costuma ficar entre R$1.500 e R$3.375)"
    ]
   },
@@ -790,7 +794,7 @@
   "d": "2027-01-10",
   "dia": "dom 10/01",
   "ne": "REC",
-  "pp": 1144,
+  "pp": 1426,
   "conf": true
  },
  {
@@ -799,7 +803,7 @@
   "d": "2027-01-11",
   "dia": "seg 11/01",
   "ne": "REC",
-  "pp": 1018,
+  "pp": 979,
   "conf": true
  },
  {
@@ -808,7 +812,7 @@
   "d": "2027-01-12",
   "dia": "ter 12/01",
   "ne": "REC",
-  "pp": 930,
+  "pp": 932,
   "conf": true
  },
  {
@@ -825,19 +829,19 @@
   "grupo": "r",
   "id": "U",
   "nome": "U",
-  "pp": 1855,
+  "pp": 1998,
   "ida": {
-   "d": "2026-12-23",
+   "d": "2026-12-21",
    "orig": "GRU",
    "dest": "REC",
    "cia": "Gol",
    "saida": "08:55",
    "chegada": "14:35",
    "tipo": "escala 0h45",
-   "pp": 915,
+   "pp": 1058,
    "vend": "CIA Gol",
-   "link": "https://www.google.com/travel/flights/booking?tfs=CBwQAhp0EgoyMDI2LTEyLTIzIiAKA0dSVRIKMjAyNi0xMi0yMxoDRkVOKgJHMzIEMTc3NCIgCgNGRU4SCjIwMjYtMTItMjMaA1JFQyoCRzMyBDE3NzdqBwgBEgNHUlVqBwgBEgNDR0hqBwgBEgNWQ1ByBwgBEgNSRUNAAUABQAFAAUgBcAGCAQsI____________AZgBAg&hl=pt-BR&gl=BR&curr=BRL",
-   "dia": "qua 23/12"
+   "link": "https://www.google.com/travel/flights/booking?tfs=CBwQAhp0EgoyMDI2LTEyLTIxIiAKA0dSVRIKMjAyNi0xMi0yMRoDRkVOKgJHMzIEMTc3NCIgCgNGRU4SCjIwMjYtMTItMjEaA1JFQyoCRzMyBDE3NzdqBwgBEgNHUlVqBwgBEgNDR0hqBwgBEgNWQ1ByBwgBEgNSRUNAAUABQAFAAUgBcAGCAQsI____________AZgBAg&hl=pt-BR&gl=BR&curr=BRL",
+   "dia": "seg 21/12"
   },
   "volta": {
    "d": "2027-01-12",
