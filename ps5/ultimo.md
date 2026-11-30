@@ -1,4 +1,4 @@
-# PS5 — última varredura: 2026-11-30 11:10 (hora de Brasília)
+# PS5 — última varredura: 2026-11-30 11:20 (hora de Brasília)
 
 **Mais barato agora:** PS5 com leitor de disco por R$ 4.253,76 na Aliexpress com cupom BLACK800 · confira se é a versão nacional, postado há 18h
 
@@ -17,36 +17,35 @@ Telegram: sem mensagem nesta varredura
 
 - KaBuM!: `ACERWCL10` (10% OFF em produtos Acer para gamers com cupom KaBuM!) → PS5 Digital de R$ 4.299 por ~R$ 3.869,10
 - Americanas: `PROMOBIT` (Cupom de desconto Americanas: R$ 250 OFF em todo o site) → PS5 Digital de R$ 4.369,05 por ~R$ 4.119,05
-- Amazon: `INFLUPRIME` (Garanta R$150 OFF em todo o site com cupom #Amazon) → PS5 Digital de R$ 4.452,02 por ~R$ 4.302,02
-- Magazine Luiza: `INFLU150BLACK` (Cupom de desconto Magalu: R$ 150 OFF em todo o site) → PS5 Digital de R$ 4.500,29 por ~R$ 4.350,29; `INFLU100` (Cupom de desconto Magazine Luiza: R$100 OFF em todo o site) → PS5 Digital de R$ 4.500,29 por ~R$ 4.400,29; `PROMOBIT100` (Cupom de desconto Magazine Luiza: R$ 100 OFF em todo o site) → PS5 Digital de R$ 4.500,29 por ~R$ 4.400,29
+- Magazine Luiza: `INFLU150BLACK` (Cupom de desconto Magalu: R$ 150 OFF em todo o site) → PS5 Digital de R$ 4.461,03 por ~R$ 4.311,03; `INFLU100` (Cupom de desconto Magazine Luiza: R$100 OFF em todo o site) → PS5 Digital de R$ 4.461,03 por ~R$ 4.361,03; `PROMOBIT100` (Cupom de desconto Magazine Luiza: R$ 100 OFF em todo o site) → PS5 Digital de R$ 4.461,03 por ~R$ 4.361,03
+- Amazon: `INFLUPRIME` (Garanta R$150 OFF em todo o site com cupom #Amazon) → PS5 Digital de R$ 4.504,18 por ~R$ 4.354,18
 - Aliexpress: `BLACKAE9` (Aliexpress: cupom de R$ 750 OFF acima de R$ 4.800)
 
 ## À parte: importado
 
-- PS5 com leitor de disco: R$ 4.749,90 na Amazon · visto em 2 lugares
-- PS5 com leitor de disco: R$ 5.699,90 na Amazon · visto em 2 lugares
-- PS5 com leitor de disco: R$ 5.699,90 na Amazon
+- PS5 com leitor de disco: R$ 4.749,90 na Amazon · à vista
+- PS5 com leitor de disco: R$ 5.699,90 na Amazon · à vista
 - PS5 Digital: R$ 6.649,05 na Amazon · à vista
 
 ## À parte: leilões (lance não é preço final: há taxas, retirada e nenhum teste)
 
-- HISA Leilões: PLAYSTATION 5 1TB MIDIA FÍSICA - HS 710 — último lance R$ 1.670,90, encerramento em 1 dia (https://www.hisaleiloes.com.br/lote/65144)
+- HISA Leilões: PLAYSTATION 5 1TB MIDIA FÍSICA - HS 710 — último lance R$ 1.770,90, encerramento em 1 dia (https://www.hisaleiloes.com.br/lote/65144)
 
 ## Fontes
 
-- KaBuM!: ok, 39 itens · barrada em 1 de 68 buscas hoje
-- Amazon: ok, 40 itens · barrada em 58 de 68 buscas hoje
+- KaBuM!: ok, 37 itens · barrada em 1 de 69 buscas hoje
+- Amazon: falhou (Bloqueado: a Amazon pediu verificação (página sem resultados)) · barrada em 59 de 69 buscas hoje
 - Americanas: ok, 14 itens
 - Fast Shop: ok, 6 itens
-- Webcontinental: ok, 48 itens
+- Webcontinental: ok, 50 itens
 - Bemol: ok, 3 itens
-- Zoom: ok, 29 itens · barrada em 1 de 68 buscas hoje
+- Zoom: ok, 28 itens · barrada em 1 de 69 buscas hoje
 - Promobit: ok, 12 itens
 - Gatry: ok, 0 itens (40 ofertas no feed)
-- Telegram: ok, 55 itens (23 de 23 canais)
+- Telegram: ok, 56 itens (23 de 23 canais)
 - Leilões: ok, 1 itens (3 de 3 sites)
 
-Descartados: 151 não é console PS5, 1 preço fora da faixa de PS5 com leitor de disco
+Descartados: 129 não é console PS5, 1 preço fora da faixa de PS5 com leitor de disco
 
 Painel: https://hugovfa2017.github.io/passagens-monitor/ps5/
 
