@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-11-29 23:27",
+  "quando": "2026-11-30 00:27",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,7 +37,7 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 317,
+    "voos": 320,
     "conferidos": 10,
     "ofertas": 10,
     "bloqueio": null,
@@ -47,19 +47,17 @@
      "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | São Paulo GRU CGH · Campinas VCP | Recife REC | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
     },
     "diretos": {
-     "telas": 11,
-     "lidas": 10
+     "telas": 9,
+     "lidas": 8
     },
-    "sem_preco": {
-     "tela de compra sem vendedores": 1
-    },
-    "seg": 76
+    "sem_preco": {},
+    "seg": 63
    },
-   "Vai de Promo": {
+   "MaxMilhas": {
     "buscas": 8,
     "com_voo": 8
    },
-   "MaxMilhas": {
+   "Vai de Promo": {
     "buscas": 8,
     "com_voo": 8
    },
@@ -84,7 +82,7 @@
   },
   "taxa_mala": {
    "Gol": 136,
-   "LATAM": 81
+   "LATAM": 68
   },
   "grupos": [
    {
@@ -125,7 +123,8 @@
    "sinal": "bom",
    "motivos": [
     "R$224 acima do menor de 6 dias (R$834)",
-    "para o Google, preço baixo (a rota costuma ficar entre R$2.075 e R$3.625)"
+    "para o Google, preço baixo (a rota costuma ficar entre R$2.075 e R$3.625)",
+    "faltam 21 dias para o voo"
    ]
   },
   "fora": null,
@@ -425,7 +424,7 @@
   "d": "2026-12-22",
   "dia": "ter 22/12",
   "ne": "REC",
-  "pp": 1789,
+  "pp": 1516,
   "conf": true
  },
  {
@@ -784,7 +783,7 @@
   "d": "2027-01-10",
   "dia": "dom 10/01",
   "ne": "REC",
-  "pp": 1426,
+  "pp": 1172,
   "conf": true
  },
  {
@@ -793,7 +792,7 @@
   "d": "2027-01-11",
   "dia": "seg 11/01",
   "ne": "REC",
-  "pp": 1115,
+  "pp": 1127,
   "conf": true
  },
  {
