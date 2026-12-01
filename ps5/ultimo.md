@@ -1,12 +1,12 @@
-# PS5 — última varredura: 2026-12-01 00:50 (hora de Brasília)
+# PS5 — última varredura: 2026-12-01 01:00 (hora de Brasília)
 
 **Mais barato agora:** PS5 com leitor de disco por R$ 4.253,76 na Aliexpress com cupom BLACK800 · confira se é a versão nacional, postado há 32h
 
 - **PS5 com leitor de disco**: R$ 4.253,76 na Aliexpress com cupom BLACK800 · confira se é a versão nacional, postado há 32h
    sem cupom: R$ 4.284 na Webcontinental · Lojas Colombo SA
-   não confirmada: R$ 2.699 na Shopee · confira se é a versão nacional, o post não diz o modelo, preço muito abaixo do normal, postado há 11h
+   não confirmada: R$ 2.699 na Shopee · confira se é a versão nacional, o post não diz o modelo, preço muito abaixo do normal, postado há 12h
 - **PS5 Digital**: R$ 4.289 na Amazon · parcelado, à vista, visto em 4 lugares
-   não confirmada: R$ 3.999 na ? com cupom 400NOPS5 · parcelado, postado há 9h
+   não confirmada: R$ 3.999 na ? com cupom 400NOPS5 · parcelado, postado há 10h
 - **PS5 Pro**: R$ 7.899 na KaBuM! · à vista no Pix, visto em 2 lugares
 
 ## Alertas
@@ -36,7 +36,7 @@ Telegram: sem mensagem nesta varredura
 ## Fontes
 
 - KaBuM!: ok, 32 itens
-- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 4 de 6 buscas hoje
+- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 5 de 7 buscas hoje
 - Americanas: ok, 14 itens
 - Fast Shop: ok, 5 itens
 - Webcontinental: ok, 50 itens
