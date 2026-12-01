@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-01 16:29",
+  "quando": "2026-12-01 17:28",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,14 +37,14 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 302,
+    "voos": 297,
     "conferidos": 10,
     "ofertas": 8,
     "bloqueio": null,
     "listas": {
      "vazias": 0,
-     "repetidas": 0,
-     "exemplo": null
+     "repetidas": 2,
+     "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | São Paulo GRU CGH · Campinas VCP | Recife REC | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
     },
     "diretos": {
      "telas": 9,
@@ -53,13 +53,13 @@
     "sem_preco": {
      "nenhum vendedor que conta": 1
     },
-    "seg": 50
+    "seg": 61
    },
-   "Vai de Promo": {
+   "MaxMilhas": {
     "buscas": 8,
     "com_voo": 8
    },
-   "MaxMilhas": {
+   "Vai de Promo": {
     "buscas": 8,
     "com_voo": 8
    },
@@ -84,7 +84,7 @@
   },
   "taxa_mala": {
    "Gol": 136,
-   "LATAM": 85
+   "LATAM": 92
   },
   "grupos": [
    {
@@ -483,7 +483,7 @@
   "d": "2026-12-20",
   "dia": "dom 20/12",
   "ne": "REC",
-  "pp": 1505,
+  "pp": 1537,
   "conf": true
  },
  {
@@ -492,7 +492,7 @@
   "d": "2026-12-21",
   "dia": "seg 21/12",
   "ne": "REC",
-  "pp": 1539,
+  "pp": 1537,
   "conf": true
  },
  {
@@ -913,7 +913,7 @@
   "d": "2027-01-11",
   "dia": "seg 11/01",
   "ne": "REC",
-  "pp": 1132,
+  "pp": 1250,
   "conf": true
  },
  {
