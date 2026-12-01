@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-11-30 23:27",
+  "quando": "2026-12-01 00:29",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,27 +37,30 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 305,
+    "voos": 308,
     "conferidos": 10,
-    "ofertas": 10,
+    "ofertas": 8,
     "bloqueio": null,
     "listas": {
      "vazias": 0,
-     "repetidas": 0,
-     "exemplo": null
+     "repetidas": 1,
+     "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | Recife REC | São Paulo GRU CGH · Campinas VCP | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
     },
     "diretos": {
-     "telas": 9,
-     "lidas": 9
+     "telas": 10,
+     "lidas": 8
     },
-    "sem_preco": {},
-    "seg": 48
+    "sem_preco": {
+     "a lista não abriu": 1,
+     "tela de compra sem vendedores": 1
+    },
+    "seg": 140
    },
-   "MaxMilhas": {
+   "Vai de Promo": {
     "buscas": 8,
     "com_voo": 8
    },
-   "Vai de Promo": {
+   "MaxMilhas": {
     "buscas": 8,
     "com_voo": 8
    },
@@ -82,7 +85,7 @@
   },
   "taxa_mala": {
    "Gol": 136,
-   "LATAM": 90
+   "LATAM": 71
   },
   "grupos": [
    {
@@ -111,7 +114,7 @@
    "saida": "08:55",
    "chegada": "14:35",
    "tipo": "escala 0h45",
-   "pp": 915,
+   "pp": 1058,
    "vend": "CIA Gol",
    "link": "https://www.google.com/travel/flights/booking?tfs=CBwQAhp0EgoyMDI2LTEyLTIzIiAKA0dSVRIKMjAyNi0xMi0yMxoDRkVOKgJHMzIEMTc3NCIgCgNGRU4SCjIwMjYtMTItMjMaA1JFQyoCRzMyBDE3NzdqBwgBEgNHUlVqBwgBEgNDR0hqBwgBEgNWQ1ByBwgBEgNSRUNAAUABQAFAAUgBcAGCAQsI____________AZgBAg&hl=pt-BR&gl=BR&curr=BRL",
    "dia": "qua 23/12"
@@ -122,7 +125,7 @@
   "momento": {
    "sinal": "bom",
    "motivos": [
-    "R$81 acima do menor de 7 dias (R$834)",
+    "R$224 acima do menor de 7 dias (R$834)",
     "para o Google, preço baixo (a rota costuma ficar entre R$2.250 e R$3.625)"
    ]
   },
@@ -427,6 +430,10 @@
    [
     "2026-11-30 20:32",
     915
+   ],
+   [
+    "2026-12-01 00:29",
+    1058
    ]
   ]
  },
@@ -437,7 +444,7 @@
   "dia": "sáb 19/12",
   "ne": "REC",
   "pp": 2058,
-  "conf": true
+  "conf": false
  },
  {
   "tipo": "celula",
@@ -454,7 +461,7 @@
   "d": "2026-12-21",
   "dia": "seg 21/12",
   "ne": "REC",
-  "pp": 1058,
+  "pp": 1644,
   "conf": true
  },
  {
@@ -463,7 +470,7 @@
   "d": "2026-12-22",
   "dia": "ter 22/12",
   "ne": "REC",
-  "pp": 1635,
+  "pp": 1489,
   "conf": true
  },
  {
@@ -472,7 +479,7 @@
   "d": "2026-12-23",
   "dia": "qua 23/12",
   "ne": "REC",
-  "pp": 915,
+  "pp": 1058,
   "conf": true
  },
  {
@@ -859,7 +866,7 @@
   "d": "2027-01-11",
   "dia": "seg 11/01",
   "ne": "REC",
-  "pp": 1217,
+  "pp": 1134,
   "conf": true
  },
  {
@@ -885,7 +892,7 @@
   "grupo": "r",
   "id": "U",
   "nome": "U",
-  "pp": 1807,
+  "pp": 1950,
   "ida": {
    "d": "2026-12-23",
    "orig": "GRU",
@@ -894,7 +901,7 @@
    "saida": "08:55",
    "chegada": "14:35",
    "tipo": "escala 0h45",
-   "pp": 915,
+   "pp": 1058,
    "vend": "CIA Gol",
    "link": "https://www.google.com/travel/flights/booking?tfs=CBwQAhp0EgoyMDI2LTEyLTIzIiAKA0dSVRIKMjAyNi0xMi0yMxoDRkVOKgJHMzIEMTc3NCIgCgNGRU4SCjIwMjYtMTItMjMaA1JFQyoCRzMyBDE3NzdqBwgBEgNHUlVqBwgBEgNDR0hqBwgBEgNWQ1ByBwgBEgNSRUNAAUABQAFAAUgBcAGCAQsI____________AZgBAg&hl=pt-BR&gl=BR&curr=BRL",
    "dia": "qua 23/12"
