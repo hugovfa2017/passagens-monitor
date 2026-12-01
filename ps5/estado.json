@@ -17,23 +17,6 @@
    "publicado": "2026-11-29T17:41:05-0300",
    "idade_h": 5.1
   },
-  "promobit-3277333": {
-   "fonte": "Promobit",
-   "loja": "Amazon",
-   "titulo": "PRAGMATA - Jogo Ficção Científica PS5",
-   "preco": 195.41,
-   "link": "https://www.promobit.com.br/oferta/pragmata-jogo-ficcao-cientifica-ps5-3277333/",
-   "tipo": "postada",
-   "origem": "promobit",
-   "cupom": null,
-   "cupom_origem": null,
-   "preco_sem_cupom": null,
-   "obs": "postado no Promobit",
-   "ressalvas": [],
-   "id": "promobit-3277333",
-   "publicado": "2026-11-29T17:35:06-0300",
-   "idade_h": 3.6
-  },
   "promobit-3277395": {
    "fonte": "Promobit",
    "loja": "Amazon",
@@ -1596,7 +1579,7 @@
    "ressalvas": [],
    "id": "promobit-3282169",
    "publicado": "2026-11-30T18:44:17-0300",
-   "idade_h": 10.7
+   "idade_h": 10.9
   },
   "promobit-3282201": {
    "fonte": "Promobit",
@@ -1715,7 +1698,7 @@
    "ressalvas": [],
    "id": "promobit-3282546",
    "publicado": "2026-11-30T20:03:34-0300",
-   "idade_h": 9.4
+   "idade_h": 9.6
   },
   "promobit-3282631": {
    "fonte": "Promobit",
@@ -1732,7 +1715,7 @@
    "ressalvas": [],
    "id": "promobit-3282631",
    "publicado": "2026-11-30T20:15:06-0300",
-   "idade_h": 9.2
+   "idade_h": 9.4
   },
   "promobit-3282565": {
    "fonte": "Promobit",
@@ -1766,7 +1749,7 @@
    "ressalvas": [],
    "id": "promobit-3282761",
    "publicado": "2026-11-30T20:48:40-0300",
-   "idade_h": 8.7
+   "idade_h": 8.9
   },
   "promobit-3282907": {
    "fonte": "Promobit",
@@ -1800,7 +1783,7 @@
    "ressalvas": [],
    "id": "promobit-3282922",
    "publicado": "2026-11-30T21:29:08-0300",
-   "idade_h": 8.0
+   "idade_h": 8.2
   },
   "promobit-3282925": {
    "fonte": "Promobit",
@@ -1817,7 +1800,7 @@
    "ressalvas": [],
    "id": "promobit-3282925",
    "publicado": "2026-11-30T21:29:58-0300",
-   "idade_h": 8.0
+   "idade_h": 8.2
   },
   "promobit-3283214": {
    "fonte": "Promobit",
@@ -1834,7 +1817,7 @@
    "ressalvas": [],
    "id": "promobit-3283214",
    "publicado": "2026-12-01T00:10:42-0300",
-   "idade_h": 5.3
+   "idade_h": 5.5
   },
   "promobit-3283231": {
    "fonte": "Promobit",
@@ -1851,7 +1834,7 @@
    "ressalvas": [],
    "id": "promobit-3283231",
    "publicado": "2026-12-01T00:18:06-0300",
-   "idade_h": 5.2
+   "idade_h": 5.4
   },
   "promobit-3283230": {
    "fonte": "Promobit",
@@ -1868,7 +1851,7 @@
    "ressalvas": [],
    "id": "promobit-3283230",
    "publicado": "2026-12-01T00:18:04-0300",
-   "idade_h": 5.2
+   "idade_h": 5.4
   },
   "tg-promobyteacheips5/7060-0": {
    "fonte": "Telegram",
@@ -1887,7 +1870,7 @@
    "publicado": "2026-12-01T00:19:32-0300",
    "canal": "Promobyte Achei PS5",
    "preco_de": null,
-   "idade_h": 5.1
+   "idade_h": 5.3
   },
   "promobit-3283256": {
    "fonte": "Promobit",
@@ -1904,7 +1887,7 @@
    "ressalvas": [],
    "id": "promobit-3283256",
    "publicado": "2026-12-01T00:34:06-0300",
-   "idade_h": 4.9
+   "idade_h": 5.1
   },
   "promobit-3153689": {
    "fonte": "Promobit",
@@ -1921,7 +1904,7 @@
    "ressalvas": [],
    "id": "promobit-3153689",
    "publicado": "2026-12-01T03:00:03-0300",
-   "idade_h": 2.5
+   "idade_h": 2.7
   }
  },
  "alertados": {
@@ -1971,81 +1954,81 @@
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-01",
-   "buscas": 34,
+   "buscas": 35,
    "barradas": 0
   },
   "Amazon": {
-   "falhas": 1,
+   "falhas": 2,
    "ja_funcionou": true,
    "dia": "2026-12-01",
-   "buscas": 34,
-   "barradas": 25
+   "buscas": 35,
+   "barradas": 26
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-01",
-   "buscas": 34,
+   "buscas": 35,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-01",
-   "buscas": 34,
+   "buscas": 35,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-01",
-   "buscas": 34,
+   "buscas": 35,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-01",
-   "buscas": 34,
+   "buscas": 35,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-01",
-   "buscas": 34,
+   "buscas": 35,
    "barradas": 0
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-01",
-   "buscas": 34,
+   "buscas": 35,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-01",
-   "buscas": 34,
+   "buscas": 35,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-01",
-   "buscas": 34,
+   "buscas": 35,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-01",
-   "buscas": 34,
+   "buscas": 35,
    "barradas": 0
   }
  },
- "ultima": "2026-12-01T05:28:04-03:00",
+ "ultima": "2026-12-01T05:40:25-03:00",
  "pular": [],
  "resumo_dia": "2026-11-30",
  "encerradas": {
