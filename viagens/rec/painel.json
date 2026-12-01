@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-01 02:30",
+  "quando": "2026-12-01 03:24",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,9 +37,9 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 299,
+    "voos": 304,
     "conferidos": 10,
-    "ofertas": 8,
+    "ofertas": 9,
     "bloqueio": null,
     "listas": {
      "vazias": 0,
@@ -48,18 +48,16 @@
     },
     "diretos": {
      "telas": 10,
-     "lidas": 8
+     "lidas": 10
     },
-    "sem_preco": {
-     "tela de compra sem vendedores": 1
-    },
-    "seg": 130
+    "sem_preco": {},
+    "seg": 62
    },
-   "MaxMilhas": {
+   "Vai de Promo": {
     "buscas": 8,
     "com_voo": 8
    },
-   "Vai de Promo": {
+   "MaxMilhas": {
     "buscas": 8,
     "com_voo": 8
    },
@@ -113,7 +111,7 @@
    "saida": "08:55",
    "chegada": "14:35",
    "tipo": "escala 0h45",
-   "pp": 1112,
+   "pp": 1058,
    "vend": "CIA Gol",
    "link": "https://www.google.com/travel/flights/booking?tfs=CBwQAhp0EgoyMDI2LTEyLTIzIiAKA0dSVRIKMjAyNi0xMi0yMxoDRkVOKgJHMzIEMTc3NCIgCgNGRU4SCjIwMjYtMTItMjMaA1JFQyoCRzMyBDE3NzdqBwgBEgNHUlVqBwgBEgNDR0hqBwgBEgNWQ1ByBwgBEgNSRUNAAUABQAFAAUgBcAGCAQsI____________AZgBAg&hl=pt-BR&gl=BR&curr=BRL",
    "dia": "qua 23/12"
@@ -124,8 +122,8 @@
   "momento": {
    "sinal": "bom",
    "motivos": [
-    "R$278 acima do menor de 7 dias (R$834)",
-    "para o Google, preço baixo (a rota costuma ficar entre R$2.325 e R$3.875)"
+    "R$224 acima do menor de 7 dias (R$834)",
+    "para o Google, preço baixo (a rota costuma ficar entre R$2.250 e R$3.625)"
    ]
   },
   "fora": null,
@@ -437,6 +435,10 @@
    [
     "2026-12-01 02:30",
     1112
+   ],
+   [
+    "2026-12-01 03:24",
+    1058
    ]
   ]
  },
@@ -482,7 +484,7 @@
   "d": "2026-12-23",
   "dia": "qua 23/12",
   "ne": "REC",
-  "pp": 1112,
+  "pp": 1058,
   "conf": true
  },
  {
@@ -895,7 +897,7 @@
   "grupo": "r",
   "id": "U",
   "nome": "U",
-  "pp": 2004,
+  "pp": 1950,
   "ida": {
    "d": "2026-12-23",
    "orig": "GRU",
@@ -904,7 +906,7 @@
    "saida": "08:55",
    "chegada": "14:35",
    "tipo": "escala 0h45",
-   "pp": 1112,
+   "pp": 1058,
    "vend": "CIA Gol",
    "link": "https://www.google.com/travel/flights/booking?tfs=CBwQAhp0EgoyMDI2LTEyLTIzIiAKA0dSVRIKMjAyNi0xMi0yMxoDRkVOKgJHMzIEMTc3NCIgCgNGRU4SCjIwMjYtMTItMjMaA1JFQyoCRzMyBDE3NzdqBwgBEgNHUlVqBwgBEgNDR0hqBwgBEgNWQ1ByBwgBEgNSRUNAAUABQAFAAUgBcAGCAQsI____________AZgBAg&hl=pt-BR&gl=BR&curr=BRL",
    "dia": "qua 23/12"
