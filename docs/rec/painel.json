@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-01 10:32",
+  "quando": "2026-12-01 11:31",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,35 +37,36 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 175,
+    "voos": 307,
     "conferidos": 10,
-    "ofertas": 10,
+    "ofertas": 5,
     "bloqueio": null,
     "listas": {
-     "vazias": 4,
-     "repetidas": 7,
+     "vazias": 0,
+     "repetidas": 2,
      "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | São Paulo GRU CGH · Campinas VCP | Recife REC | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
     },
     "diretos": {
-     "telas": 10,
-     "lidas": 10
+     "telas": 6,
+     "lidas": 5
     },
     "sem_preco": {
-     "a lista não abriu": 1
+     "a lista não abriu": 2,
+     "tela de compra sem vendedores": 2
     },
-    "seg": 166
-   },
-   "Vai de Promo": {
-    "buscas": 6,
-    "com_voo": 6
+    "seg": 121
    },
    "MaxMilhas": {
-    "buscas": 6,
-    "com_voo": 6
+    "buscas": 8,
+    "com_voo": 8
+   },
+   "Vai de Promo": {
+    "buscas": 8,
+    "com_voo": 8
    },
    "Zupper": {
-    "buscas": 6,
-    "com_voo": 6
+    "buscas": 8,
+    "com_voo": 8
    },
    "123milhas": {
     "buscas": 4,
@@ -84,7 +85,7 @@
   },
   "taxa_mala": {
    "Gol": 136,
-   "LATAM": 84
+   "LATAM": 77
   },
   "grupos": [
    {
@@ -124,7 +125,7 @@
   "momento": {
    "sinal": "bom",
    "motivos": [
-    "R$313 acima da média de 7 dias (R$1.140)",
+    "R$312 acima da média de 7 dias (R$1.141)",
     "para o Google, preço baixo (a rota costuma ficar entre R$2.750 e R$4.625)",
     "faltam 21 dias para o voo"
    ]
@@ -459,7 +460,25 @@
   "d": "2026-12-19",
   "dia": "sáb 19/12",
   "ne": "REC",
-  "pp": 2059,
+  "pp": 2391,
+  "conf": false
+ },
+ {
+  "tipo": "celula",
+  "serie": "r.ida",
+  "d": "2026-12-20",
+  "dia": "dom 20/12",
+  "ne": "REC",
+  "pp": 1475,
+  "conf": true
+ },
+ {
+  "tipo": "celula",
+  "serie": "r.ida",
+  "d": "2026-12-21",
+  "dia": "seg 21/12",
+  "ne": "REC",
+  "pp": 1769,
   "conf": true
  },
  {
@@ -491,17 +510,17 @@
   "alvo": null,
   "igual_a": null,
   "recomendada": {
-   "d": "2027-01-13",
+   "d": "2027-01-10",
    "orig": "REC",
-   "dest": "GRU",
+   "dest": "CGH",
    "cia": "Azul",
-   "saida": "08:55",
-   "chegada": "12:10",
+   "saida": "13:00",
+   "chegada": "16:20",
    "tipo": "direto",
-   "pp": 446,
-   "vend": "Zupper",
-   "link": "https://www.zupper.com.br/resultados?type=oneWay&adultQty=4&childrenQty=0&infantQty=0&onlyBusinessClass=false&slices=%5B%7B%22originAirport%22%3A%22REC%22%2C%22destinationAirport%22%3A%22GRU%22%2C%22departureDate%22%3A%222027-01-13%22%7D%5D",
-   "dia": "qua 13/01"
+   "pp": 597,
+   "vend": "Vai de Promo",
+   "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/RECCGH270110/4/0/0/Y/",
+   "dia": "dom 10/01"
   },
   "mais_barata": null,
   "comprado": null,
@@ -509,7 +528,7 @@
   "momento": {
    "sinal": "acompanhar",
    "motivos": [
-    "R$58 acima do menor de 7 dias (R$388)"
+    "R$209 acima do menor de 7 dias (R$388)"
    ]
   },
   "fora": null,
@@ -849,6 +868,10 @@
    [
     "2026-12-01 10:32",
     446
+   ],
+   [
+    "2026-12-01 11:31",
+    597
    ]
   ]
  },
@@ -858,7 +881,16 @@
   "d": "2027-01-10",
   "dia": "dom 10/01",
   "ne": "REC",
-  "pp": 465,
+  "pp": 597,
+  "conf": true
+ },
+ {
+  "tipo": "celula",
+  "serie": "r.volta",
+  "d": "2027-01-11",
+  "dia": "seg 11/01",
+  "ne": "REC",
+  "pp": 1145,
   "conf": true
  },
  {
@@ -876,7 +908,7 @@
   "d": "2027-01-13",
   "dia": "qua 13/01",
   "ne": "REC",
-  "pp": 446,
+  "pp": 794,
   "conf": true
  },
  {
@@ -884,7 +916,7 @@
   "grupo": "r",
   "id": "U",
   "nome": "U",
-  "pp": 1899,
+  "pp": 2050,
   "ida": {
    "d": "2026-12-22",
    "orig": "GRU",
@@ -899,44 +931,18 @@
    "dia": "ter 22/12"
   },
   "volta": {
-   "d": "2027-01-13",
+   "d": "2027-01-10",
    "orig": "REC",
-   "dest": "GRU",
+   "dest": "CGH",
    "cia": "Azul",
-   "saida": "08:55",
-   "chegada": "12:10",
+   "saida": "13:00",
+   "chegada": "16:20",
    "tipo": "direto",
-   "pp": 446,
-   "vend": "Zupper",
-   "link": "https://www.zupper.com.br/resultados?type=oneWay&adultQty=4&childrenQty=0&infantQty=0&onlyBusinessClass=false&slices=%5B%7B%22originAirport%22%3A%22REC%22%2C%22destinationAirport%22%3A%22GRU%22%2C%22departureDate%22%3A%222027-01-13%22%7D%5D",
-   "dia": "qua 13/01"
+   "pp": 597,
+   "vend": "Vai de Promo",
+   "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/RECCGH270110/4/0/0/Y/",
+   "dia": "dom 10/01"
   },
-  "juntas": {
-   "pp": 1699,
-   "vend": "Zupper",
-   "link": "https://www.zupper.com.br/resultados?type=roundTrip&adultQty=4&childrenQty=0&infantQty=0&onlyBusinessClass=false&slices=%5B%7B%22originAirport%22%3A%22GRU%22%2C%22destinationAirport%22%3A%22REC%22%2C%22departureDate%22%3A%222026-12-22%22%7D%2C%7B%22originAirport%22%3A%22REC%22%2C%22destinationAirport%22%3A%22GRU%22%2C%22departureDate%22%3A%222027-01-13%22%7D%5D",
-   "economia": 200,
-   "mesmos": true,
-   "ida": {
-    "d": "2026-12-22",
-    "orig": "GRU",
-    "dest": "REC",
-    "cia": "Azul",
-    "saida": "23:15",
-    "chegada": "02:15",
-    "tipo": "direto",
-    "dia": "ter 22/12"
-   },
-   "volta": {
-    "d": "2027-01-13",
-    "orig": "REC",
-    "dest": "GRU",
-    "cia": "Azul",
-    "saida": "08:55",
-    "chegada": "12:10",
-    "tipo": "direto",
-    "dia": "qua 13/01"
-   }
-  }
+  "juntas": null
  }
 ]
