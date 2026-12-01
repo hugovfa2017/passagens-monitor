@@ -1562,7 +1562,7 @@
    "ressalvas": [],
    "id": "promobit-3282169",
    "publicado": "2026-11-30T18:44:17-0300",
-   "idade_h": 11.1
+   "idade_h": 11.3
   },
   "promobit-3282201": {
    "fonte": "Promobit",
@@ -1681,7 +1681,7 @@
    "ressalvas": [],
    "id": "promobit-3282546",
    "publicado": "2026-11-30T20:03:34-0300",
-   "idade_h": 9.8
+   "idade_h": 10.0
   },
   "promobit-3282631": {
    "fonte": "Promobit",
@@ -1698,7 +1698,7 @@
    "ressalvas": [],
    "id": "promobit-3282631",
    "publicado": "2026-11-30T20:15:06-0300",
-   "idade_h": 9.6
+   "idade_h": 9.8
   },
   "promobit-3282565": {
    "fonte": "Promobit",
@@ -1732,7 +1732,7 @@
    "ressalvas": [],
    "id": "promobit-3282761",
    "publicado": "2026-11-30T20:48:40-0300",
-   "idade_h": 9.0
+   "idade_h": 9.2
   },
   "promobit-3282907": {
    "fonte": "Promobit",
@@ -1766,7 +1766,7 @@
    "ressalvas": [],
    "id": "promobit-3282922",
    "publicado": "2026-11-30T21:29:08-0300",
-   "idade_h": 8.4
+   "idade_h": 8.5
   },
   "promobit-3282925": {
    "fonte": "Promobit",
@@ -1783,7 +1783,7 @@
    "ressalvas": [],
    "id": "promobit-3282925",
    "publicado": "2026-11-30T21:29:58-0300",
-   "idade_h": 8.3
+   "idade_h": 8.5
   },
   "promobit-3283214": {
    "fonte": "Promobit",
@@ -1800,7 +1800,7 @@
    "ressalvas": [],
    "id": "promobit-3283214",
    "publicado": "2026-12-01T00:10:42-0300",
-   "idade_h": 5.7
+   "idade_h": 5.8
   },
   "promobit-3283231": {
    "fonte": "Promobit",
@@ -1817,7 +1817,7 @@
    "ressalvas": [],
    "id": "promobit-3283231",
    "publicado": "2026-12-01T00:18:06-0300",
-   "idade_h": 5.5
+   "idade_h": 5.7
   },
   "promobit-3283230": {
    "fonte": "Promobit",
@@ -1834,7 +1834,7 @@
    "ressalvas": [],
    "id": "promobit-3283230",
    "publicado": "2026-12-01T00:18:04-0300",
-   "idade_h": 5.5
+   "idade_h": 5.7
   },
   "tg-promobyteacheips5/7060-0": {
    "fonte": "Telegram",
@@ -1853,7 +1853,7 @@
    "publicado": "2026-12-01T00:19:32-0300",
    "canal": "Promobyte Achei PS5",
    "preco_de": null,
-   "idade_h": 5.5
+   "idade_h": 5.7
   },
   "promobit-3283256": {
    "fonte": "Promobit",
@@ -1870,7 +1870,7 @@
    "ressalvas": [],
    "id": "promobit-3283256",
    "publicado": "2026-12-01T00:34:06-0300",
-   "idade_h": 5.3
+   "idade_h": 5.4
   },
   "promobit-3153689": {
    "fonte": "Promobit",
@@ -1887,7 +1887,7 @@
    "ressalvas": [],
    "id": "promobit-3153689",
    "publicado": "2026-12-01T03:00:03-0300",
-   "idade_h": 2.8
+   "idade_h": 3.0
   }
  },
  "alertados": {
@@ -1937,81 +1937,81 @@
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-01",
-   "buscas": 36,
+   "buscas": 37,
    "barradas": 0
   },
   "Amazon": {
-   "falhas": 3,
+   "falhas": 4,
    "ja_funcionou": true,
    "dia": "2026-12-01",
-   "buscas": 36,
-   "barradas": 27
+   "buscas": 37,
+   "barradas": 28
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-01",
-   "buscas": 36,
+   "buscas": 37,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-01",
-   "buscas": 36,
+   "buscas": 37,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-01",
-   "buscas": 36,
+   "buscas": 37,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-01",
-   "buscas": 36,
+   "buscas": 37,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-01",
-   "buscas": 36,
+   "buscas": 37,
    "barradas": 0
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-01",
-   "buscas": 36,
+   "buscas": 37,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-01",
-   "buscas": 36,
+   "buscas": 37,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-01",
-   "buscas": 36,
+   "buscas": 37,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-01",
-   "buscas": 36,
+   "buscas": 37,
    "barradas": 0
   }
  },
- "ultima": "2026-12-01T05:50:24-03:00",
+ "ultima": "2026-12-01T06:00:35-03:00",
  "pular": [],
  "resumo_dia": "2026-11-30",
  "encerradas": {
