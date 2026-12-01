@@ -1,9 +1,9 @@
-# PS5 — última varredura: 2026-12-01 09:10 (hora de Brasília)
+# PS5 — última varredura: 2026-12-01 09:20 (hora de Brasília)
 
-**Mais barato agora:** PS5 Digital por R$ 4.249 na KaBuM! · à vista no Pix, visto em 2 lugares
+**Mais barato agora:** PS5 Digital por R$ 4.249 na Amazon · visto em 2 lugares
 
 - **PS5 com leitor de disco**: R$ 4.284 na Webcontinental · Lojas Colombo SA · à vista no Pix, visto em 2 lugares
-- **PS5 Digital**: R$ 4.249 na KaBuM! · à vista no Pix, visto em 2 lugares
+- **PS5 Digital**: R$ 4.249 na Amazon · visto em 2 lugares
 - **PS5 Pro**: R$ 7.899 na KaBuM! · à vista no Pix, visto em 2 lugares
 
 ## Alertas
@@ -14,9 +14,9 @@ Telegram: sem mensagem nesta varredura
 
 ## Cupons para testar no carrinho (não confirmados para console)
 
-- KaBuM!: `ACERWCL10` (10% OFF em produtos Acer para gamers com cupom KaBuM!) → PS5 Digital de R$ 4.249 por ~R$ 3.824,10
 - Amazon: `INFLUPRIME` (Garanta R$150 OFF em todo o site com cupom #Amazon) → PS5 Digital de R$ 4.249 por ~R$ 4.099
 - Americanas: `PROMOBIT` (Cupom de desconto Americanas: R$ 250 OFF em todo o site) → PS5 Digital de R$ 4.369,05 por ~R$ 4.119,05
+- KaBuM!: `ACERWCL10` (10% OFF em produtos Acer para gamers com cupom KaBuM!) → PS5 Digital de R$ 4.370,07 por ~R$ 3.933,06
 - Magazine Luiza: `INFLU150BLACK` (Cupom de desconto Magalu: R$ 150 OFF em todo o site) → PS5 Digital de R$ 4.500,29 por ~R$ 4.350,29; `INFLU100` (Cupom de desconto Magazine Luiza: R$100 OFF em todo o site) → PS5 Digital de R$ 4.500,29 por ~R$ 4.400,29; `PROMOBIT100` (Cupom de desconto Magazine Luiza: R$ 100 OFF em todo o site) → PS5 Digital de R$ 4.500,29 por ~R$ 4.400,29
 
 ## À parte: importado
@@ -33,7 +33,7 @@ Telegram: sem mensagem nesta varredura
 ## Fontes
 
 - KaBuM!: ok, 34 itens
-- Amazon: ok, 44 itens · barrada em 41 de 56 buscas hoje
+- Amazon: ok, 45 itens · barrada em 41 de 57 buscas hoje
 - Americanas: ok, 14 itens
 - Fast Shop: ok, 5 itens
 - Webcontinental: ok, 50 itens
@@ -41,13 +41,9 @@ Telegram: sem mensagem nesta varredura
 - Zoom: ok, 28 itens
 - Promobit: ok, 12 itens
 - Gatry: ok, 0 itens (40 ofertas no feed)
-- Telegram: ok, 30 itens (23 de 23 canais)
+- Telegram: ok, 31 itens (23 de 23 canais)
 - Leilões: ok, 1 itens (3 de 3 sites)
 
 Descartados: 228 não é console PS5, 4 preço fora da faixa de PS5 com leitor de disco
 
 Painel: https://hugovfa2017.github.io/passagens-monitor/ps5/
-
-## Cupom já valendo: preço possível (não confirmado)
-
-- PS5 Digital: R$ 3.824,10 na KaBuM! com `ACERWCL10` (sem cupom: R$ 4.249)
