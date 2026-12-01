@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-01 05:27",
+  "quando": "2026-12-01 06:27",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,7 +37,7 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 305,
+    "voos": 296,
     "conferidos": 10,
     "ofertas": 9,
     "bloqueio": null,
@@ -51,7 +51,7 @@
      "lidas": 10
     },
     "sem_preco": {},
-    "seg": 40
+    "seg": 48
    },
    "MaxMilhas": {
     "buscas": 8,
@@ -65,12 +65,11 @@
     "buscas": 8,
     "com_voo": 8
    },
-   "123milhas": {
-    "buscas": 4,
-    "com_voo": 0,
-    "pulado": true
-   },
    "Viaza": {
+    "buscas": 8,
+    "com_voo": 8
+   },
+   "123milhas": {
     "buscas": 4,
     "com_voo": 0,
     "pulado": true
@@ -82,7 +81,7 @@
   },
   "taxa_mala": {
    "Gol": 136,
-   "LATAM": 70
+   "LATAM": 85
   },
   "grupos": [
    {
@@ -457,7 +456,7 @@
   "d": "2026-12-20",
   "dia": "dom 20/12",
   "ne": "REC",
-  "pp": 1657,
+  "pp": 1669,
   "conf": true
  },
  {
@@ -475,7 +474,7 @@
   "d": "2026-12-22",
   "dia": "ter 22/12",
   "ne": "REC",
-  "pp": 1489,
+  "pp": 1639,
   "conf": true
  },
  {
@@ -871,7 +870,7 @@
   "d": "2027-01-11",
   "dia": "seg 11/01",
   "ne": "REC",
-  "pp": 1134,
+  "pp": 1217,
   "conf": true
  },
  {

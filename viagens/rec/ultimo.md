@@ -1,6 +1,6 @@
-# Passagens: última busca em 2026-12-01 05:27
+# Passagens: última busca em 2026-12-01 06:27
 
-✈️ Passagens · ter 01/12, 05:27 · por pessoa, sem mala
+✈️ Passagens · ter 01/12, 06:27 · por pessoa, sem mala
 
 🧳 São Paulo ⇄ Recife
 🛫 Ida: R$1.058 · qua 23/12 · Gol, 1 conexão (espera de 0h45)
