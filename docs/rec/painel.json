@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-01 06:27",
+  "quando": "2026-12-01 07:29",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,21 +37,21 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 296,
+    "voos": 306,
     "conferidos": 10,
     "ofertas": 9,
     "bloqueio": null,
     "listas": {
      "vazias": 0,
-     "repetidas": 0,
-     "exemplo": null
+     "repetidas": 1,
+     "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | São Paulo GRU CGH · Campinas VCP | Recife REC | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
     },
     "diretos": {
      "telas": 10,
      "lidas": 10
     },
     "sem_preco": {},
-    "seg": 48
+    "seg": 71
    },
    "MaxMilhas": {
     "buscas": 8,
@@ -59,17 +59,18 @@
    },
    "Vai de Promo": {
     "buscas": 8,
-    "com_voo": 8
+    "com_voo": 7
    },
    "Zupper": {
     "buscas": 8,
     "com_voo": 8
    },
-   "Viaza": {
-    "buscas": 8,
-    "com_voo": 8
-   },
    "123milhas": {
+    "buscas": 4,
+    "com_voo": 0,
+    "pulado": true
+   },
+   "Viaza": {
     "buscas": 4,
     "com_voo": 0,
     "pulado": true
@@ -81,7 +82,7 @@
   },
   "taxa_mala": {
    "Gol": 136,
-   "LATAM": 85
+   "LATAM": 83
   },
   "grupos": [
    {
@@ -456,7 +457,7 @@
   "d": "2026-12-20",
   "dia": "dom 20/12",
   "ne": "REC",
-  "pp": 1669,
+  "pp": 1769,
   "conf": true
  },
  {
@@ -474,7 +475,7 @@
   "d": "2026-12-22",
   "dia": "ter 22/12",
   "ne": "REC",
-  "pp": 1639,
+  "pp": 1734,
   "conf": true
  },
  {
@@ -861,7 +862,7 @@
   "d": "2027-01-10",
   "dia": "dom 10/01",
   "ne": "REC",
-  "pp": 1308,
+  "pp": 1405,
   "conf": true
  },
  {
@@ -870,7 +871,7 @@
   "d": "2027-01-11",
   "dia": "seg 11/01",
   "ne": "REC",
-  "pp": 1217,
+  "pp": 1319,
   "conf": true
  },
  {
@@ -879,7 +880,7 @@
   "d": "2027-01-12",
   "dia": "ter 12/01",
   "ne": "REC",
-  "pp": 1001,
+  "pp": 1089,
   "conf": true
  },
  {
