@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-01 00:29",
+  "quando": "2026-12-01 01:28",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,24 +37,21 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 308,
+    "voos": 274,
     "conferidos": 10,
-    "ofertas": 8,
+    "ofertas": 9,
     "bloqueio": null,
     "listas": {
-     "vazias": 0,
-     "repetidas": 1,
-     "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | Recife REC | São Paulo GRU CGH · Campinas VCP | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
+     "vazias": 1,
+     "repetidas": 2,
+     "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | São Paulo GRU CGH · Campinas VCP | Recife REC | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
     },
     "diretos": {
      "telas": 10,
-     "lidas": 8
+     "lidas": 10
     },
-    "sem_preco": {
-     "a lista não abriu": 1,
-     "tela de compra sem vendedores": 1
-    },
-    "seg": 140
+    "sem_preco": {},
+    "seg": 78
    },
    "Vai de Promo": {
     "buscas": 8,
@@ -126,7 +123,7 @@
    "sinal": "bom",
    "motivos": [
     "R$224 acima do menor de 7 dias (R$834)",
-    "para o Google, preço baixo (a rota costuma ficar entre R$2.250 e R$3.625)"
+    "para o Google, preço baixo (a rota costuma ficar entre R$2.325 e R$3.875)"
    ]
   },
   "fora": null,
@@ -443,8 +440,8 @@
   "d": "2026-12-19",
   "dia": "sáb 19/12",
   "ne": "REC",
-  "pp": 2058,
-  "conf": false
+  "pp": 2017,
+  "conf": true
  },
  {
   "tipo": "celula",
@@ -452,7 +449,7 @@
   "d": "2026-12-20",
   "dia": "dom 20/12",
   "ne": "REC",
-  "pp": 1411,
+  "pp": 1657,
   "conf": true
  },
  {
@@ -461,16 +458,7 @@
   "d": "2026-12-21",
   "dia": "seg 21/12",
   "ne": "REC",
-  "pp": 1644,
-  "conf": true
- },
- {
-  "tipo": "celula",
-  "serie": "r.ida",
-  "d": "2026-12-22",
-  "dia": "ter 22/12",
-  "ne": "REC",
-  "pp": 1489,
+  "pp": 1158,
   "conf": true
  },
  {
