@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-11-30 22:29",
+  "quando": "2026-11-30 23:27",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,7 +37,7 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 309,
+    "voos": 305,
     "conferidos": 10,
     "ofertas": 10,
     "bloqueio": null,
@@ -47,11 +47,11 @@
      "exemplo": null
     },
     "diretos": {
-     "telas": 10,
-     "lidas": 10
+     "telas": 9,
+     "lidas": 9
     },
     "sem_preco": {},
-    "seg": 47
+    "seg": 48
    },
    "MaxMilhas": {
     "buscas": 8,
