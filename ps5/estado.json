@@ -1,22 +1,5 @@
 {
  "postadas": {
-  "promobit-3277837": {
-   "fonte": "Promobit",
-   "loja": "Amazon",
-   "titulo": "The Last of Us Part II Remastered - PS5 (Mídia Física)",
-   "preco": 145.9,
-   "link": "https://www.promobit.com.br/oferta/the-last-of-us-part-ii-remastered-ps5-midia-fisica-3277837/",
-   "tipo": "postada",
-   "origem": "promobit",
-   "cupom": null,
-   "cupom_origem": null,
-   "preco_sem_cupom": null,
-   "obs": "postado no Promobit",
-   "ressalvas": [],
-   "id": "promobit-3277837",
-   "publicado": "2026-11-29T20:14:07-0300",
-   "idade_h": 3.9
-  },
   "promobit-3277997": {
    "fonte": "Promobit",
    "loja": "Aliexpress",
@@ -1664,7 +1647,7 @@
    "ressalvas": [],
    "id": "promobit-3282631",
    "publicado": "2026-11-30T20:15:06-0300",
-   "idade_h": 11.9
+   "idade_h": 12.1
   },
   "promobit-3282565": {
    "fonte": "Promobit",
@@ -1698,7 +1681,7 @@
    "ressalvas": [],
    "id": "promobit-3282761",
    "publicado": "2026-11-30T20:48:40-0300",
-   "idade_h": 11.4
+   "idade_h": 11.5
   },
   "promobit-3282907": {
    "fonte": "Promobit",
@@ -1732,7 +1715,7 @@
    "ressalvas": [],
    "id": "promobit-3282922",
    "publicado": "2026-11-30T21:29:08-0300",
-   "idade_h": 10.7
+   "idade_h": 10.9
   },
   "promobit-3282925": {
    "fonte": "Promobit",
@@ -1749,7 +1732,7 @@
    "ressalvas": [],
    "id": "promobit-3282925",
    "publicado": "2026-11-30T21:29:58-0300",
-   "idade_h": 10.7
+   "idade_h": 10.8
   },
   "promobit-3283214": {
    "fonte": "Promobit",
@@ -1766,7 +1749,7 @@
    "ressalvas": [],
    "id": "promobit-3283214",
    "publicado": "2026-12-01T00:10:42-0300",
-   "idade_h": 8.0
+   "idade_h": 8.2
   },
   "promobit-3283231": {
    "fonte": "Promobit",
@@ -1783,7 +1766,7 @@
    "ressalvas": [],
    "id": "promobit-3283231",
    "publicado": "2026-12-01T00:18:06-0300",
-   "idade_h": 7.9
+   "idade_h": 8.0
   },
   "promobit-3283230": {
    "fonte": "Promobit",
@@ -1800,7 +1783,7 @@
    "ressalvas": [],
    "id": "promobit-3283230",
    "publicado": "2026-12-01T00:18:04-0300",
-   "idade_h": 7.9
+   "idade_h": 8.0
   },
   "tg-promobyteacheips5/7060-0": {
    "fonte": "Telegram",
@@ -1819,7 +1802,7 @@
    "publicado": "2026-12-01T00:19:32-0300",
    "canal": "Promobyte Achei PS5",
    "preco_de": null,
-   "idade_h": 7.8
+   "idade_h": 8.0
   },
   "promobit-3283256": {
    "fonte": "Promobit",
@@ -1853,7 +1836,7 @@
    "ressalvas": [],
    "id": "promobit-3153689",
    "publicado": "2026-12-01T03:00:03-0300",
-   "idade_h": 5.2
+   "idade_h": 5.3
   },
   "promobit-3283333": {
    "fonte": "Promobit",
@@ -1870,7 +1853,7 @@
    "ressalvas": [],
    "id": "promobit-3283333",
    "publicado": "2026-12-01T06:00:33-0300",
-   "idade_h": 2.2
+   "idade_h": 2.3
   },
   "promobit-3283372": {
    "fonte": "Promobit",
@@ -1887,7 +1870,24 @@
    "ressalvas": [],
    "id": "promobit-3283372",
    "publicado": "2026-12-01T07:39:27-0300",
-   "idade_h": 0.5
+   "idade_h": 0.7
+  },
+  "promobit-3283424": {
+   "fonte": "Promobit",
+   "loja": "Amazon",
+   "titulo": "Grand Theft Auto Vi - Playstation 5",
+   "preco": 397.49,
+   "link": "https://www.promobit.com.br/oferta/grand-theft-auto-vi-playstation-5-3283424/",
+   "tipo": "postada",
+   "origem": "promobit",
+   "cupom": "VIDEOGAME5",
+   "cupom_origem": "postado",
+   "preco_sem_cupom": null,
+   "obs": "postado no Promobit",
+   "ressalvas": [],
+   "id": "promobit-3283424",
+   "publicado": "2026-12-01T08:09:04-0300",
+   "idade_h": 0.2
   }
  },
  "alertados": {
@@ -1937,81 +1937,81 @@
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-01",
-   "buscas": 50,
+   "buscas": 51,
    "barradas": 0
   },
   "Amazon": {
-   "falhas": 6,
+   "falhas": 7,
    "ja_funcionou": true,
    "dia": "2026-12-01",
-   "buscas": 50,
-   "barradas": 39
+   "buscas": 51,
+   "barradas": 40
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-01",
-   "buscas": 50,
+   "buscas": 51,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-01",
-   "buscas": 50,
+   "buscas": 51,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-01",
-   "buscas": 50,
+   "buscas": 51,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-01",
-   "buscas": 50,
+   "buscas": 51,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-01",
-   "buscas": 50,
+   "buscas": 51,
    "barradas": 0
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-01",
-   "buscas": 50,
+   "buscas": 51,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-01",
-   "buscas": 50,
+   "buscas": 51,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-01",
-   "buscas": 50,
+   "buscas": 51,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-01",
-   "buscas": 50,
+   "buscas": 51,
    "barradas": 0
   }
  },
- "ultima": "2026-12-01T08:10:20-03:00",
+ "ultima": "2026-12-01T08:20:20-03:00",
  "pular": [],
  "resumo_dia": "2026-11-30",
  "encerradas": {
@@ -2054,9 +2054,9 @@
   {
    "loja": "KaBuM!",
    "modelo": "digital",
-   "preco": 4370.07,
-   "link": "https://www.kabum.com.br/produto/1050570/console-sony-playstation-5-edicao-digital-slim-ssd-825gb-controle-dualsense-astro-s-playroom-branco-cfi-2114b",
-   "titulo": "Console Sony PlayStation 5 Edição Digital Slim, SSD 825GB, Controle DualSense, Astro's Playroom, Branco - CFI 2114B"
+   "preco": 4249,
+   "link": "https://www.kabum.com.br/produto/989702/console-sony-playstation-5-ssd-825gb-controle-sem-fio-dualsense-2-jogos-digitais-edicao-digital",
+   "titulo": "Console Sony PlayStation 5, SSD 825GB, Controle Sem Fio DualSense + 2 Jogos Digitais, Edição Digital"
   },
   {
    "loja": "KaBuM!",
@@ -2068,9 +2068,9 @@
   {
    "loja": "Magazine Luiza",
    "modelo": "digital",
-   "preco": 4500.29,
-   "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
-   "titulo": "Console Sony PlayStation 5, SSD 825GB, Controle Sem Fio DualSense + 2"
+   "preco": 4461.03,
+   "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-edicao-digital-sony-4k",
+   "titulo": "PlayStation 5 Edição Digital 825GB 1 Controle Branco Sony, Branco"
   },
   {
    "loja": "Magazine Luiza",
