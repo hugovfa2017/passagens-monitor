@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-01 19:27",
+  "quando": "2026-12-01 20:27",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,21 +37,23 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 300,
+    "voos": 293,
     "conferidos": 10,
-    "ofertas": 10,
+    "ofertas": 9,
     "bloqueio": null,
     "listas": {
      "vazias": 0,
      "repetidas": 1,
-     "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | São Paulo GRU CGH · Campinas VCP | Recife REC | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
+     "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | Recife REC | São Paulo GRU CGH · Campinas VCP | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
     },
     "diretos": {
-     "telas": 10,
-     "lidas": 10
+     "telas": 9,
+     "lidas": 9
     },
-    "sem_preco": {},
-    "seg": 50
+    "sem_preco": {
+     "tela de compra sem vendedores": 1
+    },
+    "seg": 63
    },
    "MaxMilhas": {
     "buscas": 8,
@@ -81,8 +83,7 @@
    "voos": 0
   },
   "taxa_mala": {
-   "Gol": 136,
-   "LATAM": 81
+   "Gol": 136
   },
   "grupos": [
    {
@@ -472,8 +473,8 @@
   "d": "2026-12-19",
   "dia": "sáb 19/12",
   "ne": "REC",
-  "pp": 2203,
-  "conf": true
+  "pp": 2391,
+  "conf": false
  },
  {
   "tipo": "celula",
@@ -481,7 +482,7 @@
   "d": "2026-12-20",
   "dia": "dom 20/12",
   "ne": "REC",
-  "pp": 1531,
+  "pp": 1537,
   "conf": true
  },
  {
@@ -911,7 +912,7 @@
   "d": "2027-01-11",
   "dia": "seg 11/01",
   "ne": "REC",
-  "pp": 953,
+  "pp": 957,
   "conf": true
  },
  {
@@ -920,7 +921,7 @@
   "d": "2027-01-12",
   "dia": "ter 12/01",
   "ne": "REC",
-  "pp": 987,
+  "pp": 950,
   "conf": true
  },
  {
