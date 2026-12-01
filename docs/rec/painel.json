@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-01 11:31",
+  "quando": "2026-12-01 12:32",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,43 +37,41 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 307,
+    "voos": 272,
     "conferidos": 10,
-    "ofertas": 5,
+    "ofertas": 8,
     "bloqueio": null,
     "listas": {
-     "vazias": 0,
+     "vazias": 1,
      "repetidas": 2,
-     "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | São Paulo GRU CGH · Campinas VCP | Recife REC | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
+     "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | Recife REC | São Paulo GRU CGH · Campinas VCP | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
     },
     "diretos": {
-     "telas": 6,
-     "lidas": 5
+     "telas": 7,
+     "lidas": 7
     },
     "sem_preco": {
-     "a lista não abriu": 2,
-     "tela de compra sem vendedores": 2
+     "tela de compra sem vendedores": 1
     },
-    "seg": 121
+    "seg": 76
    },
    "MaxMilhas": {
-    "buscas": 8,
-    "com_voo": 8
+    "buscas": 7,
+    "com_voo": 7
    },
    "Vai de Promo": {
-    "buscas": 8,
-    "com_voo": 8
+    "buscas": 7,
+    "com_voo": 7
    },
    "Zupper": {
-    "buscas": 8,
-    "com_voo": 8
-   },
-   "123milhas": {
-    "buscas": 4,
-    "com_voo": 0,
-    "pulado": true
+    "buscas": 7,
+    "com_voo": 7
    },
    "Viaza": {
+    "buscas": 7,
+    "com_voo": 7
+   },
+   "123milhas": {
     "buscas": 4,
     "com_voo": 0,
     "pulado": true
@@ -85,7 +83,7 @@
   },
   "taxa_mala": {
    "Gol": 136,
-   "LATAM": 77
+   "LATAM": 83
   },
   "grupos": [
    {
@@ -469,7 +467,7 @@
   "d": "2026-12-20",
   "dia": "dom 20/12",
   "ne": "REC",
-  "pp": 1475,
+  "pp": 1505,
   "conf": true
  },
  {
@@ -478,7 +476,7 @@
   "d": "2026-12-21",
   "dia": "seg 21/12",
   "ne": "REC",
-  "pp": 1769,
+  "pp": 1716,
   "conf": true
  },
  {
@@ -517,7 +515,7 @@
    "saida": "13:00",
    "chegada": "16:20",
    "tipo": "direto",
-   "pp": 597,
+   "pp": 773,
    "vend": "Vai de Promo",
    "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/RECCGH270110/4/0/0/Y/",
    "dia": "dom 10/01"
@@ -526,9 +524,10 @@
   "comprado": null,
   "lugares": [],
   "momento": {
-   "sinal": "acompanhar",
+   "sinal": "bom",
    "motivos": [
-    "R$209 acima do menor de 7 dias (R$388)"
+    "R$385 acima do menor de 7 dias (R$388)",
+    "para o Google, preço baixo (a rota costuma ficar entre R$1.375 e R$3.875)"
    ]
   },
   "fora": null,
@@ -872,6 +871,10 @@
    [
     "2026-12-01 11:31",
     597
+   ],
+   [
+    "2026-12-01 12:32",
+    773
    ]
   ]
  },
@@ -881,7 +884,7 @@
   "d": "2027-01-10",
   "dia": "dom 10/01",
   "ne": "REC",
-  "pp": 597,
+  "pp": 773,
   "conf": true
  },
  {
@@ -890,7 +893,7 @@
   "d": "2027-01-11",
   "dia": "seg 11/01",
   "ne": "REC",
-  "pp": 1145,
+  "pp": 1101,
   "conf": true
  },
  {
@@ -903,20 +906,11 @@
   "conf": true
  },
  {
-  "tipo": "celula",
-  "serie": "r.volta",
-  "d": "2027-01-13",
-  "dia": "qua 13/01",
-  "ne": "REC",
-  "pp": 794,
-  "conf": true
- },
- {
   "tipo": "pacote",
   "grupo": "r",
   "id": "U",
   "nome": "U",
-  "pp": 2050,
+  "pp": 2226,
   "ida": {
    "d": "2026-12-22",
    "orig": "GRU",
@@ -938,7 +932,7 @@
    "saida": "13:00",
    "chegada": "16:20",
    "tipo": "direto",
-   "pp": 597,
+   "pp": 773,
    "vend": "Vai de Promo",
    "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/RECCGH270110/4/0/0/Y/",
    "dia": "dom 10/01"
