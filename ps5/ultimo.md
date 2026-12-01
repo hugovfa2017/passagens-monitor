@@ -1,4 +1,4 @@
-# PS5 — última varredura: 2026-12-01 16:50 (hora de Brasília)
+# PS5 — última varredura: 2026-12-01 17:00 (hora de Brasília)
 
 **Mais barato agora:** PS5 com leitor de disco por R$ 4.284 na Webcontinental · Lojas Colombo SA · à vista no Pix, visto em 2 lugares
 
@@ -21,24 +21,26 @@ Telegram: sem mensagem nesta varredura
 
 ## À parte: importado
 
+- PS5 com leitor de disco: R$ 4.749,90 na Amazon
 - PS5 com leitor de disco: R$ 4.999,90 na Amazon · à vista
-- PS5 com leitor de disco: R$ 5.699,90 na Amazon · à vista
-- PS5 Digital: R$ 6.554,05 na Amazon · à vista
+- PS5 com leitor de disco: R$ 5.699,90 na Amazon · visto em 2 lugares
+- PS5 com leitor de disco: R$ 5.699,90 na Amazon
+- PS5 Digital: R$ 6.899 na Amazon · à vista
 
 ## Fontes
 
 - KaBuM!: ok, 38 itens
-- Amazon: falhou (Bloqueado: a Amazon pediu verificação (página sem resultados)) · barrada em 57 de 102 buscas hoje
+- Amazon: ok, 53 itens · barrada em 57 de 103 buscas hoje
 - Americanas: ok, 14 itens
 - Fast Shop: ok, 5 itens
-- Webcontinental: ok, 50 itens
+- Webcontinental: ok, 49 itens
 - Bemol: ok, 3 itens
 - Zoom: ok, 26 itens
 - Promobit: ok, 11 itens
 - Gatry: ok, 0 itens (40 ofertas no feed)
-- Telegram: ok, 43 itens (23 de 23 canais)
+- Telegram: ok, 41 itens (23 de 23 canais)
 - Leilões: ok, 0 itens (3 de 3 sites)
 
-Descartados: 200 não é console PS5, 4 preço fora da faixa de PS5 com leitor de disco
+Descartados: 234 não é console PS5, 5 preço fora da faixa de PS5 com leitor de disco
 
 Painel: https://hugovfa2017.github.io/passagens-monitor/ps5/
