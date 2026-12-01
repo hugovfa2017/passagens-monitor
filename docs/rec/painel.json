@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-01 03:24",
+  "quando": "2026-12-01 04:27",
   "alerta": null,
   "ordem": [
    "REC"
@@ -51,13 +51,13 @@
      "lidas": 10
     },
     "sem_preco": {},
-    "seg": 62
+    "seg": 32
    },
-   "Vai de Promo": {
+   "MaxMilhas": {
     "buscas": 8,
     "com_voo": 8
    },
-   "MaxMilhas": {
+   "Vai de Promo": {
     "buscas": 8,
     "com_voo": 8
    },
