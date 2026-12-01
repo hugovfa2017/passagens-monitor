@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-01 09:00",
+ "atualizado": "2026-12-01 09:10",
  "mais_barato": {
   "modelo": "digital",
   "fonte": "KaBuM!",
@@ -199,7 +199,7 @@
      "link": "https://www.amazon.com.br/dp/B0F8R9NDXC",
      "obs": "",
      "detalhes": "com jogo/extra",
-     "idade_h": 8.7,
+     "idade_h": 8.9,
      "tipo": "loja",
      "condicao": "novo",
      "confianca": "A",
@@ -220,7 +220,7 @@
       {
        "fonte": "Promobit",
        "link": "https://www.promobit.com.br/oferta/playstation-5-com-leitor-bundle-astro-gran-turismo-3283231/",
-       "idade_h": 8.7,
+       "idade_h": 8.9,
        "tipo": "postada"
       }
      ],
@@ -334,9 +334,15 @@
        "link": "https://www.amazon.com.br/dp/B0CKZGY5B6",
        "idade_h": null,
        "tipo": "loja"
+      },
+      {
+       "fonte": "Zoom",
+       "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-1-tb-sony-playstation-4k",
+       "idade_h": null,
+       "tipo": "comparador"
       }
      ],
-     "n_vistos": 1,
+     "n_vistos": 2,
      "cupom_citado": null
     },
     {
@@ -351,7 +357,7 @@
      "link": "https://www.amazon.com.br/dp/B0H6LPVFWQ",
      "obs": "",
      "detalhes": "com jogo/extra",
-     "idade_h": 8.7,
+     "idade_h": 8.9,
      "tipo": "loja",
      "condicao": "novo",
      "confianca": "A",
@@ -366,7 +372,7 @@
       {
        "fonte": "Promobit",
        "link": "https://www.promobit.com.br/oferta/playstation-5-com-leitor-bundle-gta-3283230/",
-       "idade_h": 8.7,
+       "idade_h": 8.9,
        "tipo": "postada"
       }
      ],
@@ -405,34 +411,6 @@
       }
      ],
      "n_vistos": 2,
-     "cupom_citado": null
-    },
-    {
-     "modelo": "leitor",
-     "fonte": "Zoom",
-     "loja": "Amazon",
-     "titulo": "Sony PlayStation 5 Slim 1TB Spider-Man 2",
-     "preco": 5299.9,
-     "preco_sem_cupom": null,
-     "cupom": null,
-     "cupom_origem": null,
-     "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-1-tb-sony-playstation-4k",
-     "obs": "à vista",
-     "detalhes": "com jogo/extra",
-     "idade_h": null,
-     "tipo": "comparador",
-     "condicao": "novo",
-     "confianca": "A",
-     "ressalvas": [],
-     "visto_em": [
-      {
-       "fonte": "Zoom",
-       "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-1-tb-sony-playstation-4k",
-       "idade_h": null,
-       "tipo": "comparador"
-      }
-     ],
-     "n_vistos": 1,
      "cupom_citado": null
     },
     {
@@ -509,7 +487,7 @@
      "link": "https://www.promobit.com.br/oferta/bundle-gta-vi-playstation-5-slim-disk-pacote-astro-bot-e-gran-turismo-7-3153689/",
      "obs": "postado no Promobit",
      "detalhes": "com jogo/extra",
-     "idade_h": 6.0,
+     "idade_h": 6.2,
      "tipo": "postada",
      "condicao": "novo",
      "confianca": "B",
@@ -518,7 +496,7 @@
       {
        "fonte": "Promobit",
        "link": "https://www.promobit.com.br/oferta/bundle-gta-vi-playstation-5-slim-disk-pacote-astro-bot-e-gran-turismo-7-3153689/",
-       "idade_h": 6.0,
+       "idade_h": 6.2,
        "tipo": "postada"
       }
      ],
@@ -774,7 +752,34 @@
     "n_vistos": 2,
     "cupom_citado": null
    },
-   "com": null,
+   "com": {
+    "modelo": "digital",
+    "fonte": "Promobit",
+    "loja": "KaBuM!",
+    "titulo": "Playstation 5 Digital 825gb + Dualsense + Gran Turismo 7 E Astro Bot",
+    "preco": 4315.53,
+    "preco_sem_cupom": null,
+    "cupom": "150NOPS5",
+    "cupom_origem": "postado",
+    "link": "https://www.promobit.com.br/oferta/playstation-5-digital-825gb-dualsense-gran-turismo-7-e-astro-bot-3283578/",
+    "obs": "postado no Promobit",
+    "detalhes": "com jogo/extra",
+    "idade_h": 0.1,
+    "tipo": "postada",
+    "condicao": "novo",
+    "confianca": "B",
+    "ressalvas": [],
+    "visto_em": [
+     {
+      "fonte": "Promobit",
+      "link": "https://www.promobit.com.br/oferta/playstation-5-digital-825gb-dualsense-gran-turismo-7-e-astro-bot-3283578/",
+      "idade_h": 0.1,
+      "tipo": "postada"
+     }
+    ],
+    "n_vistos": 1,
+    "cupom_citado": null
+   },
    "nao_confirmada": null,
    "recorde": {
     "preco": 3210.0,
@@ -893,7 +898,7 @@
      "link": "https://www.promobit.com.br/oferta/playstation5-slim-digital-825gb-pacote-astro-bot-e-gran-turismo-7-3281499/",
      "obs": "postado no Promobit (saiu da lista; pode ter acabado)",
      "detalhes": "com jogo/extra",
-     "idade_h": 8.7,
+     "idade_h": 8.8,
      "tipo": "postada",
      "condicao": "novo",
      "confianca": "B",
@@ -902,17 +907,45 @@
       {
        "fonte": "Promobit",
        "link": "https://www.promobit.com.br/oferta/playstation5-slim-digital-825gb-pacote-astro-bot-e-gran-turismo-7-3281499/",
-       "idade_h": 16.6,
+       "idade_h": 16.8,
        "tipo": "postada"
       },
       {
        "fonte": "Promobyte Achei PS5",
        "link": "https://t.me/promobyteacheips5/7060",
-       "idade_h": 8.7,
+       "idade_h": 8.8,
        "tipo": "grupo"
       }
      ],
      "n_vistos": 2,
+     "cupom_citado": null
+    },
+    {
+     "modelo": "digital",
+     "fonte": "Promobit",
+     "loja": "KaBuM!",
+     "titulo": "Playstation 5 Digital 825gb + Dualsense + Gran Turismo 7 E Astro Bot",
+     "preco": 4315.53,
+     "preco_sem_cupom": null,
+     "cupom": "150NOPS5",
+     "cupom_origem": "postado",
+     "link": "https://www.promobit.com.br/oferta/playstation-5-digital-825gb-dualsense-gran-turismo-7-e-astro-bot-3283578/",
+     "obs": "postado no Promobit",
+     "detalhes": "com jogo/extra",
+     "idade_h": 0.1,
+     "tipo": "postada",
+     "condicao": "novo",
+     "confianca": "B",
+     "ressalvas": [],
+     "visto_em": [
+      {
+       "fonte": "Promobit",
+       "link": "https://www.promobit.com.br/oferta/playstation-5-digital-825gb-dualsense-gran-turismo-7-e-astro-bot-3283578/",
+       "idade_h": 0.1,
+       "tipo": "postada"
+      }
+     ],
+     "n_vistos": 1,
      "cupom_citado": null
     },
     {
@@ -983,7 +1016,7 @@
      "link": "https://www.kabum.com.br/produto/1050570/console-sony-playstation-5-edicao-digital-slim-ssd-825gb-controle-dualsense-astro-s-playroom-branco-cfi-2114b",
      "obs": "à vista no Pix",
      "detalhes": "",
-     "idade_h": 17.7,
+     "idade_h": 17.8,
      "tipo": "loja",
      "condicao": "novo",
      "confianca": "A",
@@ -1004,7 +1037,7 @@
       {
        "fonte": "Promobit",
        "link": "https://www.promobit.com.br/oferta/playstation-5-digital-825gb-dualsense-gran-turismo-7-e-astro-bot-3281142/",
-       "idade_h": 17.7,
+       "idade_h": 17.8,
        "tipo": "postada"
       }
      ],
@@ -1152,34 +1185,6 @@
        "link": "https://www.amazon.com.br/dp/B0H6LVH152",
        "idade_h": null,
        "tipo": "loja"
-      }
-     ],
-     "n_vistos": 1,
-     "cupom_citado": null
-    },
-    {
-     "modelo": "digital",
-     "fonte": "Promobit",
-     "loja": "Amazon",
-     "titulo": "Bundle GTA VI + PlayStation 5 Slim Digital 825 GB - Pacote Astro Bot e Gran Turismo 7",
-     "preco": 4748.0,
-     "preco_sem_cupom": null,
-     "cupom": null,
-     "cupom_origem": null,
-     "link": "https://www.promobit.com.br/oferta/bundle-gta-vi-playstation-5-slim-digital-825-gb-pacote-astro-bot-e-gran-turismo-7-3277969/",
-     "obs": "postado no Promobit (saiu da lista; pode ter acabado)",
-     "detalhes": "com jogo/extra",
-     "idade_h": 35.9,
-     "tipo": "postada",
-     "condicao": "novo",
-     "confianca": "B",
-     "ressalvas": [],
-     "visto_em": [
-      {
-       "fonte": "Promobit",
-       "link": "https://www.promobit.com.br/oferta/bundle-gta-vi-playstation-5-slim-digital-825-gb-pacote-astro-bot-e-gran-turismo-7-3277969/",
-       "idade_h": 35.9,
-       "tipo": "postada"
       }
      ],
      "n_vistos": 1,
@@ -19808,6 +19813,18 @@
    "pro": "7899",
    "pro_cupom": "",
    "pro_loja": "KaBuM!"
+  },
+  {
+   "data_hora": "2026-12-01 09:10",
+   "leitor": "4284.0",
+   "leitor_cupom": "",
+   "leitor_loja": "Webcontinental · Lojas Colombo SA",
+   "digital": "4249",
+   "digital_cupom": "4315.53",
+   "digital_loja": "KaBuM!",
+   "pro": "7899",
+   "pro_cupom": "",
+   "pro_loja": "KaBuM!"
   }
  ],
  "cupons_teste": {
@@ -20063,30 +20080,30 @@
  "fontes": {
   "KaBuM!": {
    "ok": true,
-   "segundos": 0.4,
+   "segundos": 0.3,
    "ofertas": 34,
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 55
+   "buscas_hoje": 56
   },
   "Amazon": {
    "ok": true,
-   "segundos": 0.9,
+   "segundos": 0.8,
    "ofertas": 44,
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 41,
-   "buscas_hoje": 55
+   "buscas_hoje": 56
   },
   "Americanas": {
    "ok": true,
-   "segundos": 0.8,
+   "segundos": 0.7,
    "ofertas": 14,
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 55
+   "buscas_hoje": 56
   },
   "Fast Shop": {
    "ok": true,
@@ -20095,43 +20112,43 @@
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 55
+   "buscas_hoje": 56
   },
   "Webcontinental": {
    "ok": true,
-   "segundos": 0.7,
-   "ofertas": 49,
+   "segundos": 0.6,
+   "ofertas": 50,
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 55
+   "buscas_hoje": 56
   },
   "Bemol": {
    "ok": true,
-   "segundos": 0.5,
+   "segundos": 0.3,
    "ofertas": 3,
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 55
+   "buscas_hoje": 56
   },
   "Zoom": {
    "ok": true,
-   "segundos": 6.4,
+   "segundos": 4.0,
    "ofertas": 28,
    "tipo": "comparador",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 55
+   "buscas_hoje": 56
   },
   "Promobit": {
    "ok": true,
-   "segundos": 1.6,
+   "segundos": 1.1,
    "ofertas": 12,
    "tipo": "postada",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 55
+   "buscas_hoje": 56
   },
   "Gatry": {
    "ok": true,
@@ -20141,36 +20158,36 @@
    "detalhe": "40 ofertas no feed",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 55
+   "buscas_hoje": 56
   },
   "Telegram": {
    "ok": true,
-   "segundos": 18.4,
+   "segundos": 18.2,
    "ofertas": 30,
    "tipo": "grupo",
    "detalhe": "23 de 23 canais",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 55
+   "buscas_hoje": 56
   },
   "Leilões": {
    "ok": true,
-   "segundos": 3.3,
+   "segundos": 3.4,
    "ofertas": 1,
    "tipo": "leilão",
    "detalhe": "3 de 3 sites",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 55
+   "buscas_hoje": 56
   },
   "Cupons (Promobit)": {
    "ok": true,
-   "ofertas": 163,
+   "ofertas": 166,
    "tipo": "cupom"
   }
  },
  "descartados": {
-  "não é console PS5": 225,
+  "não é console PS5": 228,
   "preço fora da faixa de PS5 com leitor de disco": 4
  },
  "config": {
