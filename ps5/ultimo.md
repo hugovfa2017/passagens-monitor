@@ -1,4 +1,4 @@
-# PS5 — última varredura: 2026-12-01 10:40 (hora de Brasília)
+# PS5 — última varredura: 2026-12-01 10:50 (hora de Brasília)
 
 **Mais barato agora:** PS5 Digital por R$ 4.249 na Amazon · visto em 2 lugares
 
@@ -34,10 +34,10 @@ Telegram: sem mensagem nesta varredura
 ## Fontes
 
 - KaBuM!: ok, 38 itens
-- Amazon: ok, 44 itens · barrada em 42 de 65 buscas hoje
+- Amazon: ok, 45 itens · barrada em 42 de 66 buscas hoje
 - Americanas: ok, 14 itens
 - Fast Shop: ok, 5 itens
-- Webcontinental: ok, 49 itens
+- Webcontinental: ok, 48 itens
 - Bemol: ok, 3 itens
 - Zoom: ok, 28 itens
 - Promobit: ok, 11 itens
@@ -45,6 +45,6 @@ Telegram: sem mensagem nesta varredura
 - Telegram: ok, 36 itens (23 de 23 canais)
 - Leilões: ok, 1 itens (3 de 3 sites)
 
-Descartados: 228 não é console PS5, 5 preço fora da faixa de PS5 com leitor de disco
+Descartados: 225 não é console PS5, 5 preço fora da faixa de PS5 com leitor de disco
 
 Painel: https://hugovfa2017.github.io/passagens-monitor/ps5/
