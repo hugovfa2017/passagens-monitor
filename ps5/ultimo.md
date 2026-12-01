@@ -1,11 +1,11 @@
-# PS5 — última varredura: 2026-12-01 01:00 (hora de Brasília)
+# PS5 — última varredura: 2026-12-01 01:10 (hora de Brasília)
 
 **Mais barato agora:** PS5 com leitor de disco por R$ 4.253,76 na Aliexpress com cupom BLACK800 · confira se é a versão nacional, postado há 32h
 
 - **PS5 com leitor de disco**: R$ 4.253,76 na Aliexpress com cupom BLACK800 · confira se é a versão nacional, postado há 32h
    sem cupom: R$ 4.284 na Webcontinental · Lojas Colombo SA
    não confirmada: R$ 2.699 na Shopee · confira se é a versão nacional, o post não diz o modelo, preço muito abaixo do normal, postado há 12h
-- **PS5 Digital**: R$ 4.289 na Amazon · parcelado, à vista, visto em 4 lugares
+- **PS5 Digital**: R$ 4.289 na Amazon · parcelado, visto em 5 lugares
    não confirmada: R$ 3.999 na ? com cupom 400NOPS5 · parcelado, postado há 10h
 - **PS5 Pro**: R$ 7.899 na KaBuM! · à vista no Pix, visto em 2 lugares
 
@@ -26,7 +26,8 @@ Telegram: sem mensagem nesta varredura
 ## À parte: importado
 
 - PS5 com leitor de disco: R$ 4.749,90 na Amazon · à vista
-- PS5 com leitor de disco: R$ 5.699,90 na Amazon · à vista
+- PS5 com leitor de disco: R$ 5.699,90 na Amazon · visto em 2 lugares
+- PS5 com leitor de disco: R$ 5.699,90 na Amazon
 - PS5 Digital: R$ 6.554,05 na Amazon · à vista
 
 ## À parte: leilões (lance não é preço final: há taxas, retirada e nenhum teste)
@@ -36,10 +37,10 @@ Telegram: sem mensagem nesta varredura
 ## Fontes
 
 - KaBuM!: ok, 32 itens
-- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 5 de 7 buscas hoje
+- Amazon: ok, 43 itens · barrada em 5 de 8 buscas hoje
 - Americanas: ok, 14 itens
 - Fast Shop: ok, 5 itens
-- Webcontinental: ok, 50 itens
+- Webcontinental: ok, 49 itens
 - Bemol: ok, 3 itens
 - Zoom: ok, 29 itens
 - Promobit: ok, 11 itens
@@ -47,6 +48,6 @@ Telegram: sem mensagem nesta varredura
 - Telegram: ok, 30 itens (23 de 23 canais)
 - Leilões: ok, 1 itens (3 de 3 sites)
 
-Descartados: 200 não é console PS5, 2 preço fora da faixa de PS5 com leitor de disco
+Descartados: 225 não é console PS5, 3 preço fora da faixa de PS5 com leitor de disco
 
 Painel: https://hugovfa2017.github.io/passagens-monitor/ps5/
