@@ -1,9 +1,9 @@
-# PS5 — última varredura: 2026-12-02 14:50 (hora de Brasília)
+# PS5 — última varredura: 2026-12-02 15:20 (hora de Brasília)
 
-**Mais barato agora:** PS5 Digital por R$ 4.258,22 na Magazine Luiza · à vista
+**Mais barato agora:** PS5 Digital por R$ 4.277,07 na KaBuM! · Magalu · à vista no Pix, visto em 2 lugares
 
 - **PS5 com leitor de disco**: R$ 4.679 na Amazon · parcelado, à vista, visto em 3 lugares
-- **PS5 Digital**: R$ 4.258,22 na Magazine Luiza · à vista
+- **PS5 Digital**: R$ 4.277,07 na KaBuM! · Magalu · à vista no Pix, visto em 2 lugares
 - **PS5 Pro**: R$ 7.899 na KaBuM! · à vista no Pix, visto em 2 lugares
 
 ## Alertas
@@ -14,10 +14,10 @@ Telegram: sem mensagem nesta varredura
 
 ## Cupons para testar no carrinho (não confirmados para console)
 
-- Magazine Luiza: `INFLU150BLACK` (Cupom de desconto Magalu: R$ 150 OFF em todo o site) → PS5 Digital de R$ 4.258,22 por ~R$ 4.108,22; `INFLU100` (Cupom de desconto Magazine Luiza: R$100 OFF em todo o site) → PS5 Digital de R$ 4.258,22 por ~R$ 4.158,22; `PROMOBIT100` (Cupom de desconto Magazine Luiza: R$ 100 OFF em todo o site) → PS5 Digital de R$ 4.258,22 por ~R$ 4.158,22
+- KaBuM!: `ACERWCL10` (10% OFF em produtos Acer para gamers com cupom KaBuM!) → PS5 Digital de R$ 4.277,07 por ~R$ 3.849,36; `ESQUENTA` (Garanta 5% OFF em todo o site com cupom #Kabum) → PS5 Digital de R$ 4.277,07 por ~R$ 4.063,22; `150NOPS5` (KaBuM!: cupom de R$ 150 OFF) → PS5 Digital de R$ 4.277,07 por ~R$ 4.127,07
 - Amazon: `INFLUPRIME` (Garanta R$150 OFF em todo o site com cupom #Amazon) → PS5 Digital de R$ 4.315,53 por ~R$ 4.165,53
 - Americanas: `PROMOBIT` (Cupom de desconto Americanas: R$ 250 OFF em todo o site) → PS5 Digital de R$ 4.369,05 por ~R$ 4.119,05
-- KaBuM!: `ACERWCL10` (10% OFF em produtos Acer para gamers com cupom KaBuM!) → PS5 Digital de R$ 4.399 por ~R$ 3.959,10; `ESQUENTA` (Garanta 5% OFF em todo o site com cupom #Kabum) → PS5 Digital de R$ 4.399 por ~R$ 4.179,05; `150NOPS5` (KaBuM!: cupom de R$ 150 OFF) → PS5 Digital de R$ 4.399 por ~R$ 4.249
+- Magazine Luiza: `INFLU150BLACK` (Cupom de desconto Magalu: R$ 150 OFF em todo o site) → PS5 Digital de R$ 4.461,03 por ~R$ 4.311,03; `INFLU100` (Cupom de desconto Magazine Luiza: R$100 OFF em todo o site) → PS5 Digital de R$ 4.461,03 por ~R$ 4.361,03; `PROMOBIT100` (Cupom de desconto Magazine Luiza: R$ 100 OFF em todo o site) → PS5 Digital de R$ 4.461,03 por ~R$ 4.361,03
 
 ## À parte: importado
 
@@ -27,17 +27,21 @@ Telegram: sem mensagem nesta varredura
 ## Fontes
 
 - KaBuM!: ok, 36 itens
-- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 21 de 30 buscas hoje
+- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 22 de 31 buscas hoje
 - Americanas: ok, 14 itens
 - Fast Shop: ok, 5 itens
 - Webcontinental: ok, 50 itens
 - Bemol: ok, 3 itens
-- Zoom: ok, 24 itens
+- Zoom: ok, 25 itens
 - Promobit: ok, 11 itens
 - Gatry: ok, 1 itens (40 ofertas no feed)
-- Telegram: ok, 40 itens (23 de 23 canais)
+- Telegram: ok, 39 itens (23 de 23 canais)
 - Leilões: ok, 0 itens (3 de 3 sites)
 
-Descartados: 154 não é console PS5, 3 preço fora da faixa de PS5 com leitor de disco
+Descartados: 155 não é console PS5, 3 preço fora da faixa de PS5 com leitor de disco
 
 Painel: https://hugovfa2017.github.io/passagens-monitor/ps5/
+
+## Cupom já valendo: preço possível (não confirmado)
+
+- PS5 Digital: R$ 3.849,36 na KaBuM! com `ACERWCL10` (sem cupom: R$ 4.277,07)
