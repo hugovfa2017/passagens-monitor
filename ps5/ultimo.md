@@ -1,4 +1,4 @@
-# PS5 — última varredura: 2026-12-01 21:30 (hora de Brasília)
+# PS5 — última varredura: 2026-12-01 21:40 (hora de Brasília)
 
 **Mais barato agora:** PS5 com leitor de disco por R$ 4.284 na Webcontinental · Lojas Colombo SA · à vista no Pix, visto em 2 lugares
 
@@ -15,9 +15,9 @@ Telegram: sem mensagem nesta varredura
 
 ## Cupons para testar no carrinho (não confirmados para console)
 
-- Amazon: `INFLUPRIME` (Garanta R$150 OFF em todo o site com cupom #Amazon) → PS5 Digital de R$ 4.315,52 por ~R$ 4.165,52
+- Amazon: `INFLUPRIME` (Garanta R$150 OFF em todo o site com cupom #Amazon) → PS5 Digital de R$ 4.315,54 por ~R$ 4.165,54
 - Americanas: `PROMOBIT` (Cupom de desconto Americanas: R$ 250 OFF em todo o site) → PS5 Digital de R$ 4.369,05 por ~R$ 4.119,05
-- KaBuM!: `ACERWCL10` (10% OFF em produtos Acer para gamers com cupom KaBuM!) → PS5 Digital de R$ 4.370,07 por ~R$ 3.933,06; `150NOPS5` (KaBuM!: cupom de R$ 150 OFF) → PS5 Digital de R$ 4.370,07 por ~R$ 4.220,07
+- KaBuM!: `ACERWCL10` (10% OFF em produtos Acer para gamers com cupom KaBuM!) → PS5 Digital de R$ 4.399 por ~R$ 3.959,10; `150NOPS5` (KaBuM!: cupom de R$ 150 OFF) → PS5 Digital de R$ 4.399 por ~R$ 4.249
 
 ## À parte: importado
 
@@ -31,17 +31,17 @@ Telegram: sem mensagem nesta varredura
 ## Fontes
 
 - KaBuM!: ok, 37 itens
-- Amazon: ok, 45 itens · barrada em 59 de 130 buscas hoje
+- Amazon: ok, 45 itens · barrada em 59 de 131 buscas hoje
 - Americanas: ok, 14 itens
 - Fast Shop: ok, 5 itens
 - Webcontinental: ok, 50 itens
 - Bemol: ok, 3 itens
-- Zoom: ok, 24 itens
+- Zoom: ok, 23 itens
 - Promobit: ok, 12 itens
 - Gatry: ok, 0 itens (40 ofertas no feed)
-- Telegram: ok, 33 itens (23 de 23 canais)
+- Telegram: ok, 32 itens (23 de 23 canais)
 - Leilões: ok, 0 itens (3 de 3 sites)
 
-Descartados: 227 não é console PS5, 7 preço fora da faixa de PS5 com leitor de disco
+Descartados: 228 não é console PS5, 6 preço fora da faixa de PS5 com leitor de disco
 
 Painel: https://hugovfa2017.github.io/passagens-monitor/ps5/
