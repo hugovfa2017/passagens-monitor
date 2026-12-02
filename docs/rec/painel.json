@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-01 22:34",
+  "quando": "2026-12-01 23:29",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,34 +37,44 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 259,
+    "voos": 261,
     "conferidos": 12,
-    "ofertas": 0,
-    "bloqueio": "\n\nSobre esta página\n\nNossos sistemas detectaram tráfego incomum na sua rede de computadores. Esta página verifica se é realmente você, e não um robô, que está enviando as solicitações. Por que isso ac",
+    "ofertas": 9,
+    "bloqueio": null,
     "listas": {
      "vazias": 1,
-     "repetidas": 0,
-     "exemplo": null
+     "repetidas": 3,
+     "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | São Paulo GRU CGH · Campinas VCP | Recife REC | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
     },
-    "seg": 14
+    "diretos": {
+     "telas": 9,
+     "lidas": 7
+    },
+    "sem_preco": {
+     "a lista não abriu": 1,
+     "nenhum vendedor que conta": 1,
+     "tela de compra sem vendedores": 1
+    },
+    "seg": 155
    },
    "MaxMilhas": {
-    "buscas": 7,
-    "com_voo": 7
+    "buscas": 8,
+    "com_voo": 8
    },
    "Vai de Promo": {
-    "buscas": 7,
-    "com_voo": 7
+    "buscas": 8,
+    "com_voo": 8
    },
    "Zupper": {
-    "buscas": 7,
-    "com_voo": 7
-   },
-   "Viaza": {
-    "buscas": 7,
-    "com_voo": 7
+    "buscas": 8,
+    "com_voo": 8
    },
    "123milhas": {
+    "buscas": 4,
+    "com_voo": 0,
+    "pulado": true
+   },
+   "Viaza": {
     "buscas": 4,
     "com_voo": 0,
     "pulado": true
@@ -101,22 +111,23 @@
    "d": "2026-12-23",
    "orig": "GRU",
    "dest": "REC",
-   "cia": "Azul",
-   "saida": "05:00",
-   "chegada": "08:00",
-   "tipo": "direto",
-   "pp": 1659,
-   "vend": "Zupper",
-   "link": "https://www.zupper.com.br/resultados?type=oneWay&adultQty=4&childrenQty=0&infantQty=0&onlyBusinessClass=false&slices=%5B%7B%22originAirport%22%3A%22GRU%22%2C%22destinationAirport%22%3A%22REC%22%2C%22departureDate%22%3A%222026-12-23%22%7D%5D",
+   "cia": "Gol",
+   "saida": "08:55",
+   "chegada": "14:35",
+   "tipo": "escala 0h45",
+   "pp": 1112,
+   "vend": "CIA Gol",
+   "link": "https://www.google.com/travel/flights/booking?tfs=CBwQAhp0EgoyMDI2LTEyLTIzIiAKA0dSVRIKMjAyNi0xMi0yMxoDRkVOKgJHMzIEMTc3NCIgCgNGRU4SCjIwMjYtMTItMjMaA1JFQyoCRzMyBDE3NzdqBwgBEgNHUlVqBwgBEgNDR0hqBwgBEgNWQ1ByBwgBEgNSRUNAAUABQAFAAUgBcAGCAQsI____________AZgBAg&hl=pt-BR&gl=BR&curr=BRL",
    "dia": "qua 23/12"
   },
   "mais_barata": null,
   "comprado": null,
   "lugares": [],
   "momento": {
-   "sinal": "esperar",
+   "sinal": "bom",
    "motivos": [
-    "R$521 acima da média de 7 dias (R$1.138)"
+    "R$197 acima do menor de 7 dias (R$915)",
+    "para o Google, preço baixo (a rota costuma ficar entre R$2.250 e R$3.625)"
    ]
   },
   "fora": null,
@@ -464,6 +475,10 @@
    [
     "2026-12-01 22:34",
     1659
+   ],
+   [
+    "2026-12-01 23:29",
+    1112
    ]
   ]
  },
@@ -473,8 +488,8 @@
   "d": "2026-12-19",
   "dia": "sáb 19/12",
   "ne": "REC",
-  "pp": 2391,
-  "conf": false
+  "pp": 2238,
+  "conf": true
  },
  {
   "tipo": "celula",
@@ -491,16 +506,7 @@
   "d": "2026-12-21",
   "dia": "seg 21/12",
   "ne": "REC",
-  "pp": 1637,
-  "conf": true
- },
- {
-  "tipo": "celula",
-  "serie": "r.ida",
-  "d": "2026-12-22",
-  "dia": "ter 22/12",
-  "ne": "REC",
-  "pp": 1825,
+  "pp": 1656,
   "conf": true
  },
  {
@@ -509,7 +515,7 @@
   "d": "2026-12-23",
   "dia": "qua 23/12",
   "ne": "REC",
-  "pp": 1659,
+  "pp": 1112,
   "conf": true
  },
  {
@@ -525,23 +531,24 @@
   "recomendada": {
    "d": "2027-01-13",
    "orig": "REC",
-   "dest": "GRU",
-   "cia": "Azul",
-   "saida": "08:55",
-   "chegada": "12:10",
-   "tipo": "direto",
-   "pp": 957,
-   "vend": "Zupper",
-   "link": "https://www.zupper.com.br/resultados?type=oneWay&adultQty=4&childrenQty=0&infantQty=0&onlyBusinessClass=false&slices=%5B%7B%22originAirport%22%3A%22REC%22%2C%22destinationAirport%22%3A%22GRU%22%2C%22departureDate%22%3A%222027-01-13%22%7D%5D",
+   "dest": "CGH",
+   "cia": "LATAM",
+   "saida": "03:40",
+   "chegada": "09:50",
+   "tipo": "escala 1h45",
+   "pp": 892,
+   "vend": "CIA LATAM",
+   "link": "https://www.google.com/travel/flights/booking?tfs=CBwQAhp0EgoyMDI3LTAxLTEzIiAKA1JFQxIKMjAyNy0wMS0xMxoDQlNCKgJMQTIEMzEyMyIgCgNCU0ISCjIwMjctMDEtMTMaA0NHSCoCTEEyBDM4NDVqBwgBEgNSRUNyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABQAFAAUgBcAGCAQsI____________AZgBAg&hl=pt-BR&gl=BR&curr=BRL",
    "dia": "qua 13/01"
   },
   "mais_barata": null,
   "comprado": null,
   "lugares": [],
   "momento": {
-   "sinal": "esperar",
+   "sinal": "bom",
    "motivos": [
-    "R$95 acima da média de 7 dias (R$862)"
+    "R$504 acima do menor de 7 dias (R$388)",
+    "para o Google, preço baixo (a rota costuma ficar entre R$1.325 e R$3.375)"
    ]
   },
   "fora": null,
@@ -901,8 +908,21 @@
    [
     "2026-12-01 22:34",
     957
+   ],
+   [
+    "2026-12-01 23:29",
+    892
    ]
   ]
+ },
+ {
+  "tipo": "celula",
+  "serie": "r.volta",
+  "d": "2027-01-10",
+  "dia": "dom 10/01",
+  "ne": "REC",
+  "pp": 1318,
+  "conf": true
  },
  {
   "tipo": "celula",
@@ -919,7 +939,7 @@
   "d": "2027-01-12",
   "dia": "ter 12/01",
   "ne": "REC",
-  "pp": 995,
+  "pp": 1083,
   "conf": true
  },
  {
@@ -928,7 +948,7 @@
   "d": "2027-01-13",
   "dia": "qua 13/01",
   "ne": "REC",
-  "pp": 957,
+  "pp": 892,
   "conf": true
  },
  {
@@ -936,31 +956,31 @@
   "grupo": "r",
   "id": "U",
   "nome": "U",
-  "pp": 2616,
+  "pp": 2004,
   "ida": {
    "d": "2026-12-23",
    "orig": "GRU",
    "dest": "REC",
-   "cia": "Azul",
-   "saida": "05:00",
-   "chegada": "08:00",
-   "tipo": "direto",
-   "pp": 1659,
-   "vend": "Zupper",
-   "link": "https://www.zupper.com.br/resultados?type=oneWay&adultQty=4&childrenQty=0&infantQty=0&onlyBusinessClass=false&slices=%5B%7B%22originAirport%22%3A%22GRU%22%2C%22destinationAirport%22%3A%22REC%22%2C%22departureDate%22%3A%222026-12-23%22%7D%5D",
+   "cia": "Gol",
+   "saida": "08:55",
+   "chegada": "14:35",
+   "tipo": "escala 0h45",
+   "pp": 1112,
+   "vend": "CIA Gol",
+   "link": "https://www.google.com/travel/flights/booking?tfs=CBwQAhp0EgoyMDI2LTEyLTIzIiAKA0dSVRIKMjAyNi0xMi0yMxoDRkVOKgJHMzIEMTc3NCIgCgNGRU4SCjIwMjYtMTItMjMaA1JFQyoCRzMyBDE3NzdqBwgBEgNHUlVqBwgBEgNDR0hqBwgBEgNWQ1ByBwgBEgNSRUNAAUABQAFAAUgBcAGCAQsI____________AZgBAg&hl=pt-BR&gl=BR&curr=BRL",
    "dia": "qua 23/12"
   },
   "volta": {
    "d": "2027-01-13",
    "orig": "REC",
-   "dest": "GRU",
-   "cia": "Azul",
-   "saida": "08:55",
-   "chegada": "12:10",
-   "tipo": "direto",
-   "pp": 957,
-   "vend": "Zupper",
-   "link": "https://www.zupper.com.br/resultados?type=oneWay&adultQty=4&childrenQty=0&infantQty=0&onlyBusinessClass=false&slices=%5B%7B%22originAirport%22%3A%22REC%22%2C%22destinationAirport%22%3A%22GRU%22%2C%22departureDate%22%3A%222027-01-13%22%7D%5D",
+   "dest": "CGH",
+   "cia": "LATAM",
+   "saida": "03:40",
+   "chegada": "09:50",
+   "tipo": "escala 1h45",
+   "pp": 892,
+   "vend": "CIA LATAM",
+   "link": "https://www.google.com/travel/flights/booking?tfs=CBwQAhp0EgoyMDI3LTAxLTEzIiAKA1JFQxIKMjAyNy0wMS0xMxoDQlNCKgJMQTIEMzEyMyIgCgNCU0ISCjIwMjctMDEtMTMaA0NHSCoCTEEyBDM4NDVqBwgBEgNSRUNyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABQAFAAUgBcAGCAQsI____________AZgBAg&hl=pt-BR&gl=BR&curr=BRL",
    "dia": "qua 13/01"
   },
   "juntas": null
