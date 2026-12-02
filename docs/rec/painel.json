@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-01 23:29",
+  "quando": "2026-12-02 00:27",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,25 +37,23 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 261,
-    "conferidos": 12,
+    "voos": 293,
+    "conferidos": 10,
     "ofertas": 9,
     "bloqueio": null,
     "listas": {
-     "vazias": 1,
-     "repetidas": 3,
-     "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | São Paulo GRU CGH · Campinas VCP | Recife REC | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
+     "vazias": 0,
+     "repetidas": 0,
+     "exemplo": null
     },
     "diretos": {
      "telas": 9,
-     "lidas": 7
+     "lidas": 9
     },
     "sem_preco": {
-     "a lista não abriu": 1,
-     "nenhum vendedor que conta": 1,
-     "tela de compra sem vendedores": 1
+     "nenhum vendedor que conta": 1
     },
-    "seg": 155
+    "seg": 44
    },
    "MaxMilhas": {
     "buscas": 8,
@@ -86,7 +84,7 @@
   },
   "taxa_mala": {
    "Gol": 136,
-   "LATAM": 81
+   "LATAM": 71
   },
   "grupos": [
    {
@@ -127,7 +125,8 @@
    "sinal": "bom",
    "motivos": [
     "R$197 acima do menor de 7 dias (R$915)",
-    "para o Google, preço baixo (a rota costuma ficar entre R$2.250 e R$3.625)"
+    "para o Google, preço baixo (a rota costuma ficar entre R$2.250 e R$3.625)",
+    "faltam 21 dias para o voo"
    ]
   },
   "fora": null,
@@ -488,8 +487,8 @@
   "d": "2026-12-19",
   "dia": "sáb 19/12",
   "ne": "REC",
-  "pp": 2238,
-  "conf": true
+  "pp": 2391,
+  "conf": false
  },
  {
   "tipo": "celula",
@@ -497,7 +496,7 @@
   "d": "2026-12-20",
   "dia": "dom 20/12",
   "ne": "REC",
-  "pp": 1656,
+  "pp": 1574,
   "conf": true
  },
  {
@@ -507,6 +506,15 @@
   "dia": "seg 21/12",
   "ne": "REC",
   "pp": 1656,
+  "conf": true
+ },
+ {
+  "tipo": "celula",
+  "serie": "r.ida",
+  "d": "2026-12-22",
+  "dia": "ter 22/12",
+  "ne": "REC",
+  "pp": 1740,
   "conf": true
  },
  {
@@ -930,7 +938,7 @@
   "d": "2027-01-11",
   "dia": "seg 11/01",
   "ne": "REC",
-  "pp": 953,
+  "pp": 957,
   "conf": true
  },
  {
@@ -939,7 +947,7 @@
   "d": "2027-01-12",
   "dia": "ter 12/01",
   "ne": "REC",
-  "pp": 1083,
+  "pp": 1087,
   "conf": true
  },
  {
