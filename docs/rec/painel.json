@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-02 03:27",
+  "quando": "2026-12-02 04:29",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,9 +37,9 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 300,
+    "voos": 298,
     "conferidos": 10,
-    "ofertas": 9,
+    "ofertas": 10,
     "bloqueio": null,
     "listas": {
      "vazias": 0,
@@ -50,10 +50,8 @@
      "telas": 9,
      "lidas": 9
     },
-    "sem_preco": {
-     "tela de compra sem vendedores": 1
-    },
-    "seg": 51
+    "sem_preco": {},
+    "seg": 96
    },
    "MaxMilhas": {
     "buscas": 8,
@@ -84,7 +82,7 @@
   },
   "taxa_mala": {
    "Gol": 136,
-   "LATAM": 72
+   "LATAM": 71
   },
   "grupos": [
    {
@@ -488,7 +486,7 @@
   "dia": "sáb 19/12",
   "ne": "REC",
   "pp": 2391,
-  "conf": false
+  "conf": true
  },
  {
   "tipo": "celula",
