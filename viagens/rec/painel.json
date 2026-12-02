@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-01 21:25",
+  "quando": "2026-12-01 22:34",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,31 +37,37 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 0,
-    "conferidos": 0,
+    "voos": 259,
+    "conferidos": 12,
     "ofertas": 0,
-    "bloqueio": " |  | Sobre esta página |  | Nossos sistemas detectaram tráfego incomum na sua rede de computadores. Esta página verifica se é realmente você, e não um robô, que está enviando as solicitações. Por que isso ac",
-    "seg": 3
+    "bloqueio": "\n\nSobre esta página\n\nNossos sistemas detectaram tráfego incomum na sua rede de computadores. Esta página verifica se é realmente você, e não um robô, que está enviando as solicitações. Por que isso ac",
+    "listas": {
+     "vazias": 1,
+     "repetidas": 0,
+     "exemplo": null
+    },
+    "seg": 14
    },
    "MaxMilhas": {
-    "buscas": 2,
-    "com_voo": 2
+    "buscas": 7,
+    "com_voo": 7
    },
    "Vai de Promo": {
-    "buscas": 2,
-    "com_voo": 2
+    "buscas": 7,
+    "com_voo": 7
    },
    "Zupper": {
-    "buscas": 2,
-    "com_voo": 2
+    "buscas": 7,
+    "com_voo": 7
    },
    "Viaza": {
-    "buscas": 2,
-    "com_voo": 2
+    "buscas": 7,
+    "com_voo": 7
    },
    "123milhas": {
-    "buscas": 2,
-    "com_voo": 0
+    "buscas": 4,
+    "com_voo": 0,
+    "pulado": true
    }
   },
   "mossoro": {
@@ -69,7 +75,8 @@
    "voos": 0
   },
   "taxa_mala": {
-   "Gol": 136
+   "Gol": 136,
+   "LATAM": 81
   },
   "grupos": [
    {
@@ -98,7 +105,7 @@
    "saida": "05:00",
    "chegada": "08:00",
    "tipo": "direto",
-   "pp": 1644,
+   "pp": 1659,
    "vend": "Zupper",
    "link": "https://www.zupper.com.br/resultados?type=oneWay&adultQty=4&childrenQty=0&infantQty=0&onlyBusinessClass=false&slices=%5B%7B%22originAirport%22%3A%22GRU%22%2C%22destinationAirport%22%3A%22REC%22%2C%22departureDate%22%3A%222026-12-23%22%7D%5D",
    "dia": "qua 23/12"
@@ -109,7 +116,7 @@
   "momento": {
    "sinal": "esperar",
    "motivos": [
-    "R$508 acima da média de 7 dias (R$1.136)"
+    "R$521 acima da média de 7 dias (R$1.138)"
    ]
   },
   "fora": null,
@@ -453,8 +460,48 @@
    [
     "2026-12-01 21:25",
     1644
+   ],
+   [
+    "2026-12-01 22:34",
+    1659
    ]
   ]
+ },
+ {
+  "tipo": "celula",
+  "serie": "r.ida",
+  "d": "2026-12-19",
+  "dia": "sáb 19/12",
+  "ne": "REC",
+  "pp": 2391,
+  "conf": false
+ },
+ {
+  "tipo": "celula",
+  "serie": "r.ida",
+  "d": "2026-12-20",
+  "dia": "dom 20/12",
+  "ne": "REC",
+  "pp": 1656,
+  "conf": true
+ },
+ {
+  "tipo": "celula",
+  "serie": "r.ida",
+  "d": "2026-12-21",
+  "dia": "seg 21/12",
+  "ne": "REC",
+  "pp": 1637,
+  "conf": true
+ },
+ {
+  "tipo": "celula",
+  "serie": "r.ida",
+  "d": "2026-12-22",
+  "dia": "ter 22/12",
+  "ne": "REC",
+  "pp": 1825,
+  "conf": true
  },
  {
   "tipo": "celula",
@@ -462,7 +509,7 @@
   "d": "2026-12-23",
   "dia": "qua 23/12",
   "ne": "REC",
-  "pp": 1644,
+  "pp": 1659,
   "conf": true
  },
  {
@@ -483,7 +530,7 @@
    "saida": "08:55",
    "chegada": "12:10",
    "tipo": "direto",
-   "pp": 949,
+   "pp": 957,
    "vend": "Zupper",
    "link": "https://www.zupper.com.br/resultados?type=oneWay&adultQty=4&childrenQty=0&infantQty=0&onlyBusinessClass=false&slices=%5B%7B%22originAirport%22%3A%22REC%22%2C%22destinationAirport%22%3A%22GRU%22%2C%22departureDate%22%3A%222027-01-13%22%7D%5D",
    "dia": "qua 13/01"
@@ -494,7 +541,7 @@
   "momento": {
    "sinal": "esperar",
    "motivos": [
-    "R$88 acima da média de 7 dias (R$861)"
+    "R$95 acima da média de 7 dias (R$862)"
    ]
   },
   "fora": null,
@@ -850,8 +897,30 @@
    [
     "2026-12-01 21:25",
     949
+   ],
+   [
+    "2026-12-01 22:34",
+    957
    ]
   ]
+ },
+ {
+  "tipo": "celula",
+  "serie": "r.volta",
+  "d": "2027-01-11",
+  "dia": "seg 11/01",
+  "ne": "REC",
+  "pp": 953,
+  "conf": true
+ },
+ {
+  "tipo": "celula",
+  "serie": "r.volta",
+  "d": "2027-01-12",
+  "dia": "ter 12/01",
+  "ne": "REC",
+  "pp": 995,
+  "conf": true
  },
  {
   "tipo": "celula",
@@ -859,7 +928,7 @@
   "d": "2027-01-13",
   "dia": "qua 13/01",
   "ne": "REC",
-  "pp": 949,
+  "pp": 957,
   "conf": true
  },
  {
@@ -867,7 +936,7 @@
   "grupo": "r",
   "id": "U",
   "nome": "U",
-  "pp": 2593,
+  "pp": 2616,
   "ida": {
    "d": "2026-12-23",
    "orig": "GRU",
@@ -876,7 +945,7 @@
    "saida": "05:00",
    "chegada": "08:00",
    "tipo": "direto",
-   "pp": 1644,
+   "pp": 1659,
    "vend": "Zupper",
    "link": "https://www.zupper.com.br/resultados?type=oneWay&adultQty=4&childrenQty=0&infantQty=0&onlyBusinessClass=false&slices=%5B%7B%22originAirport%22%3A%22GRU%22%2C%22destinationAirport%22%3A%22REC%22%2C%22departureDate%22%3A%222026-12-23%22%7D%5D",
    "dia": "qua 23/12"
@@ -889,37 +958,11 @@
    "saida": "08:55",
    "chegada": "12:10",
    "tipo": "direto",
-   "pp": 949,
+   "pp": 957,
    "vend": "Zupper",
    "link": "https://www.zupper.com.br/resultados?type=oneWay&adultQty=4&childrenQty=0&infantQty=0&onlyBusinessClass=false&slices=%5B%7B%22originAirport%22%3A%22REC%22%2C%22destinationAirport%22%3A%22GRU%22%2C%22departureDate%22%3A%222027-01-13%22%7D%5D",
    "dia": "qua 13/01"
   },
-  "juntas": {
-   "pp": 2527,
-   "vend": "Zupper",
-   "link": "https://www.zupper.com.br/resultados?type=roundTrip&adultQty=4&childrenQty=0&infantQty=0&onlyBusinessClass=false&slices=%5B%7B%22originAirport%22%3A%22GRU%22%2C%22destinationAirport%22%3A%22REC%22%2C%22departureDate%22%3A%222026-12-23%22%7D%2C%7B%22originAirport%22%3A%22REC%22%2C%22destinationAirport%22%3A%22GRU%22%2C%22departureDate%22%3A%222027-01-13%22%7D%5D",
-   "economia": 66,
-   "mesmos": true,
-   "ida": {
-    "d": "2026-12-23",
-    "orig": "GRU",
-    "dest": "REC",
-    "cia": "Azul",
-    "saida": "05:00",
-    "chegada": "08:00",
-    "tipo": "direto",
-    "dia": "qua 23/12"
-   },
-   "volta": {
-    "d": "2027-01-13",
-    "orig": "REC",
-    "dest": "GRU",
-    "cia": "Azul",
-    "saida": "08:55",
-    "chegada": "12:10",
-    "tipo": "direto",
-    "dia": "qua 13/01"
-   }
-  }
+  "juntas": null
  }
 ]
