@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-02 17:33",
+  "quando": "2026-12-02 18:28",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,7 +37,7 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 293,
+    "voos": 290,
     "conferidos": 11,
     "ofertas": 11,
     "bloqueio": null,
@@ -47,11 +47,11 @@
      "exemplo": null
     },
     "diretos": {
-     "telas": 11,
-     "lidas": 11
+     "telas": 10,
+     "lidas": 10
     },
     "sem_preco": {},
-    "seg": 41
+    "seg": 50
    },
    "MaxMilhas": {
     "buscas": 8,
@@ -82,7 +82,7 @@
   },
   "taxa_mala": {
    "Gol": 136,
-   "LATAM": 80
+   "LATAM": 81
   },
   "grupos": [
    {
@@ -511,7 +511,7 @@
   "d": "2026-12-21",
   "dia": "seg 21/12",
   "ne": "REC",
-  "pp": 1645,
+  "pp": 1158,
   "conf": true
  },
  {
@@ -543,26 +543,26 @@
   "alvo": null,
   "igual_a": null,
   "recomendada": {
-   "d": "2027-01-11",
+   "d": "2027-01-12",
    "orig": "REC",
    "dest": "CGH",
-   "cia": "Azul",
-   "saida": "02:45",
-   "chegada": "06:05",
-   "tipo": "direto",
-   "pp": 806,
-   "vend": "Vai de Promo",
-   "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/RECCGH270111/4/0/0/Y/",
-   "dia": "seg 11/01"
+   "cia": "LATAM",
+   "saida": "08:40",
+   "chegada": "14:35",
+   "tipo": "escala 0h45",
+   "pp": 892,
+   "vend": "CIA LATAM",
+   "link": "https://www.google.com/travel/flights/booking?tfs=CBwQAhp0EgoyMDI3LTAxLTEyIiAKA1JFQxIKMjAyNy0wMS0xMhoDRk9SKgJMQTIENDc5NiIgCgNGT1ISCjIwMjctMDEtMTIaA0NHSCoCTEEyBDQ2MzFqBwgBEgNSRUNyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABQAFAAUgBcAGCAQsI____________AZgBAg&hl=pt-BR&gl=BR&curr=BRL",
+   "dia": "ter 12/01"
   },
   "mais_barata": null,
   "comprado": null,
   "lugares": [],
   "momento": {
-   "sinal": "acompanhar",
+   "sinal": "bom",
    "motivos": [
-    "R$418 acima do menor de 7 dias (R$388)",
-    "para o Google, preço normal (a rota costuma ficar entre R$1.375 e R$3.875)"
+    "R$504 acima do menor de 7 dias (R$388)",
+    "para o Google, preço baixo (a rota costuma ficar entre R$1.325 e R$3.375)"
    ]
   },
   "fora": null,
@@ -958,6 +958,10 @@
    [
     "2026-12-02 17:33",
     806
+   ],
+   [
+    "2026-12-02 18:28",
+    892
    ]
   ]
  },
@@ -976,7 +980,7 @@
   "d": "2027-01-11",
   "dia": "seg 11/01",
   "ne": "REC",
-  "pp": 806,
+  "pp": 1114,
   "conf": true
  },
  {
@@ -1002,7 +1006,7 @@
   "grupo": "r",
   "id": "U",
   "nome": "U",
-  "pp": 1918,
+  "pp": 2004,
   "ida": {
    "d": "2026-12-23",
    "orig": "GRU",
@@ -1017,17 +1021,17 @@
    "dia": "qua 23/12"
   },
   "volta": {
-   "d": "2027-01-11",
+   "d": "2027-01-12",
    "orig": "REC",
    "dest": "CGH",
-   "cia": "Azul",
-   "saida": "02:45",
-   "chegada": "06:05",
-   "tipo": "direto",
-   "pp": 806,
-   "vend": "Vai de Promo",
-   "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/RECCGH270111/4/0/0/Y/",
-   "dia": "seg 11/01"
+   "cia": "LATAM",
+   "saida": "08:40",
+   "chegada": "14:35",
+   "tipo": "escala 0h45",
+   "pp": 892,
+   "vend": "CIA LATAM",
+   "link": "https://www.google.com/travel/flights/booking?tfs=CBwQAhp0EgoyMDI3LTAxLTEyIiAKA1JFQxIKMjAyNy0wMS0xMhoDRk9SKgJMQTIENDc5NiIgCgNGT1ISCjIwMjctMDEtMTIaA0NHSCoCTEEyBDQ2MzFqBwgBEgNSRUNyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABQAFAAUgBcAGCAQsI____________AZgBAg&hl=pt-BR&gl=BR&curr=BRL",
+   "dia": "ter 12/01"
   },
   "juntas": null
  }
