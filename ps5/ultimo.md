@@ -1,8 +1,8 @@
-# PS5 — última varredura: 2026-12-02 11:50 (hora de Brasília)
+# PS5 — última varredura: 2026-12-02 12:17 (hora de Brasília)
 
 **Mais barato agora:** PS5 Digital por R$ 4.299 na KaBuM! · parcelado, à vista no Pix, visto em 5 lugares
 
-- **PS5 com leitor de disco**: R$ 4.679 na KaBuM! · à vista no Pix, visto em 3 lugares
+- **PS5 com leitor de disco**: R$ 4.679 na Amazon · parcelado, visto em 5 lugares
 - **PS5 Digital**: R$ 4.299 na KaBuM! · parcelado, à vista no Pix, visto em 5 lugares
 - **PS5 Pro**: R$ 7.899 na KaBuM! · à vista no Pix, visto em 2 lugares
 
@@ -21,13 +21,16 @@ Telegram: sem mensagem nesta varredura
 
 ## À parte: importado
 
-- PS5 com leitor de disco: R$ 5.224,90 na Amazon · à vista
-- PS5 com leitor de disco: R$ 5.699,90 na Amazon · à vista
+- PS5 Digital: R$ 4.654,90 na Amazon
+- PS5 Digital: R$ 4.844,90 na Amazon
+- PS5 com leitor de disco: R$ 5.224,90 na Amazon · visto em 2 lugares
+- PS5 com leitor de disco: R$ 5.699,90 na Amazon · visto em 2 lugares
+- PS5 com leitor de disco: R$ 5.699,90 na Amazon
 
 ## Fontes
 
-- KaBuM!: ok, 39 itens
-- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 18 de 24 buscas hoje
+- KaBuM!: ok, 36 itens
+- Amazon: ok, 54 itens · barrada em 18 de 25 buscas hoje
 - Americanas: ok, 14 itens
 - Fast Shop: ok, 5 itens
 - Webcontinental: ok, 50 itens
@@ -35,10 +38,10 @@ Telegram: sem mensagem nesta varredura
 - Zoom: ok, 23 itens
 - Promobit: ok, 12 itens
 - Gatry: ok, 1 itens (40 ofertas no feed)
-- Telegram: ok, 40 itens (23 de 23 canais)
+- Telegram: ok, 41 itens (23 de 23 canais)
 - Leilões: ok, 0 itens (3 de 3 sites)
 
-Descartados: 143 não é console PS5, 2 preço fora da faixa de PS5 com leitor de disco
+Descartados: 176 não é console PS5, 4 preço fora da faixa de PS5 com leitor de disco
 
 Painel: https://hugovfa2017.github.io/passagens-monitor/ps5/
 
