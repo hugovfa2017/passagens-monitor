@@ -1,14 +1,14 @@
-# Passagens: última busca em 2026-12-02 13:30
+# Passagens: última busca em 2026-12-02 14:27
 
-✈️ Passagens · qua 02/12, 13:30 · por pessoa, sem mala
-↘️ São Paulo ⇄ Recife, ida −R$62 · São Paulo ⇄ Recife, volta −R$372
+✈️ Passagens · qua 02/12, 14:27 · por pessoa, sem mala
+📈 São Paulo ⇄ Recife, ida +R$62 · São Paulo ⇄ Recife, volta +R$180
 
 🧳 São Paulo ⇄ Recife
-🛫 Ida: R$1.050 · dom 20/12 · LATAM, direto
-└ 22h40 Guarulhos → 01h45 (+1 dia) Recife · clique aqui (MaxMilhas)
-🛬 Volta: R$712 · qua 13/01 · LATAM 3715, direto
-└ 04h00 Recife → 07h25 Congonhas · clique aqui (MaxMilhas)
-📦 Ida + volta: R$1.762
+🛫 Ida: R$1.112 · qua 23/12 · Gol, 1 conexão (espera de 0h45)
+└ 08h55 Guarulhos → 14h35 Recife · clique aqui (Gol)
+🛬 Volta: R$892 · ter 12/01 · LATAM, 1 conexão (espera de 0h45)
+└ 08h40 Recife → 14h35 Congonhas · clique aqui (LATAM)
+📦 Ida + volta: R$2.004
 
 Telegram: TELEGRAM_ENVIADO
 

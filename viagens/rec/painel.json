@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-02 13:30",
+  "quando": "2026-12-02 14:27",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,9 +37,9 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 293,
-    "conferidos": 10,
-    "ofertas": 10,
+    "voos": 294,
+    "conferidos": 11,
+    "ofertas": 11,
     "bloqueio": null,
     "listas": {
      "vazias": 0,
@@ -51,13 +51,13 @@
      "lidas": 8
     },
     "sem_preco": {},
-    "seg": 40
+    "seg": 46
    },
-   "Vai de Promo": {
+   "MaxMilhas": {
     "buscas": 8,
     "com_voo": 8
    },
-   "MaxMilhas": {
+   "Vai de Promo": {
     "buscas": 8,
     "com_voo": 8
    },
@@ -65,11 +65,12 @@
     "buscas": 8,
     "com_voo": 8
    },
-   "Viaza": {
-    "buscas": 8,
-    "com_voo": 8
-   },
    "123milhas": {
+    "buscas": 4,
+    "com_voo": 0,
+    "pulado": true
+   },
+   "Viaza": {
     "buscas": 4,
     "com_voo": 0,
     "pulado": true
@@ -103,17 +104,17 @@
   "alvo": null,
   "igual_a": null,
   "recomendada": {
-   "d": "2026-12-20",
+   "d": "2026-12-23",
    "orig": "GRU",
    "dest": "REC",
-   "cia": "LATAM",
-   "saida": "22:40",
-   "chegada": "01:45",
-   "tipo": "direto",
-   "pp": 1050,
-   "vend": "MaxMilhas",
-   "link": "https://www.maxmilhas.com.br/busca-passagens-aereas/OW/GRU/REC/2026-12-20/4/0/0/EC",
-   "dia": "dom 20/12"
+   "cia": "Gol",
+   "saida": "08:55",
+   "chegada": "14:35",
+   "tipo": "escala 0h45",
+   "pp": 1112,
+   "vend": "CIA Gol",
+   "link": "https://www.google.com/travel/flights/booking?tfs=CBwQAhp0EgoyMDI2LTEyLTIzIiAKA0dSVRIKMjAyNi0xMi0yMxoDRkVOKgJHMzIEMTc3NCIgCgNGRU4SCjIwMjYtMTItMjMaA1JFQyoCRzMyBDE3NzdqBwgBEgNHUlVqBwgBEgNDR0hqBwgBEgNWQ1ByBwgBEgNSRUNAAUABQAFAAUgBcAGCAQsI____________AZgBAg&hl=pt-BR&gl=BR&curr=BRL",
+   "dia": "qua 23/12"
   },
   "mais_barata": null,
   "comprado": null,
@@ -121,8 +122,9 @@
   "momento": {
    "sinal": "bom",
    "motivos": [
-    "R$135 acima do menor de 7 dias (R$915)",
-    "faltam 18 dias para o voo"
+    "R$197 acima do menor de 7 dias (R$915)",
+    "para o Google, preço baixo (a rota costuma ficar entre R$2.250 e R$3.625)",
+    "faltam 21 dias para o voo"
    ]
   },
   "fora": null,
@@ -478,6 +480,10 @@
    [
     "2026-12-02 13:30",
     1050
+   ],
+   [
+    "2026-12-02 14:27",
+    1112
    ]
   ]
  },
@@ -487,7 +493,7 @@
   "d": "2026-12-19",
   "dia": "sáb 19/12",
   "ne": "REC",
-  "pp": 2391,
+  "pp": 2406,
   "conf": true
  },
  {
@@ -496,7 +502,7 @@
   "d": "2026-12-20",
   "dia": "dom 20/12",
   "ne": "REC",
-  "pp": 1050,
+  "pp": 1625,
   "conf": true
  },
  {
@@ -505,7 +511,7 @@
   "d": "2026-12-21",
   "dia": "seg 21/12",
   "ne": "REC",
-  "pp": 1180,
+  "pp": 1542,
   "conf": true
  },
  {
@@ -514,7 +520,7 @@
   "d": "2026-12-22",
   "dia": "ter 22/12",
   "ne": "REC",
-  "pp": 1319,
+  "pp": 1336,
   "conf": true
  },
  {
@@ -537,17 +543,17 @@
   "alvo": null,
   "igual_a": null,
   "recomendada": {
-   "d": "2027-01-13",
+   "d": "2027-01-12",
    "orig": "REC",
    "dest": "CGH",
    "cia": "LATAM",
-   "saida": "04:00",
-   "chegada": "07:25",
-   "tipo": "direto",
-   "pp": 712,
-   "vend": "MaxMilhas",
-   "link": "https://www.maxmilhas.com.br/busca-passagens-aereas/OW/REC/CGH/2027-01-13/4/0/0/EC",
-   "dia": "qua 13/01"
+   "saida": "08:40",
+   "chegada": "14:35",
+   "tipo": "escala 0h45",
+   "pp": 892,
+   "vend": "CIA LATAM",
+   "link": "https://www.google.com/travel/flights/booking?tfs=CBwQAhp0EgoyMDI3LTAxLTEyIiAKA1JFQxIKMjAyNy0wMS0xMhoDRk9SKgJMQTIENDc5NiIgCgNGT1ISCjIwMjctMDEtMTIaA0NHSCoCTEEyBDQ2MzFqBwgBEgNSRUNyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABQAFAAUgBcAGCAQsI____________AZgBAg&hl=pt-BR&gl=BR&curr=BRL",
+   "dia": "ter 12/01"
   },
   "mais_barata": null,
   "comprado": null,
@@ -555,8 +561,8 @@
   "momento": {
    "sinal": "bom",
    "motivos": [
-    "R$324 acima do menor de 7 dias (R$388)",
-    "para o Google, preço baixo (a rota costuma ficar entre R$1.300 e R$3.000)"
+    "R$504 acima do menor de 7 dias (R$388)",
+    "para o Google, preço baixo (a rota costuma ficar entre R$1.325 e R$3.375)"
    ]
   },
   "fora": null,
@@ -940,6 +946,10 @@
    [
     "2026-12-02 13:30",
     712
+   ],
+   [
+    "2026-12-02 14:27",
+    892
    ]
   ]
  },
@@ -949,7 +959,7 @@
   "d": "2027-01-10",
   "dia": "dom 10/01",
   "ne": "REC",
-  "pp": 965,
+  "pp": 1245,
   "conf": true
  },
  {
@@ -958,7 +968,7 @@
   "d": "2027-01-11",
   "dia": "seg 11/01",
   "ne": "REC",
-  "pp": 929,
+  "pp": 1304,
   "conf": true
  },
  {
@@ -967,7 +977,7 @@
   "d": "2027-01-12",
   "dia": "ter 12/01",
   "ne": "REC",
-  "pp": 821,
+  "pp": 892,
   "conf": true
  },
  {
@@ -976,7 +986,7 @@
   "d": "2027-01-13",
   "dia": "qua 13/01",
   "ne": "REC",
-  "pp": 712,
+  "pp": 1129,
   "conf": true
  },
  {
@@ -984,32 +994,32 @@
   "grupo": "r",
   "id": "U",
   "nome": "U",
-  "pp": 1762,
+  "pp": 2004,
   "ida": {
-   "d": "2026-12-20",
+   "d": "2026-12-23",
    "orig": "GRU",
    "dest": "REC",
-   "cia": "LATAM",
-   "saida": "22:40",
-   "chegada": "01:45",
-   "tipo": "direto",
-   "pp": 1050,
-   "vend": "MaxMilhas",
-   "link": "https://www.maxmilhas.com.br/busca-passagens-aereas/OW/GRU/REC/2026-12-20/4/0/0/EC",
-   "dia": "dom 20/12"
+   "cia": "Gol",
+   "saida": "08:55",
+   "chegada": "14:35",
+   "tipo": "escala 0h45",
+   "pp": 1112,
+   "vend": "CIA Gol",
+   "link": "https://www.google.com/travel/flights/booking?tfs=CBwQAhp0EgoyMDI2LTEyLTIzIiAKA0dSVRIKMjAyNi0xMi0yMxoDRkVOKgJHMzIEMTc3NCIgCgNGRU4SCjIwMjYtMTItMjMaA1JFQyoCRzMyBDE3NzdqBwgBEgNHUlVqBwgBEgNDR0hqBwgBEgNWQ1ByBwgBEgNSRUNAAUABQAFAAUgBcAGCAQsI____________AZgBAg&hl=pt-BR&gl=BR&curr=BRL",
+   "dia": "qua 23/12"
   },
   "volta": {
-   "d": "2027-01-13",
+   "d": "2027-01-12",
    "orig": "REC",
    "dest": "CGH",
    "cia": "LATAM",
-   "saida": "04:00",
-   "chegada": "07:25",
-   "tipo": "direto",
-   "pp": 712,
-   "vend": "MaxMilhas",
-   "link": "https://www.maxmilhas.com.br/busca-passagens-aereas/OW/REC/CGH/2027-01-13/4/0/0/EC",
-   "dia": "qua 13/01"
+   "saida": "08:40",
+   "chegada": "14:35",
+   "tipo": "escala 0h45",
+   "pp": 892,
+   "vend": "CIA LATAM",
+   "link": "https://www.google.com/travel/flights/booking?tfs=CBwQAhp0EgoyMDI3LTAxLTEyIiAKA1JFQxIKMjAyNy0wMS0xMhoDRk9SKgJMQTIENDc5NiIgCgNGT1ISCjIwMjctMDEtMTIaA0NHSCoCTEEyBDQ2MzFqBwgBEgNSRUNyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABQAFAAUgBcAGCAQsI____________AZgBAg&hl=pt-BR&gl=BR&curr=BRL",
+   "dia": "ter 12/01"
   },
   "juntas": null
  }
