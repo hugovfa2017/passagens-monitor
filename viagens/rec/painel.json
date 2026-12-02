@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-02 14:27",
+  "quando": "2026-12-02 15:32",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,27 +37,29 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 294,
-    "conferidos": 11,
-    "ofertas": 11,
+    "voos": 293,
+    "conferidos": 10,
+    "ofertas": 9,
     "bloqueio": null,
     "listas": {
      "vazias": 0,
-     "repetidas": 0,
-     "exemplo": null
+     "repetidas": 2,
+     "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | São Paulo GRU CGH · Campinas VCP | Recife REC | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
     },
     "diretos": {
-     "telas": 8,
-     "lidas": 8
+     "telas": 10,
+     "lidas": 9
     },
-    "sem_preco": {},
-    "seg": 46
+    "sem_preco": {
+     "a lista não abriu": 1
+    },
+    "seg": 136
    },
-   "MaxMilhas": {
+   "Vai de Promo": {
     "buscas": 8,
     "com_voo": 8
    },
-   "Vai de Promo": {
+   "MaxMilhas": {
     "buscas": 8,
     "com_voo": 8
    },
@@ -511,7 +513,7 @@
   "d": "2026-12-21",
   "dia": "seg 21/12",
   "ne": "REC",
-  "pp": 1542,
+  "pp": 1633,
   "conf": true
  },
  {
@@ -520,7 +522,7 @@
   "d": "2026-12-22",
   "dia": "ter 22/12",
   "ne": "REC",
-  "pp": 1336,
+  "pp": 1197,
   "conf": true
  },
  {
@@ -543,26 +545,26 @@
   "alvo": null,
   "igual_a": null,
   "recomendada": {
-   "d": "2027-01-12",
+   "d": "2027-01-11",
    "orig": "REC",
    "dest": "CGH",
-   "cia": "LATAM",
-   "saida": "08:40",
-   "chegada": "14:35",
-   "tipo": "escala 0h45",
-   "pp": 892,
-   "vend": "CIA LATAM",
-   "link": "https://www.google.com/travel/flights/booking?tfs=CBwQAhp0EgoyMDI3LTAxLTEyIiAKA1JFQxIKMjAyNy0wMS0xMhoDRk9SKgJMQTIENDc5NiIgCgNGT1ISCjIwMjctMDEtMTIaA0NHSCoCTEEyBDQ2MzFqBwgBEgNSRUNyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABQAFAAUgBcAGCAQsI____________AZgBAg&hl=pt-BR&gl=BR&curr=BRL",
-   "dia": "ter 12/01"
+   "cia": "Azul",
+   "saida": "02:45",
+   "chegada": "06:05",
+   "tipo": "direto",
+   "pp": 805,
+   "vend": "Vai de Promo",
+   "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/RECCGH270111/4/0/0/Y/",
+   "dia": "seg 11/01"
   },
   "mais_barata": null,
   "comprado": null,
   "lugares": [],
   "momento": {
-   "sinal": "bom",
+   "sinal": "acompanhar",
    "motivos": [
-    "R$504 acima do menor de 7 dias (R$388)",
-    "para o Google, preço baixo (a rota costuma ficar entre R$1.325 e R$3.375)"
+    "R$417 acima do menor de 7 dias (R$388)",
+    "para o Google, preço normal (a rota costuma ficar entre R$1.375 e R$3.875)"
    ]
   },
   "fora": null,
@@ -950,6 +952,10 @@
    [
     "2026-12-02 14:27",
     892
+   ],
+   [
+    "2026-12-02 15:32",
+    805
    ]
   ]
  },
@@ -968,7 +974,7 @@
   "d": "2027-01-11",
   "dia": "seg 11/01",
   "ne": "REC",
-  "pp": 1304,
+  "pp": 805,
   "conf": true
  },
  {
@@ -986,7 +992,7 @@
   "d": "2027-01-13",
   "dia": "qua 13/01",
   "ne": "REC",
-  "pp": 1129,
+  "pp": 901,
   "conf": true
  },
  {
@@ -994,7 +1000,7 @@
   "grupo": "r",
   "id": "U",
   "nome": "U",
-  "pp": 2004,
+  "pp": 1917,
   "ida": {
    "d": "2026-12-23",
    "orig": "GRU",
@@ -1009,17 +1015,17 @@
    "dia": "qua 23/12"
   },
   "volta": {
-   "d": "2027-01-12",
+   "d": "2027-01-11",
    "orig": "REC",
    "dest": "CGH",
-   "cia": "LATAM",
-   "saida": "08:40",
-   "chegada": "14:35",
-   "tipo": "escala 0h45",
-   "pp": 892,
-   "vend": "CIA LATAM",
-   "link": "https://www.google.com/travel/flights/booking?tfs=CBwQAhp0EgoyMDI3LTAxLTEyIiAKA1JFQxIKMjAyNy0wMS0xMhoDRk9SKgJMQTIENDc5NiIgCgNGT1ISCjIwMjctMDEtMTIaA0NHSCoCTEEyBDQ2MzFqBwgBEgNSRUNyBwgBEgNHUlVyBwgBEgNDR0hyBwgBEgNWQ1BAAUABQAFAAUgBcAGCAQsI____________AZgBAg&hl=pt-BR&gl=BR&curr=BRL",
-   "dia": "ter 12/01"
+   "cia": "Azul",
+   "saida": "02:45",
+   "chegada": "06:05",
+   "tipo": "direto",
+   "pp": 805,
+   "vend": "Vai de Promo",
+   "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/RECCGH270111/4/0/0/Y/",
+   "dia": "seg 11/01"
   },
   "juntas": null
  }
