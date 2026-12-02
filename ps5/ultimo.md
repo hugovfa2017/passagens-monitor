@@ -1,10 +1,10 @@
-# PS5 — última varredura: 2026-12-02 02:50 (hora de Brasília)
+# PS5 — última varredura: 2026-12-02 03:17 (hora de Brasília)
 
-**Mais barato agora:** PS5 Digital por R$ 4.289 na Amazon · postado há 34h
+**Mais barato agora:** PS5 Digital por R$ 4.289 na Amazon · postado há 35h
 
 - **PS5 com leitor de disco**: R$ 4.679 na KaBuM! · à vista no Pix, visto em 3 lugares
-   não confirmada: R$ 4.646,03 na Magazine Luiza com cupom MAGALU300 · o post não diz o modelo, postado há 7h
-- **PS5 Digital**: R$ 4.289 na Amazon · postado há 34h
+   não confirmada: R$ 4.646,03 na Magazine Luiza com cupom MAGALU300 · o post não diz o modelo, postado há 8h
+- **PS5 Digital**: R$ 4.289 na Amazon · postado há 35h
 - **PS5 Pro**: R$ 7.899 na KaBuM! · à vista no Pix, visto em 2 lugares
 
 ## Alertas
@@ -30,7 +30,7 @@ Telegram: sem mensagem nesta varredura
 ## Fontes
 
 - KaBuM!: ok, 37 itens
-- Amazon: ok, 44 itens · barrada em 2 de 6 buscas hoje
+- Amazon: ok, 44 itens · barrada em 2 de 7 buscas hoje
 - Americanas: ok, 14 itens
 - Fast Shop: ok, 5 itens
 - Webcontinental: ok, 50 itens
@@ -41,6 +41,6 @@ Telegram: sem mensagem nesta varredura
 - Telegram: ok, 37 itens (23 de 23 canais)
 - Leilões: ok, 0 itens (3 de 3 sites)
 
-Descartados: 199 não é console PS5, 4 preço fora da faixa de PS5 com leitor de disco
+Descartados: 198 não é console PS5, 4 preço fora da faixa de PS5 com leitor de disco
 
 Painel: https://hugovfa2017.github.io/passagens-monitor/ps5/
