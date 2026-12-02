@@ -1,17 +1,17 @@
-# PS5 — última varredura: 2026-12-02 16:50 (hora de Brasília)
+# PS5 — última varredura: 2026-12-02 17:17 (hora de Brasília)
 
-**Mais barato agora:** PS5 Digital por R$ 3.810 na Aliexpress com cupom FFBF08 · a partir de, confira se é a versão nacional, parcelado, visto em 5 lugares, postado há 1h
+**Mais barato agora:** PS5 Digital por R$ 3.810 na Aliexpress com cupom FFBF08 · a partir de, confira se é a versão nacional, parcelado, visto em 5 lugares, postado há 2h
 
 - **PS5 com leitor de disco**: R$ 4.679 na Amazon · parcelado, visto em 4 lugares
-- **PS5 Digital**: R$ 3.810 na Aliexpress com cupom FFBF08 · a partir de, confira se é a versão nacional, parcelado, visto em 5 lugares, postado há 1h
+- **PS5 Digital**: R$ 3.810 na Aliexpress com cupom FFBF08 · a partir de, confira se é a versão nacional, parcelado, visto em 5 lugares, postado há 2h
    sem cupom: R$ 4.299 na KaBuM!
 - **PS5 Pro**: R$ 7.899 na KaBuM! · à vista no Pix, visto em 2 lugares
 
 ## Alertas
 
-- PS5 Digital: abaixo do alvo de R$ 3.899
+Nenhum alerta nesta varredura.
 
-Telegram: TELEGRAM_ENVIADO
+Telegram: sem mensagem nesta varredura
 
 ## Cupons para testar no carrinho (não confirmados para console)
 
@@ -31,7 +31,7 @@ Telegram: TELEGRAM_ENVIADO
 ## Fontes
 
 - KaBuM!: ok, 31 itens
-- Amazon: ok, 45 itens · barrada em 22 de 34 buscas hoje
+- Amazon: ok, 45 itens · barrada em 22 de 35 buscas hoje
 - Americanas: ok, 14 itens
 - Fast Shop: ok, 5 itens
 - Webcontinental: ok, 49 itens
