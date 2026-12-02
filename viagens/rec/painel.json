@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-02 07:28",
+  "quando": "2026-12-02 08:28",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,7 +37,7 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 296,
+    "voos": 297,
     "conferidos": 10,
     "ofertas": 10,
     "bloqueio": null,
@@ -51,7 +51,7 @@
      "lidas": 10
     },
     "sem_preco": {},
-    "seg": 47
+    "seg": 36
    },
    "MaxMilhas": {
     "buscas": 8,
@@ -945,7 +945,7 @@
   "d": "2027-01-12",
   "dia": "ter 12/01",
   "ne": "REC",
-  "pp": 1185,
+  "pp": 1212,
   "conf": true
  },
  {
