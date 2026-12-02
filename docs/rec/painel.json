@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-02 15:32",
+  "quando": "2026-12-02 16:30",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,9 +37,9 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 293,
-    "conferidos": 10,
-    "ofertas": 9,
+    "voos": 290,
+    "conferidos": 11,
+    "ofertas": 11,
     "bloqueio": null,
     "listas": {
      "vazias": 0,
@@ -48,18 +48,16 @@
     },
     "diretos": {
      "telas": 10,
-     "lidas": 9
+     "lidas": 10
     },
-    "sem_preco": {
-     "a lista não abriu": 1
-    },
-    "seg": 136
+    "sem_preco": {},
+    "seg": 60
    },
-   "Vai de Promo": {
+   "MaxMilhas": {
     "buscas": 8,
     "com_voo": 8
    },
-   "MaxMilhas": {
+   "Vai de Promo": {
     "buscas": 8,
     "com_voo": 8
    },
@@ -84,7 +82,7 @@
   },
   "taxa_mala": {
    "Gol": 136,
-   "LATAM": 81
+   "LATAM": 79
   },
   "grupos": [
    {
@@ -513,7 +511,7 @@
   "d": "2026-12-21",
   "dia": "seg 21/12",
   "ne": "REC",
-  "pp": 1633,
+  "pp": 1648,
   "conf": true
  },
  {
@@ -522,7 +520,7 @@
   "d": "2026-12-22",
   "dia": "ter 22/12",
   "ne": "REC",
-  "pp": 1197,
+  "pp": 1216,
   "conf": true
  },
  {
