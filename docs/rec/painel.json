@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-02 16:30",
+  "quando": "2026-12-02 17:33",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,21 +37,21 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 290,
+    "voos": 293,
     "conferidos": 11,
     "ofertas": 11,
     "bloqueio": null,
     "listas": {
      "vazias": 0,
-     "repetidas": 2,
-     "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | São Paulo GRU CGH · Campinas VCP | Recife REC | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
+     "repetidas": 0,
+     "exemplo": null
     },
     "diretos": {
-     "telas": 10,
-     "lidas": 10
+     "telas": 11,
+     "lidas": 11
     },
     "sem_preco": {},
-    "seg": 60
+    "seg": 41
    },
    "MaxMilhas": {
     "buscas": 8,
@@ -82,7 +82,7 @@
   },
   "taxa_mala": {
    "Gol": 136,
-   "LATAM": 79
+   "LATAM": 80
   },
   "grupos": [
    {
@@ -493,7 +493,7 @@
   "d": "2026-12-19",
   "dia": "sáb 19/12",
   "ne": "REC",
-  "pp": 2406,
+  "pp": 2574,
   "conf": true
  },
  {
@@ -511,7 +511,7 @@
   "d": "2026-12-21",
   "dia": "seg 21/12",
   "ne": "REC",
-  "pp": 1648,
+  "pp": 1645,
   "conf": true
  },
  {
@@ -520,7 +520,7 @@
   "d": "2026-12-22",
   "dia": "ter 22/12",
   "ne": "REC",
-  "pp": 1216,
+  "pp": 1275,
   "conf": true
  },
  {
@@ -550,7 +550,7 @@
    "saida": "02:45",
    "chegada": "06:05",
    "tipo": "direto",
-   "pp": 805,
+   "pp": 806,
    "vend": "Vai de Promo",
    "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/RECCGH270111/4/0/0/Y/",
    "dia": "seg 11/01"
@@ -561,7 +561,7 @@
   "momento": {
    "sinal": "acompanhar",
    "motivos": [
-    "R$417 acima do menor de 7 dias (R$388)",
+    "R$418 acima do menor de 7 dias (R$388)",
     "para o Google, preço normal (a rota costuma ficar entre R$1.375 e R$3.875)"
    ]
   },
@@ -954,6 +954,10 @@
    [
     "2026-12-02 15:32",
     805
+   ],
+   [
+    "2026-12-02 17:33",
+    806
    ]
   ]
  },
@@ -972,7 +976,7 @@
   "d": "2027-01-11",
   "dia": "seg 11/01",
   "ne": "REC",
-  "pp": 805,
+  "pp": 806,
   "conf": true
  },
  {
@@ -990,7 +994,7 @@
   "d": "2027-01-13",
   "dia": "qua 13/01",
   "ne": "REC",
-  "pp": 901,
+  "pp": 1082,
   "conf": true
  },
  {
@@ -998,7 +1002,7 @@
   "grupo": "r",
   "id": "U",
   "nome": "U",
-  "pp": 1917,
+  "pp": 1918,
   "ida": {
    "d": "2026-12-23",
    "orig": "GRU",
@@ -1020,7 +1024,7 @@
    "saida": "02:45",
    "chegada": "06:05",
    "tipo": "direto",
-   "pp": 805,
+   "pp": 806,
    "vend": "Vai de Promo",
    "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/RECCGH270111/4/0/0/Y/",
    "dia": "seg 11/01"
