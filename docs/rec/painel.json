@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-02 02:31",
+  "quando": "2026-12-02 03:27",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,29 +37,29 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 260,
+    "voos": 300,
     "conferidos": 10,
-    "ofertas": 10,
+    "ofertas": 9,
     "bloqueio": null,
     "listas": {
-     "vazias": 1,
-     "repetidas": 3,
-     "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | São Paulo GRU CGH · Campinas VCP | Recife REC | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
+     "vazias": 0,
+     "repetidas": 0,
+     "exemplo": null
     },
     "diretos": {
-     "telas": 10,
-     "lidas": 10
+     "telas": 9,
+     "lidas": 9
     },
     "sem_preco": {
      "tela de compra sem vendedores": 1
     },
-    "seg": 98
+    "seg": 51
    },
-   "Vai de Promo": {
+   "MaxMilhas": {
     "buscas": 8,
     "com_voo": 8
    },
-   "MaxMilhas": {
+   "Vai de Promo": {
     "buscas": 8,
     "com_voo": 8
    },
