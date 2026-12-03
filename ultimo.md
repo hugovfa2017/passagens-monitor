@@ -1,6 +1,6 @@
-# Passagens: última busca em 2026-12-02 22:22
+# Passagens: última busca em 2026-12-02 23:35
 
-✈️ Passagens · qua 02/12, 22:22
+✈️ Passagens · qua 02/12, 23:35
 Preço por pessoa, sem mala, conferido nesta busca.
 🔥 Hora de comprar: H, volta R$349 (alvo R$350)
 Com 7+ dias de antecedência, dá para desistir em até 24 h sem custo (ANAC). Prefira emissão imediata.
@@ -10,26 +10,12 @@ Volta · 01/02 a 31/03
 ⭐ ✅ R$349 · ter 30/03 · Gol 1511, direto
 └ 09h20 Fortaleza → 13h00 Congonhas · MaxMilhas
 🟢 Bom momento: abaixo do alvo de R$350
-🔗 Todas até R$450 nesta busca (25), da mais barata:
-• R$324 · qua 17/02 · 03h20 Recife → 06h40 Congonhas · Azul 4716, direto · clique aqui (Zupper)
-• R$339 · qua 17/02 · 02h25 Recife → 05h40 Guarulhos · Azul 4153, direto · clique aqui (Zupper)
+🔗 Todas até R$450 nesta busca (1), da mais barata:
 ⭐ R$349 · ter 30/03 · 09h20 Fortaleza → 13h00 Congonhas · Gol 1511, direto · clique aqui (MaxMilhas)
-• R$349 · qua 31/03 · 16h05 Fortaleza → 19h45 Congonhas · Gol 1513, direto · clique aqui (MaxMilhas)
-• R$355 · sáb 20/03 · 13h20 Fortaleza → 16h55 Congonhas · Gol 1511, direto · clique aqui (Vai de Promo)
-• R$359 · qua 31/03 · 12h45 Fortaleza → 16h20 Guarulhos · Gol, direto · clique aqui (MaxMilhas)
-• R$362 · ter 02/03 · 04h50 Juazeiro → 08h05 Guarulhos · Gol 1581, direto · clique aqui (MaxMilhas)
-• R$371 · qua 17/02 · 08h55 Recife → 12h10 Guarulhos · Azul, direto · clique aqui (Vai de Promo)
-• R$371 · qua 17/02 · 10h00 Recife → 13h15 Guarulhos · Azul, direto · clique aqui (Vai de Promo)
-• R$371 · qua 17/02 · 20h35 Recife → 23h50 Guarulhos · Azul, direto · clique aqui (Vai de Promo)
-• R$374 · qua 17/02 · 08h30 Recife → 12h00 Congonhas · Azul 4089, direto · clique aqui (Zupper)
-• R$381 · qua 31/03 · 00h20 Fortaleza → 05h40 Guarulhos · Azul, 1 conexão · clique aqui (Zupper)
-• R$404 · ter 02/03 · 03h20 Juazeiro → 06h25 Guarulhos · LATAM 3889, direto · clique aqui (LATAM)
-• R$404 · sáb 06/03 · 03h20 Juazeiro → 06h25 Guarulhos · LATAM 3889, direto · clique aqui (LATAM)
-• R$404 · seg 08/03 · 03h20 Juazeiro → 06h25 Guarulhos · LATAM 3889, direto · clique aqui (LATAM)
-… e mais 10, as mais caras até R$450
-Outras datas, preço ainda não conferido: ter 23/02 R$388 · qui 25/02 R$388
+📅 Outras datas conferidas: qui 04/02 R$545 (Recife) · ter 02/02 R$602 (Fortaleza) · seg 01/02 R$605 (Fortaleza) · dom 21/03 R$717 (Mossoró)
+Outras datas, preço ainda não conferido: seg 15/02 R$407 · ter 16/02 R$407
 
-⭐ = melhor opção pela ordem Fortaleza, Mossoró, Juazeiro, Natal, J. Pessoa; Recife só em último caso · Mossoró: nenhum voo à venda · 🧳 mala de 23 kg: +R$98 a R$135 por trecho · 123milhas, Viaza não responderam
+⭐ = melhor opção pela ordem Fortaleza, Mossoró, Juazeiro, Natal, J. Pessoa; Recife só em último caso · 🧳 mala de 23 kg: +R$109 a R$119 por trecho · 123milhas, Viaza não responderam
 
 Telegram: TELEGRAM_ENVIADO
 
