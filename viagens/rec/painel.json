@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-03 07:30",
+  "quando": "2026-12-03 08:30",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,35 +37,33 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 232,
-    "conferidos": 10,
-    "ofertas": 10,
+    "voos": 201,
+    "conferidos": 11,
+    "ofertas": 11,
     "bloqueio": null,
     "listas": {
-     "vazias": 2,
-     "repetidas": 6,
+     "vazias": 3,
+     "repetidas": 4,
      "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | São Paulo GRU CGH · Campinas VCP | Recife REC | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
     },
     "diretos": {
      "telas": 10,
-     "lidas": 9
+     "lidas": 10
     },
-    "sem_preco": {
-     "tela de compra sem vendedores": 1
-    },
-    "seg": 153
-   },
-   "Vai de Promo": {
-    "buscas": 8,
-    "com_voo": 8
+    "sem_preco": {},
+    "seg": 95
    },
    "MaxMilhas": {
-    "buscas": 8,
-    "com_voo": 8
+    "buscas": 6,
+    "com_voo": 6
+   },
+   "Vai de Promo": {
+    "buscas": 6,
+    "com_voo": 6
    },
    "Zupper": {
-    "buscas": 8,
-    "com_voo": 8
+    "buscas": 6,
+    "com_voo": 6
    },
    "123milhas": {
     "buscas": 4,
@@ -517,7 +515,7 @@
   "d": "2026-12-22",
   "dia": "ter 22/12",
   "ne": "REC",
-  "pp": 1633,
+  "pp": 1740,
   "conf": true
  },
  {
@@ -526,7 +524,7 @@
   "d": "2026-12-23",
   "dia": "qua 23/12",
   "ne": "REC",
-  "pp": 1866,
+  "pp": 1158,
   "conf": true
  },
  {
@@ -542,23 +540,24 @@
   "recomendada": {
    "d": "2027-01-13",
    "orig": "REC",
-   "dest": "CGH",
-   "cia": "Gol",
-   "saida": "12:30",
-   "chegada": "17:55",
-   "tipo": "com escala",
-   "pp": 1101,
-   "vend": "MaxMilhas",
-   "link": "https://www.maxmilhas.com.br/busca-passagens-aereas/OW/REC/CGH/2027-01-13/4/0/0/EC",
+   "dest": "GRU",
+   "cia": "Azul",
+   "saida": "08:55",
+   "chegada": "12:10",
+   "tipo": "direto",
+   "pp": 1129,
+   "vend": "Zupper",
+   "link": "https://www.zupper.com.br/resultados?type=oneWay&adultQty=4&childrenQty=0&infantQty=0&onlyBusinessClass=false&slices=%5B%7B%22originAirport%22%3A%22REC%22%2C%22destinationAirport%22%3A%22GRU%22%2C%22departureDate%22%3A%222027-01-13%22%7D%5D",
    "dia": "qua 13/01"
   },
   "mais_barata": null,
   "comprado": null,
   "lugares": [],
   "momento": {
-   "sinal": "esperar",
+   "sinal": "acompanhar",
    "motivos": [
-    "R$236 acima da média de 7 dias (R$865)"
+    "R$263 acima da média de 7 dias (R$866)",
+    "para o Google, preço baixo (a rota costuma ficar entre R$1.350 e R$3.875)"
    ]
   },
   "fora": null,
@@ -982,17 +981,12 @@
    [
     "2026-12-03 07:30",
     1101
+   ],
+   [
+    "2026-12-03 08:30",
+    1129
    ]
   ]
- },
- {
-  "tipo": "celula",
-  "serie": "r.volta",
-  "d": "2027-01-10",
-  "dia": "dom 10/01",
-  "ne": "REC",
-  "pp": 1530,
-  "conf": true
  },
  {
   "tipo": "celula",
@@ -1000,16 +994,7 @@
   "d": "2027-01-11",
   "dia": "seg 11/01",
   "ne": "REC",
-  "pp": 1299,
-  "conf": true
- },
- {
-  "tipo": "celula",
-  "serie": "r.volta",
-  "d": "2027-01-12",
-  "dia": "ter 12/01",
-  "ne": "REC",
-  "pp": 1328,
+  "pp": 1490,
   "conf": true
  },
  {
@@ -1018,7 +1003,7 @@
   "d": "2027-01-13",
   "dia": "qua 13/01",
   "ne": "REC",
-  "pp": 1101,
+  "pp": 1129,
   "conf": true
  },
  {
@@ -1026,7 +1011,7 @@
   "grupo": "r",
   "id": "U",
   "nome": "U",
-  "pp": 2259,
+  "pp": 2287,
   "ida": {
    "d": "2026-12-21",
    "orig": "GRU",
@@ -1043,14 +1028,14 @@
   "volta": {
    "d": "2027-01-13",
    "orig": "REC",
-   "dest": "CGH",
-   "cia": "Gol",
-   "saida": "12:30",
-   "chegada": "17:55",
-   "tipo": "com escala",
-   "pp": 1101,
-   "vend": "MaxMilhas",
-   "link": "https://www.maxmilhas.com.br/busca-passagens-aereas/OW/REC/CGH/2027-01-13/4/0/0/EC",
+   "dest": "GRU",
+   "cia": "Azul",
+   "saida": "08:55",
+   "chegada": "12:10",
+   "tipo": "direto",
+   "pp": 1129,
+   "vend": "Zupper",
+   "link": "https://www.zupper.com.br/resultados?type=oneWay&adultQty=4&childrenQty=0&infantQty=0&onlyBusinessClass=false&slices=%5B%7B%22originAirport%22%3A%22REC%22%2C%22destinationAirport%22%3A%22GRU%22%2C%22departureDate%22%3A%222027-01-13%22%7D%5D",
    "dia": "qua 13/01"
   },
   "juntas": null
