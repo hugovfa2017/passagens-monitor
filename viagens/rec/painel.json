@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-03 19:28",
+  "quando": "2026-12-03 20:27",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,23 +37,21 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 283,
-    "conferidos": 10,
-    "ofertas": 9,
+    "voos": 281,
+    "conferidos": 11,
+    "ofertas": 11,
     "bloqueio": null,
     "listas": {
      "vazias": 0,
-     "repetidas": 1,
-     "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | São Paulo GRU CGH · Campinas VCP | Recife REC | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
+     "repetidas": 0,
+     "exemplo": null
     },
     "diretos": {
      "telas": 9,
      "lidas": 9
     },
-    "sem_preco": {
-     "tela de compra sem vendedores": 1
-    },
-    "seg": 57
+    "sem_preco": {},
+    "seg": 81
    },
    "Vai de Promo": {
     "buscas": 8,
@@ -84,7 +82,7 @@
   },
   "taxa_mala": {
    "Gol": 136,
-   "LATAM": 111
+   "LATAM": 107
   },
   "grupos": [
    {
@@ -124,8 +122,8 @@
   "momento": {
    "sinal": "bom",
    "motivos": [
-    "R$603 acima da média de 7 dias (R$1.104)",
-    "para o Google, preço baixo (a rota costuma ficar entre R$2.350 e R$3.875)",
+    "R$600 acima da média de 7 dias (R$1.107)",
+    "para o Google, preço baixo (a rota costuma ficar entre R$2.500 e R$3.625)",
     "faltam 20 dias para o voo"
    ]
   },
@@ -548,8 +546,8 @@
   "d": "2026-12-20",
   "dia": "dom 20/12",
   "ne": "REC",
-  "pp": 2358,
-  "conf": false
+  "pp": 2399,
+  "conf": true
  },
  {
   "tipo": "celula",
@@ -607,7 +605,7 @@
   "momento": {
    "sinal": "acompanhar",
    "motivos": [
-    "R$157 acima da média de 7 dias (R$880)",
+    "R$156 acima da média de 7 dias (R$881)",
     "para o Google, preço baixo (a rota costuma ficar entre R$1.350 e R$3.875)"
    ]
   },
@@ -1066,7 +1064,7 @@
   "d": "2027-01-11",
   "dia": "seg 11/01",
   "ne": "REC",
-  "pp": 1125,
+  "pp": 1080,
   "conf": true
  },
  {
@@ -1075,7 +1073,7 @@
   "d": "2027-01-12",
   "dia": "ter 12/01",
   "ne": "REC",
-  "pp": 1280,
+  "pp": 1328,
   "conf": true
  },
  {
