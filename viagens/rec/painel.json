@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-03 18:30",
+  "quando": "2026-12-03 19:28",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,27 +37,29 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 248,
+    "voos": 283,
     "conferidos": 10,
-    "ofertas": 10,
+    "ofertas": 9,
     "bloqueio": null,
     "listas": {
-     "vazias": 1,
-     "repetidas": 2,
-     "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | Recife REC | São Paulo GRU CGH · Campinas VCP | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
+     "vazias": 0,
+     "repetidas": 1,
+     "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | São Paulo GRU CGH · Campinas VCP | Recife REC | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
     },
     "diretos": {
-     "telas": 11,
-     "lidas": 10
+     "telas": 9,
+     "lidas": 9
     },
-    "sem_preco": {},
-    "seg": 89
+    "sem_preco": {
+     "tela de compra sem vendedores": 1
+    },
+    "seg": 57
    },
-   "MaxMilhas": {
+   "Vai de Promo": {
     "buscas": 8,
     "com_voo": 8
    },
-   "Vai de Promo": {
+   "MaxMilhas": {
     "buscas": 8,
     "com_voo": 8
    },
@@ -82,7 +84,7 @@
   },
   "taxa_mala": {
    "Gol": 136,
-   "LATAM": 109
+   "LATAM": 111
   },
   "grupos": [
    {
@@ -111,9 +113,9 @@
    "saida": "23:05",
    "chegada": "02:15",
    "tipo": "direto",
-   "pp": 1640,
-   "vend": "Vai de Promo",
-   "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/GRUREC261223/4/0/0/Y/",
+   "pp": 1707,
+   "vend": "MaxMilhas",
+   "link": "https://www.maxmilhas.com.br/busca-passagens-aereas/OW/GRU/REC/2026-12-23/4/0/0/EC",
    "dia": "qua 23/12"
   },
   "mais_barata": null,
@@ -122,7 +124,7 @@
   "momento": {
    "sinal": "bom",
    "motivos": [
-    "R$539 acima da média de 7 dias (R$1.101)",
+    "R$603 acima da média de 7 dias (R$1.104)",
     "para o Google, preço baixo (a rota costuma ficar entre R$2.350 e R$3.875)",
     "faltam 20 dias para o voo"
    ]
@@ -524,6 +526,10 @@
    [
     "2026-12-03 18:30",
     1640
+   ],
+   [
+    "2026-12-03 19:28",
+    1707
    ]
   ]
  },
@@ -533,7 +539,7 @@
   "d": "2026-12-19",
   "dia": "sáb 19/12",
   "ne": "REC",
-  "pp": 2014,
+  "pp": 2034,
   "conf": true
  },
  {
@@ -542,8 +548,8 @@
   "d": "2026-12-20",
   "dia": "dom 20/12",
   "ne": "REC",
-  "pp": 2230,
-  "conf": true
+  "pp": 2358,
+  "conf": false
  },
  {
   "tipo": "celula",
@@ -569,7 +575,7 @@
   "d": "2026-12-23",
   "dia": "qua 23/12",
   "ne": "REC",
-  "pp": 1640,
+  "pp": 1707,
   "conf": true
  },
  {
@@ -583,17 +589,17 @@
   "alvo": null,
   "igual_a": null,
   "recomendada": {
-   "d": "2027-01-11",
+   "d": "2027-01-13",
    "orig": "REC",
-   "dest": "CGH",
-   "cia": "Gol",
-   "saida": "18:20",
-   "chegada": "21:45",
+   "dest": "GRU",
+   "cia": "Azul",
+   "saida": "08:55",
+   "chegada": "12:10",
    "tipo": "direto",
-   "pp": 1125,
-   "vend": "Vai de Promo",
-   "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/RECCGH270111/4/0/0/Y/",
-   "dia": "seg 11/01"
+   "pp": 1037,
+   "vend": "Zupper",
+   "link": "https://www.zupper.com.br/resultados?type=oneWay&adultQty=4&childrenQty=0&infantQty=0&onlyBusinessClass=false&slices=%5B%7B%22originAirport%22%3A%22REC%22%2C%22destinationAirport%22%3A%22GRU%22%2C%22departureDate%22%3A%222027-01-13%22%7D%5D",
+   "dia": "qua 13/01"
   },
   "mais_barata": null,
   "comprado": null,
@@ -601,8 +607,8 @@
   "momento": {
    "sinal": "acompanhar",
    "motivos": [
-    "R$247 acima da média de 7 dias (R$878)",
-    "para o Google, preço baixo (a rota costuma ficar entre R$1.575 e R$3.000)"
+    "R$157 acima da média de 7 dias (R$880)",
+    "para o Google, preço baixo (a rota costuma ficar entre R$1.350 e R$3.875)"
    ]
   },
   "fora": null,
@@ -1038,6 +1044,10 @@
    [
     "2026-12-03 18:30",
     1125
+   ],
+   [
+    "2026-12-03 19:28",
+    1037
    ]
   ]
  },
@@ -1065,7 +1075,7 @@
   "d": "2027-01-12",
   "dia": "ter 12/01",
   "ne": "REC",
-  "pp": 1335,
+  "pp": 1280,
   "conf": true
  },
  {
@@ -1074,7 +1084,7 @@
   "d": "2027-01-13",
   "dia": "qua 13/01",
   "ne": "REC",
-  "pp": 1129,
+  "pp": 1037,
   "conf": true
  },
  {
@@ -1082,7 +1092,7 @@
   "grupo": "r",
   "id": "U",
   "nome": "U",
-  "pp": 2765,
+  "pp": 2744,
   "ida": {
    "d": "2026-12-23",
    "orig": "GRU",
@@ -1091,50 +1101,24 @@
    "saida": "23:05",
    "chegada": "02:15",
    "tipo": "direto",
-   "pp": 1640,
-   "vend": "Vai de Promo",
-   "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/GRUREC261223/4/0/0/Y/",
+   "pp": 1707,
+   "vend": "MaxMilhas",
+   "link": "https://www.maxmilhas.com.br/busca-passagens-aereas/OW/GRU/REC/2026-12-23/4/0/0/EC",
    "dia": "qua 23/12"
   },
   "volta": {
-   "d": "2027-01-11",
+   "d": "2027-01-13",
    "orig": "REC",
-   "dest": "CGH",
-   "cia": "Gol",
-   "saida": "18:20",
-   "chegada": "21:45",
+   "dest": "GRU",
+   "cia": "Azul",
+   "saida": "08:55",
+   "chegada": "12:10",
    "tipo": "direto",
-   "pp": 1125,
-   "vend": "Vai de Promo",
-   "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/RECCGH270111/4/0/0/Y/",
-   "dia": "seg 11/01"
-  },
-  "juntas": {
-   "pp": 2531,
+   "pp": 1037,
    "vend": "Zupper",
-   "link": "https://www.zupper.com.br/resultados?type=roundTrip&adultQty=4&childrenQty=0&infantQty=0&onlyBusinessClass=false&slices=%5B%7B%22originAirport%22%3A%22GRU%22%2C%22destinationAirport%22%3A%22REC%22%2C%22departureDate%22%3A%222026-12-23%22%7D%2C%7B%22originAirport%22%3A%22REC%22%2C%22destinationAirport%22%3A%22CGH%22%2C%22departureDate%22%3A%222027-01-11%22%7D%5D",
-   "economia": 234,
-   "mesmos": true,
-   "ida": {
-    "d": "2026-12-23",
-    "orig": "GRU",
-    "dest": "REC",
-    "cia": "Gol",
-    "saida": "23:05",
-    "chegada": "02:15",
-    "tipo": "direto",
-    "dia": "qua 23/12"
-   },
-   "volta": {
-    "d": "2027-01-11",
-    "orig": "REC",
-    "dest": "CGH",
-    "cia": "Gol",
-    "saida": "18:20",
-    "chegada": "21:45",
-    "tipo": "direto",
-    "dia": "seg 11/01"
-   }
-  }
+   "link": "https://www.zupper.com.br/resultados?type=oneWay&adultQty=4&childrenQty=0&infantQty=0&onlyBusinessClass=false&slices=%5B%7B%22originAirport%22%3A%22REC%22%2C%22destinationAirport%22%3A%22GRU%22%2C%22departureDate%22%3A%222027-01-13%22%7D%5D",
+   "dia": "qua 13/01"
+  },
+  "juntas": null
  }
 ]
