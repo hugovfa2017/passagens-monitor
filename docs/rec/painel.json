@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-03 02:28",
+  "quando": "2026-12-03 03:32",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,33 +37,33 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 293,
-    "conferidos": 10,
-    "ofertas": 10,
+    "voos": 147,
+    "conferidos": 5,
+    "ofertas": 6,
     "bloqueio": null,
     "listas": {
-     "vazias": 0,
-     "repetidas": 0,
-     "exemplo": null
+     "vazias": 4,
+     "repetidas": 4,
+     "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | Recife REC | São Paulo GRU CGH · Campinas VCP | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
     },
     "diretos": {
-     "telas": 10,
-     "lidas": 10
+     "telas": 6,
+     "lidas": 6
     },
     "sem_preco": {},
-    "seg": 39
+    "seg": 80
    },
    "MaxMilhas": {
-    "buscas": 8,
-    "com_voo": 8
+    "buscas": 5,
+    "com_voo": 5
    },
    "Vai de Promo": {
-    "buscas": 8,
-    "com_voo": 8
+    "buscas": 5,
+    "com_voo": 5
    },
    "Zupper": {
-    "buscas": 8,
-    "com_voo": 8
+    "buscas": 5,
+    "com_voo": 5
    },
    "123milhas": {
     "buscas": 4,
@@ -82,7 +82,7 @@
   },
   "taxa_mala": {
    "Gol": 136,
-   "LATAM": 73
+   "LATAM": 81
   },
   "grupos": [
    {
@@ -524,7 +524,7 @@
   "d": "2026-12-22",
   "dia": "ter 22/12",
   "ne": "REC",
-  "pp": 1737,
+  "pp": 1633,
   "conf": true
  },
  {
@@ -565,7 +565,7 @@
   "momento": {
    "sinal": "acompanhar",
    "motivos": [
-    "R$175 acima da média de 7 dias (R$862)",
+    "R$174 acima da média de 7 dias (R$863)",
     "para o Google, preço baixo (a rota costuma ficar entre R$1.350 e R$3.875)"
    ]
   },
@@ -984,33 +984,6 @@
     1037
    ]
   ]
- },
- {
-  "tipo": "celula",
-  "serie": "r.volta",
-  "d": "2027-01-10",
-  "dia": "dom 10/01",
-  "ne": "REC",
-  "pp": 1404,
-  "conf": true
- },
- {
-  "tipo": "celula",
-  "serie": "r.volta",
-  "d": "2027-01-11",
-  "dia": "seg 11/01",
-  "ne": "REC",
-  "pp": 1308,
-  "conf": true
- },
- {
-  "tipo": "celula",
-  "serie": "r.volta",
-  "d": "2027-01-12",
-  "dia": "ter 12/01",
-  "ne": "REC",
-  "pp": 1210,
-  "conf": true
  },
  {
   "tipo": "celula",
