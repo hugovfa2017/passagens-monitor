@@ -1,18 +1,18 @@
-# PS5 — última varredura: 2026-12-03 12:17 (hora de Brasília)
+# PS5 — última varredura: 2026-12-03 12:50 (hora de Brasília)
 
-**Mais barato agora:** PS5 Digital por R$ 4.052 na Aliexpress com cupom BLACKAFF11 · a partir de, confira se é a versão nacional, parcelado, visto em 2 lugares, postado há 0h
+**Mais barato agora:** PS5 Digital por R$ 4.364,02 na Amazon · à vista, visto em 2 lugares
 
 - **PS5 com leitor de disco**: R$ 4.742,07 na KaBuM! · à vista no Pix
-   não confirmada: R$ 4.521,75 na Magazine Luiza com cupom NEGOCIUN100 · postado há 1h
-- **PS5 Digital**: R$ 4.052 na Aliexpress com cupom BLACKAFF11 · a partir de, confira se é a versão nacional, parcelado, visto em 2 lugares, postado há 0h
-   sem cupom: R$ 4.258 na Magazine Luiza
+   não confirmada: R$ 4.521,75 na Magazine Luiza com cupom NEGOCIUN100 · postado há 2h
+- **PS5 Digital**: R$ 4.364,02 na Amazon · à vista, visto em 2 lugares
+   não confirmada: R$ 4.052 na Aliexpress com cupom AFFBF08 · a partir de, confira se é a versão nacional, parcelado, postado há 1h
 - **PS5 Pro**: R$ 7.999 na KaBuM! · à vista no Pix, visto em 2 lugares
 
 ## Alertas
 
-Nenhum alerta nesta varredura.
+- PS5 Digital: oferta de grupo ainda NÃO confirmada (confira antes de se animar)
 
-Telegram: sem mensagem nesta varredura
+Telegram: TELEGRAM_ENVIADO
 
 ## Cupons para testar no carrinho (não confirmados para console)
 
@@ -29,17 +29,17 @@ Telegram: sem mensagem nesta varredura
 ## Fontes
 
 - KaBuM!: ok, 30 itens
-- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 10 de 25 buscas hoje
+- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 11 de 26 buscas hoje
 - Americanas: ok, 14 itens
 - Fast Shop: ok, 5 itens
 - Webcontinental: ok, 50 itens
 - Bemol: ok, 3 itens
-- Zoom: ok, 24 itens
+- Zoom: ok, 25 itens
 - Promobit: ok, 12 itens
 - Gatry: ok, 1 itens (40 ofertas no feed)
 - Telegram: ok, 46 itens (23 de 23 canais)
 - Leilões: ok, 0 itens (3 de 3 sites)
 
-Descartados: 126 não é console PS5, 4 preço fora da faixa de PS5 com leitor de disco
+Descartados: 125 não é console PS5, 5 preço fora da faixa de PS5 com leitor de disco
 
 Painel: https://hugovfa2017.github.io/passagens-monitor/ps5/
