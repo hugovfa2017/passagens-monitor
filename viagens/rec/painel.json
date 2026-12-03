@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-03 10:29",
+  "quando": "2026-12-03 11:31",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,21 +37,24 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 286,
-    "conferidos": 11,
-    "ofertas": 11,
+    "voos": 235,
+    "conferidos": 10,
+    "ofertas": 8,
     "bloqueio": null,
     "listas": {
-     "vazias": 0,
-     "repetidas": 0,
-     "exemplo": null
+     "vazias": 2,
+     "repetidas": 2,
+     "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | São Paulo GRU CGH · Campinas VCP | Recife REC | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
     },
     "diretos": {
-     "telas": 11,
-     "lidas": 11
+     "telas": 8,
+     "lidas": 6
     },
-    "sem_preco": {},
-    "seg": 37
+    "sem_preco": {
+     "tela de compra sem vendedores": 1,
+     "a lista não abriu": 2
+    },
+    "seg": 149
    },
    "MaxMilhas": {
     "buscas": 8,
@@ -82,7 +85,7 @@
   },
   "taxa_mala": {
    "Gol": 136,
-   "LATAM": 79
+   "LATAM": 111
   },
   "grupos": [
    {
@@ -104,27 +107,26 @@
   "alvo": null,
   "igual_a": null,
   "recomendada": {
-   "d": "2026-12-20",
-   "orig": "GRU",
+   "d": "2026-12-21",
+   "orig": "CGH",
    "dest": "REC",
-   "cia": "Gol",
-   "saida": "08:55",
-   "chegada": "14:35",
-   "tipo": "escala 0h45",
-   "pp": 1625,
-   "vend": "CIA Gol",
-   "link": "https://www.google.com/travel/flights/booking?tfs=CBwQAhp0EgoyMDI2LTEyLTIwIiAKA0dSVRIKMjAyNi0xMi0yMBoDRkVOKgJHMzIEMTc3NCIgCgNGRU4SCjIwMjYtMTItMjAaA1JFQyoCRzMyBDE3NzdqBwgBEgNHUlVqBwgBEgNDR0hqBwgBEgNWQ1ByBwgBEgNSRUNAAUABQAFAAUgBcAGCAQsI____________AZgBAg&hl=pt-BR&gl=BR&curr=BRL",
-   "dia": "dom 20/12"
+   "cia": "LATAM",
+   "saida": "22:00",
+   "chegada": "01:05",
+   "tipo": "direto",
+   "pp": 1374,
+   "vend": "MaxMilhas",
+   "link": "https://www.maxmilhas.com.br/busca-passagens-aereas/OW/CGH/REC/2026-12-21/4/0/0/EC",
+   "dia": "seg 21/12"
   },
   "mais_barata": null,
   "comprado": null,
   "lugares": [],
   "momento": {
-   "sinal": "bom",
+   "sinal": "acompanhar",
    "motivos": [
-    "R$542 acima da média de 7 dias (R$1.083)",
-    "para o Google, preço baixo (a rota costuma ficar entre R$2.250 e R$3.625)",
-    "faltam 17 dias para o voo"
+    "R$289 acima da média de 7 dias (R$1.085)",
+    "faltam 18 dias para o voo"
    ]
   },
   "fora": null,
@@ -492,17 +494,12 @@
    [
     "2026-12-03 10:29",
     1625
+   ],
+   [
+    "2026-12-03 11:31",
+    1374
    ]
   ]
- },
- {
-  "tipo": "celula",
-  "serie": "r.ida",
-  "d": "2026-12-19",
-  "dia": "sáb 19/12",
-  "ne": "REC",
-  "pp": 2574,
-  "conf": true
  },
  {
   "tipo": "celula",
@@ -519,7 +516,7 @@
   "d": "2026-12-21",
   "dia": "seg 21/12",
   "ne": "REC",
-  "pp": 1644,
+  "pp": 1374,
   "conf": true
  },
  {
@@ -528,7 +525,7 @@
   "d": "2026-12-22",
   "dia": "ter 22/12",
   "ne": "REC",
-  "pp": 1740,
+  "pp": 1820,
   "conf": true
  },
  {
@@ -569,7 +566,7 @@
   "momento": {
    "sinal": "acompanhar",
    "motivos": [
-    "R$260 acima da média de 7 dias (R$869)",
+    "R$259 acima da média de 7 dias (R$870)",
     "para o Google, preço baixo (a rota costuma ficar entre R$1.350 e R$3.875)"
    ]
   },
@@ -1016,7 +1013,7 @@
   "d": "2027-01-11",
   "dia": "seg 11/01",
   "ne": "REC",
-  "pp": 1297,
+  "pp": 1308,
   "conf": true
  },
  {
@@ -1025,7 +1022,7 @@
   "d": "2027-01-12",
   "dia": "ter 12/01",
   "ne": "REC",
-  "pp": 1343,
+  "pp": 1328,
   "conf": true
  },
  {
@@ -1042,19 +1039,19 @@
   "grupo": "r",
   "id": "U",
   "nome": "U",
-  "pp": 2754,
+  "pp": 2503,
   "ida": {
-   "d": "2026-12-20",
-   "orig": "GRU",
+   "d": "2026-12-21",
+   "orig": "CGH",
    "dest": "REC",
-   "cia": "Gol",
-   "saida": "08:55",
-   "chegada": "14:35",
-   "tipo": "escala 0h45",
-   "pp": 1625,
-   "vend": "CIA Gol",
-   "link": "https://www.google.com/travel/flights/booking?tfs=CBwQAhp0EgoyMDI2LTEyLTIwIiAKA0dSVRIKMjAyNi0xMi0yMBoDRkVOKgJHMzIEMTc3NCIgCgNGRU4SCjIwMjYtMTItMjAaA1JFQyoCRzMyBDE3NzdqBwgBEgNHUlVqBwgBEgNDR0hqBwgBEgNWQ1ByBwgBEgNSRUNAAUABQAFAAUgBcAGCAQsI____________AZgBAg&hl=pt-BR&gl=BR&curr=BRL",
-   "dia": "dom 20/12"
+   "cia": "LATAM",
+   "saida": "22:00",
+   "chegada": "01:05",
+   "tipo": "direto",
+   "pp": 1374,
+   "vend": "MaxMilhas",
+   "link": "https://www.maxmilhas.com.br/busca-passagens-aereas/OW/CGH/REC/2026-12-21/4/0/0/EC",
+   "dia": "seg 21/12"
   },
   "volta": {
    "d": "2027-01-13",
