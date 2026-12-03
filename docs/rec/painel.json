@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-03 12:30",
+  "quando": "2026-12-03 13:33",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,23 +37,24 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 231,
-    "conferidos": 10,
+    "voos": 227,
+    "conferidos": 11,
     "ofertas": 9,
     "bloqueio": null,
     "listas": {
      "vazias": 2,
-     "repetidas": 3,
+     "repetidas": 4,
      "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | São Paulo GRU CGH · Campinas VCP | Recife REC | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
     },
     "diretos": {
      "telas": 9,
-     "lidas": 9
+     "lidas": 8
     },
     "sem_preco": {
+     "a lista não abriu": 2,
      "tela de compra sem vendedores": 1
     },
-    "seg": 77
+    "seg": 150
    },
    "Vai de Promo": {
     "buscas": 8,
@@ -67,12 +68,11 @@
     "buscas": 8,
     "com_voo": 8
    },
-   "123milhas": {
-    "buscas": 4,
-    "com_voo": 0,
-    "pulado": true
-   },
    "Viaza": {
+    "buscas": 8,
+    "com_voo": 8
+   },
+   "123milhas": {
     "buscas": 4,
     "com_voo": 0,
     "pulado": true
@@ -84,7 +84,7 @@
   },
   "taxa_mala": {
    "Gol": 136,
-   "LATAM": 117
+   "LATAM": 110
   },
   "grupos": [
    {
@@ -106,27 +106,26 @@
   "alvo": null,
   "igual_a": null,
   "recomendada": {
-   "d": "2026-12-23",
-   "orig": "GRU",
+   "d": "2026-12-21",
+   "orig": "CGH",
    "dest": "REC",
-   "cia": "Gol",
-   "saida": "23:05",
-   "chegada": "02:15",
+   "cia": "LATAM",
+   "saida": "22:00",
+   "chegada": "01:05",
    "tipo": "direto",
-   "pp": 1640,
-   "vend": "Vai de Promo",
-   "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/GRUREC261223/4/0/0/Y/",
-   "dia": "qua 23/12"
+   "pp": 1534,
+   "vend": "Viaza",
+   "link": "https://www.viaza.com.br/busca/passagens/ow/cgh/rec?p=4-0-0&dd=2026-12-21",
+   "dia": "seg 21/12"
   },
   "mais_barata": null,
   "comprado": null,
   "lugares": [],
   "momento": {
-   "sinal": "bom",
+   "sinal": "acompanhar",
    "motivos": [
-    "R$553 acima da média de 7 dias (R$1.087)",
-    "para o Google, preço baixo (a rota costuma ficar entre R$2.500 e R$3.625)",
-    "faltam 20 dias para o voo"
+    "R$444 acima da média de 7 dias (R$1.090)",
+    "faltam 18 dias para o voo"
    ]
   },
   "fora": null,
@@ -502,6 +501,10 @@
    [
     "2026-12-03 12:30",
     1640
+   ],
+   [
+    "2026-12-03 13:33",
+    1534
    ]
   ]
  },
@@ -511,7 +514,7 @@
   "d": "2026-12-19",
   "dia": "sáb 19/12",
   "ne": "REC",
-  "pp": 2195,
+  "pp": 2014,
   "conf": true
  },
  {
@@ -520,7 +523,7 @@
   "d": "2026-12-21",
   "dia": "seg 21/12",
   "ne": "REC",
-  "pp": 1688,
+  "pp": 1534,
   "conf": true
  },
  {
@@ -529,7 +532,7 @@
   "d": "2026-12-22",
   "dia": "ter 22/12",
   "ne": "REC",
-  "pp": 1811,
+  "pp": 1823,
   "conf": true
  },
  {
@@ -570,7 +573,7 @@
   "momento": {
    "sinal": "acompanhar",
    "motivos": [
-    "R$258 acima da média de 7 dias (R$871)",
+    "R$257 acima da média de 7 dias (R$872)",
     "para o Google, preço baixo (a rota costuma ficar entre R$1.350 e R$3.875)"
    ]
   },
@@ -1008,7 +1011,7 @@
   "d": "2027-01-10",
   "dia": "dom 10/01",
   "ne": "REC",
-  "pp": 1175,
+  "pp": 1397,
   "conf": true
  },
  {
@@ -1017,7 +1020,7 @@
   "d": "2027-01-11",
   "dia": "seg 11/01",
   "ne": "REC",
-  "pp": 1292,
+  "pp": 1335,
   "conf": true
  },
  {
@@ -1043,19 +1046,19 @@
   "grupo": "r",
   "id": "U",
   "nome": "U",
-  "pp": 2769,
+  "pp": 2663,
   "ida": {
-   "d": "2026-12-23",
-   "orig": "GRU",
+   "d": "2026-12-21",
+   "orig": "CGH",
    "dest": "REC",
-   "cia": "Gol",
-   "saida": "23:05",
-   "chegada": "02:15",
+   "cia": "LATAM",
+   "saida": "22:00",
+   "chegada": "01:05",
    "tipo": "direto",
-   "pp": 1640,
-   "vend": "Vai de Promo",
-   "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/GRUREC261223/4/0/0/Y/",
-   "dia": "qua 23/12"
+   "pp": 1534,
+   "vend": "Viaza",
+   "link": "https://www.viaza.com.br/busca/passagens/ow/cgh/rec?p=4-0-0&dd=2026-12-21",
+   "dia": "seg 21/12"
   },
   "volta": {
    "d": "2027-01-13",
@@ -1070,6 +1073,32 @@
    "link": "https://www.zupper.com.br/resultados?type=oneWay&adultQty=4&childrenQty=0&infantQty=0&onlyBusinessClass=false&slices=%5B%7B%22originAirport%22%3A%22REC%22%2C%22destinationAirport%22%3A%22GRU%22%2C%22departureDate%22%3A%222027-01-13%22%7D%5D",
    "dia": "qua 13/01"
   },
-  "juntas": null
+  "juntas": {
+   "pp": 2582,
+   "vend": "Zupper",
+   "link": "https://www.zupper.com.br/resultados?type=roundTrip&adultQty=4&childrenQty=0&infantQty=0&onlyBusinessClass=false&slices=%5B%7B%22originAirport%22%3A%22CGH%22%2C%22destinationAirport%22%3A%22REC%22%2C%22departureDate%22%3A%222026-12-21%22%7D%2C%7B%22originAirport%22%3A%22REC%22%2C%22destinationAirport%22%3A%22GRU%22%2C%22departureDate%22%3A%222027-01-13%22%7D%5D",
+   "economia": 81,
+   "mesmos": true,
+   "ida": {
+    "d": "2026-12-21",
+    "orig": "CGH",
+    "dest": "REC",
+    "cia": "LATAM",
+    "saida": "22:00",
+    "chegada": "01:05",
+    "tipo": "direto",
+    "dia": "seg 21/12"
+   },
+   "volta": {
+    "d": "2027-01-13",
+    "orig": "REC",
+    "dest": "GRU",
+    "cia": "Azul",
+    "saida": "08:55",
+    "chegada": "12:10",
+    "tipo": "direto",
+    "dia": "qua 13/01"
+   }
+  }
  }
 ]
