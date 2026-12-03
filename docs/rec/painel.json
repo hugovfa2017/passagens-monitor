@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-03 00:27",
+  "quando": "2026-12-03 01:26",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,7 +37,7 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 292,
+    "voos": 289,
     "conferidos": 10,
     "ofertas": 10,
     "bloqueio": null,
@@ -47,11 +47,11 @@
      "exemplo": null
     },
     "diretos": {
-     "telas": 9,
-     "lidas": 9
+     "telas": 10,
+     "lidas": 10
     },
     "sem_preco": {},
-    "seg": 43
+    "seg": 38
    },
    "MaxMilhas": {
     "buscas": 8,
@@ -524,7 +524,7 @@
   "d": "2026-12-22",
   "dia": "ter 22/12",
   "ne": "REC",
-  "pp": 1737,
+  "pp": 1633,
   "conf": true
  },
  {
@@ -554,7 +554,7 @@
    "saida": "03:30",
    "chegada": "06:55",
    "tipo": "direto",
-   "pp": 947,
+   "pp": 951,
    "vend": "Vai de Promo",
    "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/RECGRU270113/4/0/0/Y/",
    "dia": "qua 13/01"
@@ -565,7 +565,7 @@
   "momento": {
    "sinal": "acompanhar",
    "motivos": [
-    "R$85 acima da média de 7 dias (R$862)",
+    "R$89 acima da média de 7 dias (R$862)",
     "para o Google, preço baixo (a rota costuma ficar entre R$1.550 e R$3.375)"
    ]
   },
@@ -974,6 +974,10 @@
    [
     "2026-12-03 00:27",
     947
+   ],
+   [
+    "2026-12-03 01:26",
+    951
    ]
   ]
  },
@@ -1010,7 +1014,7 @@
   "d": "2027-01-13",
   "dia": "qua 13/01",
   "ne": "REC",
-  "pp": 947,
+  "pp": 951,
   "conf": true
  },
  {
@@ -1018,7 +1022,7 @@
   "grupo": "r",
   "id": "U",
   "nome": "U",
-  "pp": 2105,
+  "pp": 2109,
   "ida": {
    "d": "2026-12-23",
    "orig": "GRU",
@@ -1040,7 +1044,7 @@
    "saida": "03:30",
    "chegada": "06:55",
    "tipo": "direto",
-   "pp": 947,
+   "pp": 951,
    "vend": "Vai de Promo",
    "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/RECGRU270113/4/0/0/Y/",
    "dia": "qua 13/01"
