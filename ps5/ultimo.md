@@ -1,11 +1,11 @@
-# PS5 — última varredura: 2026-12-03 00:50 (hora de Brasília)
+# PS5 — última varredura: 2026-12-03 01:17 (hora de Brasília)
 
-**Mais barato agora:** PS5 Digital por R$ 3.823 na Aliexpress com cupom BLACKFF11 · confira se é a versão nacional, parcelado, visto em 4 lugares, postado há 9h
+**Mais barato agora:** PS5 Digital por R$ 3.823 na Aliexpress com cupom BLACKFF11 · confira se é a versão nacional, parcelado, visto em 4 lugares, postado há 10h
 
-- **PS5 com leitor de disco**: R$ 4.679 na Amazon · postado há 32h
-- **PS5 Digital**: R$ 3.823 na Aliexpress com cupom BLACKFF11 · confira se é a versão nacional, parcelado, visto em 4 lugares, postado há 9h
+- **PS5 com leitor de disco**: R$ 4.679 na Amazon · postado há 33h
+- **PS5 Digital**: R$ 3.823 na Aliexpress com cupom BLACKFF11 · confira se é a versão nacional, parcelado, visto em 4 lugares, postado há 10h
    sem cupom: R$ 4.258,22 na Magazine Luiza
-   não confirmada: R$ 3.799 na Aliexpress com cupom AFFBF08 · a partir de, confira se é a versão nacional, parcelado, postado há 9h
+   não confirmada: R$ 3.799 na Aliexpress com cupom AFFBF08 · a partir de, confira se é a versão nacional, parcelado, postado há 10h
 - **PS5 Pro**: R$ 7.899 na KaBuM! · à vista no Pix, visto em 2 lugares
 
 ## Alertas
@@ -32,17 +32,17 @@ Telegram: sem mensagem nesta varredura
 ## Fontes
 
 - KaBuM!: ok, 30 itens
-- Amazon: ok, 44 itens
+- Amazon: ok, 43 itens
 - Americanas: ok, 14 itens
 - Fast Shop: ok, 5 itens
-- Webcontinental: ok, 49 itens
+- Webcontinental: ok, 50 itens
 - Bemol: ok, 3 itens
 - Zoom: ok, 24 itens
 - Promobit: ok, 12 itens
 - Gatry: ok, 0 itens (40 ofertas no feed)
-- Telegram: ok, 48 itens (23 de 23 canais)
+- Telegram: ok, 49 itens (23 de 23 canais)
 - Leilões: ok, 0 itens (3 de 3 sites)
 
-Descartados: 165 não é console PS5, 4 preço fora da faixa de PS5 com leitor de disco
+Descartados: 166 não é console PS5, 3 preço fora da faixa de PS5 com leitor de disco
 
 Painel: https://hugovfa2017.github.io/passagens-monitor/ps5/
