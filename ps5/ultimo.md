@@ -1,9 +1,9 @@
-# PS5 — última varredura: 2026-12-03 05:50 (hora de Brasília)
+# PS5 — última varredura: 2026-12-03 06:17 (hora de Brasília)
 
-**Mais barato agora:** PS5 Digital por R$ 4.258,22 na Magazine Luiza · à vista, visto em 8 lugares
+**Mais barato agora:** PS5 Digital por R$ 4.258,22 na Magazine Luiza · à vista, visto em 6 lugares
 
 - **PS5 com leitor de disco**: R$ 4.679 na KaBuM! · postado há 32h
-- **PS5 Digital**: R$ 4.258,22 na Magazine Luiza · à vista, visto em 8 lugares
+- **PS5 Digital**: R$ 4.258,22 na Magazine Luiza · à vista, visto em 6 lugares
 - **PS5 Pro**: R$ 7.899 na KaBuM! · à vista no Pix, visto em 2 lugares
 
 ## Alertas
@@ -27,7 +27,7 @@ Telegram: sem mensagem nesta varredura
 ## Fontes
 
 - KaBuM!: ok, 32 itens
-- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 2 de 12 buscas hoje
+- Amazon: falhou (Bloqueado: a Amazon pediu verificação (página sem resultados)) · barrada em 3 de 13 buscas hoje
 - Americanas: ok, 14 itens
 - Fast Shop: ok, 5 itens
 - Webcontinental: ok, 50 itens
