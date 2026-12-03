@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-03 06:28",
+  "quando": "2026-12-03 07:30",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,27 +37,29 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 267,
-    "conferidos": 11,
-    "ofertas": 11,
+    "voos": 232,
+    "conferidos": 10,
+    "ofertas": 10,
     "bloqueio": null,
     "listas": {
-     "vazias": 1,
-     "repetidas": 2,
+     "vazias": 2,
+     "repetidas": 6,
      "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | São Paulo GRU CGH · Campinas VCP | Recife REC | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
     },
     "diretos": {
      "telas": 10,
      "lidas": 9
     },
-    "sem_preco": {},
-    "seg": 94
+    "sem_preco": {
+     "tela de compra sem vendedores": 1
+    },
+    "seg": 153
    },
-   "MaxMilhas": {
+   "Vai de Promo": {
     "buscas": 8,
     "com_voo": 8
    },
-   "Vai de Promo": {
+   "MaxMilhas": {
     "buscas": 8,
     "com_voo": 8
    },
@@ -65,11 +67,12 @@
     "buscas": 8,
     "com_voo": 8
    },
-   "Viaza": {
-    "buscas": 8,
-    "com_voo": 8
-   },
    "123milhas": {
+    "buscas": 4,
+    "com_voo": 0,
+    "pulado": true
+   },
+   "Viaza": {
     "buscas": 4,
     "com_voo": 0,
     "pulado": true
@@ -103,7 +106,7 @@
   "alvo": null,
   "igual_a": null,
   "recomendada": {
-   "d": "2026-12-23",
+   "d": "2026-12-21",
    "orig": "GRU",
    "dest": "REC",
    "cia": "Gol",
@@ -112,8 +115,8 @@
    "tipo": "escala 0h45",
    "pp": 1158,
    "vend": "CIA Gol",
-   "link": "https://www.google.com/travel/flights/booking?tfs=CBwQAhp0EgoyMDI2LTEyLTIzIiAKA0dSVRIKMjAyNi0xMi0yMxoDRkVOKgJHMzIEMTc3NCIgCgNGRU4SCjIwMjYtMTItMjMaA1JFQyoCRzMyBDE3NzdqBwgBEgNHUlVqBwgBEgNDR0hqBwgBEgNWQ1ByBwgBEgNSRUNAAUABQAFAAUgBcAGCAQsI____________AZgBAg&hl=pt-BR&gl=BR&curr=BRL",
-   "dia": "qua 23/12"
+   "link": "https://www.google.com/travel/flights/booking?tfs=CBwQAhp0EgoyMDI2LTEyLTIxIiAKA0dSVRIKMjAyNi0xMi0yMRoDRkVOKgJHMzIEMTc3NCIgCgNGRU4SCjIwMjYtMTItMjEaA1JFQyoCRzMyBDE3NzdqBwgBEgNHUlVqBwgBEgNDR0hqBwgBEgNWQ1ByBwgBEgNSRUNAAUABQAFAAUgBcAGCAQsI____________AZgBAg&hl=pt-BR&gl=BR&curr=BRL",
+   "dia": "seg 21/12"
   },
   "mais_barata": null,
   "comprado": null,
@@ -123,7 +126,7 @@
    "motivos": [
     "R$243 acima do menor de 7 dias (R$915)",
     "para o Google, preço baixo (a rota costuma ficar entre R$2.250 e R$3.625)",
-    "faltam 20 dias para o voo"
+    "faltam 18 dias para o voo"
    ]
   },
   "fora": null,
@@ -493,10 +496,10 @@
  {
   "tipo": "celula",
   "serie": "r.ida",
-  "d": "2026-12-19",
-  "dia": "sáb 19/12",
+  "d": "2026-12-20",
+  "dia": "dom 20/12",
   "ne": "REC",
-  "pp": 2384,
+  "pp": 1625,
   "conf": true
  },
  {
@@ -514,7 +517,7 @@
   "d": "2026-12-22",
   "dia": "ter 22/12",
   "ne": "REC",
-  "pp": 1740,
+  "pp": 1633,
   "conf": true
  },
  {
@@ -523,7 +526,7 @@
   "d": "2026-12-23",
   "dia": "qua 23/12",
   "ne": "REC",
-  "pp": 1158,
+  "pp": 1866,
   "conf": true
  },
  {
@@ -539,24 +542,23 @@
   "recomendada": {
    "d": "2027-01-13",
    "orig": "REC",
-   "dest": "GRU",
-   "cia": "Azul",
-   "saida": "08:55",
-   "chegada": "12:10",
-   "tipo": "direto",
-   "pp": 1031,
-   "vend": "Zupper",
-   "link": "https://www.zupper.com.br/resultados?type=oneWay&adultQty=4&childrenQty=0&infantQty=0&onlyBusinessClass=false&slices=%5B%7B%22originAirport%22%3A%22REC%22%2C%22destinationAirport%22%3A%22GRU%22%2C%22departureDate%22%3A%222027-01-13%22%7D%5D",
+   "dest": "CGH",
+   "cia": "Gol",
+   "saida": "12:30",
+   "chegada": "17:55",
+   "tipo": "com escala",
+   "pp": 1101,
+   "vend": "MaxMilhas",
+   "link": "https://www.maxmilhas.com.br/busca-passagens-aereas/OW/REC/CGH/2027-01-13/4/0/0/EC",
    "dia": "qua 13/01"
   },
   "mais_barata": null,
   "comprado": null,
   "lugares": [],
   "momento": {
-   "sinal": "acompanhar",
+   "sinal": "esperar",
    "motivos": [
-    "R$166 acima da média de 7 dias (R$865)",
-    "para o Google, preço baixo (a rota costuma ficar entre R$1.350 e R$3.875)"
+    "R$236 acima da média de 7 dias (R$865)"
    ]
   },
   "fora": null,
@@ -976,6 +978,10 @@
    [
     "2026-12-03 06:28",
     1031
+   ],
+   [
+    "2026-12-03 07:30",
+    1101
    ]
   ]
  },
@@ -985,7 +991,7 @@
   "d": "2027-01-10",
   "dia": "dom 10/01",
   "ne": "REC",
-  "pp": 1404,
+  "pp": 1530,
   "conf": true
  },
  {
@@ -994,7 +1000,7 @@
   "d": "2027-01-11",
   "dia": "seg 11/01",
   "ne": "REC",
-  "pp": 1199,
+  "pp": 1299,
   "conf": true
  },
  {
@@ -1003,7 +1009,7 @@
   "d": "2027-01-12",
   "dia": "ter 12/01",
   "ne": "REC",
-  "pp": 1292,
+  "pp": 1328,
   "conf": true
  },
  {
@@ -1012,7 +1018,7 @@
   "d": "2027-01-13",
   "dia": "qua 13/01",
   "ne": "REC",
-  "pp": 1031,
+  "pp": 1101,
   "conf": true
  },
  {
@@ -1020,9 +1026,9 @@
   "grupo": "r",
   "id": "U",
   "nome": "U",
-  "pp": 2189,
+  "pp": 2259,
   "ida": {
-   "d": "2026-12-23",
+   "d": "2026-12-21",
    "orig": "GRU",
    "dest": "REC",
    "cia": "Gol",
@@ -1031,20 +1037,20 @@
    "tipo": "escala 0h45",
    "pp": 1158,
    "vend": "CIA Gol",
-   "link": "https://www.google.com/travel/flights/booking?tfs=CBwQAhp0EgoyMDI2LTEyLTIzIiAKA0dSVRIKMjAyNi0xMi0yMxoDRkVOKgJHMzIEMTc3NCIgCgNGRU4SCjIwMjYtMTItMjMaA1JFQyoCRzMyBDE3NzdqBwgBEgNHUlVqBwgBEgNDR0hqBwgBEgNWQ1ByBwgBEgNSRUNAAUABQAFAAUgBcAGCAQsI____________AZgBAg&hl=pt-BR&gl=BR&curr=BRL",
-   "dia": "qua 23/12"
+   "link": "https://www.google.com/travel/flights/booking?tfs=CBwQAhp0EgoyMDI2LTEyLTIxIiAKA0dSVRIKMjAyNi0xMi0yMRoDRkVOKgJHMzIEMTc3NCIgCgNGRU4SCjIwMjYtMTItMjEaA1JFQyoCRzMyBDE3NzdqBwgBEgNHUlVqBwgBEgNDR0hqBwgBEgNWQ1ByBwgBEgNSRUNAAUABQAFAAUgBcAGCAQsI____________AZgBAg&hl=pt-BR&gl=BR&curr=BRL",
+   "dia": "seg 21/12"
   },
   "volta": {
    "d": "2027-01-13",
    "orig": "REC",
-   "dest": "GRU",
-   "cia": "Azul",
-   "saida": "08:55",
-   "chegada": "12:10",
-   "tipo": "direto",
-   "pp": 1031,
-   "vend": "Zupper",
-   "link": "https://www.zupper.com.br/resultados?type=oneWay&adultQty=4&childrenQty=0&infantQty=0&onlyBusinessClass=false&slices=%5B%7B%22originAirport%22%3A%22REC%22%2C%22destinationAirport%22%3A%22GRU%22%2C%22departureDate%22%3A%222027-01-13%22%7D%5D",
+   "dest": "CGH",
+   "cia": "Gol",
+   "saida": "12:30",
+   "chegada": "17:55",
+   "tipo": "com escala",
+   "pp": 1101,
+   "vend": "MaxMilhas",
+   "link": "https://www.maxmilhas.com.br/busca-passagens-aereas/OW/REC/CGH/2027-01-13/4/0/0/EC",
    "dia": "qua 13/01"
   },
   "juntas": null
