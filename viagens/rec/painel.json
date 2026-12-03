@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-03 05:27",
+  "quando": "2026-12-03 06:28",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,21 +37,21 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 296,
+    "voos": 267,
     "conferidos": 11,
     "ofertas": 11,
     "bloqueio": null,
     "listas": {
-     "vazias": 0,
-     "repetidas": 0,
-     "exemplo": null
+     "vazias": 1,
+     "repetidas": 2,
+     "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | São Paulo GRU CGH · Campinas VCP | Recife REC | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
     },
     "diretos": {
-     "telas": 11,
-     "lidas": 11
+     "telas": 10,
+     "lidas": 9
     },
     "sem_preco": {},
-    "seg": 44
+    "seg": 94
    },
    "MaxMilhas": {
     "buscas": 8,
@@ -65,12 +65,11 @@
     "buscas": 8,
     "com_voo": 8
    },
-   "123milhas": {
-    "buscas": 4,
-    "com_voo": 0,
-    "pulado": true
-   },
    "Viaza": {
+    "buscas": 8,
+    "com_voo": 8
+   },
+   "123milhas": {
     "buscas": 4,
     "com_voo": 0,
     "pulado": true
@@ -82,7 +81,7 @@
   },
   "taxa_mala": {
    "Gol": 136,
-   "LATAM": 73
+   "LATAM": 81
   },
   "grupos": [
    {
@@ -497,16 +496,7 @@
   "d": "2026-12-19",
   "dia": "sáb 19/12",
   "ne": "REC",
-  "pp": 2574,
-  "conf": true
- },
- {
-  "tipo": "celula",
-  "serie": "r.ida",
-  "d": "2026-12-20",
-  "dia": "dom 20/12",
-  "ne": "REC",
-  "pp": 1625,
+  "pp": 2384,
   "conf": true
  },
  {
@@ -524,7 +514,7 @@
   "d": "2026-12-22",
   "dia": "ter 22/12",
   "ne": "REC",
-  "pp": 1737,
+  "pp": 1740,
   "conf": true
  },
  {
@@ -554,7 +544,7 @@
    "saida": "08:55",
    "chegada": "12:10",
    "tipo": "direto",
-   "pp": 1037,
+   "pp": 1031,
    "vend": "Zupper",
    "link": "https://www.zupper.com.br/resultados?type=oneWay&adultQty=4&childrenQty=0&infantQty=0&onlyBusinessClass=false&slices=%5B%7B%22originAirport%22%3A%22REC%22%2C%22destinationAirport%22%3A%22GRU%22%2C%22departureDate%22%3A%222027-01-13%22%7D%5D",
    "dia": "qua 13/01"
@@ -565,7 +555,7 @@
   "momento": {
    "sinal": "acompanhar",
    "motivos": [
-    "R$173 acima da média de 7 dias (R$864)",
+    "R$166 acima da média de 7 dias (R$865)",
     "para o Google, preço baixo (a rota costuma ficar entre R$1.350 e R$3.875)"
    ]
   },
@@ -982,6 +972,10 @@
    [
     "2026-12-03 02:28",
     1037
+   ],
+   [
+    "2026-12-03 06:28",
+    1031
    ]
   ]
  },
@@ -1000,7 +994,7 @@
   "d": "2027-01-11",
   "dia": "seg 11/01",
   "ne": "REC",
-  "pp": 1308,
+  "pp": 1199,
   "conf": true
  },
  {
@@ -1009,7 +1003,7 @@
   "d": "2027-01-12",
   "dia": "ter 12/01",
   "ne": "REC",
-  "pp": 1210,
+  "pp": 1292,
   "conf": true
  },
  {
@@ -1018,7 +1012,7 @@
   "d": "2027-01-13",
   "dia": "qua 13/01",
   "ne": "REC",
-  "pp": 1037,
+  "pp": 1031,
   "conf": true
  },
  {
@@ -1026,7 +1020,7 @@
   "grupo": "r",
   "id": "U",
   "nome": "U",
-  "pp": 2195,
+  "pp": 2189,
   "ida": {
    "d": "2026-12-23",
    "orig": "GRU",
@@ -1048,7 +1042,7 @@
    "saida": "08:55",
    "chegada": "12:10",
    "tipo": "direto",
-   "pp": 1037,
+   "pp": 1031,
    "vend": "Zupper",
    "link": "https://www.zupper.com.br/resultados?type=oneWay&adultQty=4&childrenQty=0&infantQty=0&onlyBusinessClass=false&slices=%5B%7B%22originAirport%22%3A%22REC%22%2C%22destinationAirport%22%3A%22GRU%22%2C%22departureDate%22%3A%222027-01-13%22%7D%5D",
    "dia": "qua 13/01"
