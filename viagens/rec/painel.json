@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-03 01:26",
+  "quando": "2026-12-03 02:28",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,7 +37,7 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 289,
+    "voos": 293,
     "conferidos": 10,
     "ofertas": 10,
     "bloqueio": null,
@@ -51,7 +51,7 @@
      "lidas": 10
     },
     "sem_preco": {},
-    "seg": 38
+    "seg": 39
    },
    "MaxMilhas": {
     "buscas": 8,
@@ -524,7 +524,7 @@
   "d": "2026-12-22",
   "dia": "ter 22/12",
   "ne": "REC",
-  "pp": 1633,
+  "pp": 1737,
   "conf": true
  },
  {
@@ -550,13 +550,13 @@
    "d": "2027-01-13",
    "orig": "REC",
    "dest": "GRU",
-   "cia": "Gol",
-   "saida": "03:30",
-   "chegada": "06:55",
+   "cia": "Azul",
+   "saida": "08:55",
+   "chegada": "12:10",
    "tipo": "direto",
-   "pp": 951,
-   "vend": "Vai de Promo",
-   "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/RECGRU270113/4/0/0/Y/",
+   "pp": 1037,
+   "vend": "Zupper",
+   "link": "https://www.zupper.com.br/resultados?type=oneWay&adultQty=4&childrenQty=0&infantQty=0&onlyBusinessClass=false&slices=%5B%7B%22originAirport%22%3A%22REC%22%2C%22destinationAirport%22%3A%22GRU%22%2C%22departureDate%22%3A%222027-01-13%22%7D%5D",
    "dia": "qua 13/01"
   },
   "mais_barata": null,
@@ -565,8 +565,8 @@
   "momento": {
    "sinal": "acompanhar",
    "motivos": [
-    "R$89 acima da média de 7 dias (R$862)",
-    "para o Google, preço baixo (a rota costuma ficar entre R$1.550 e R$3.375)"
+    "R$175 acima da média de 7 dias (R$862)",
+    "para o Google, preço baixo (a rota costuma ficar entre R$1.350 e R$3.875)"
    ]
   },
   "fora": null,
@@ -978,6 +978,10 @@
    [
     "2026-12-03 01:26",
     951
+   ],
+   [
+    "2026-12-03 02:28",
+    1037
    ]
   ]
  },
@@ -996,7 +1000,7 @@
   "d": "2027-01-11",
   "dia": "seg 11/01",
   "ne": "REC",
-  "pp": 1062,
+  "pp": 1308,
   "conf": true
  },
  {
@@ -1014,7 +1018,7 @@
   "d": "2027-01-13",
   "dia": "qua 13/01",
   "ne": "REC",
-  "pp": 951,
+  "pp": 1037,
   "conf": true
  },
  {
@@ -1022,7 +1026,7 @@
   "grupo": "r",
   "id": "U",
   "nome": "U",
-  "pp": 2109,
+  "pp": 2195,
   "ida": {
    "d": "2026-12-23",
    "orig": "GRU",
@@ -1040,13 +1044,13 @@
    "d": "2027-01-13",
    "orig": "REC",
    "dest": "GRU",
-   "cia": "Gol",
-   "saida": "03:30",
-   "chegada": "06:55",
+   "cia": "Azul",
+   "saida": "08:55",
+   "chegada": "12:10",
    "tipo": "direto",
-   "pp": 951,
-   "vend": "Vai de Promo",
-   "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/RECGRU270113/4/0/0/Y/",
+   "pp": 1037,
+   "vend": "Zupper",
+   "link": "https://www.zupper.com.br/resultados?type=oneWay&adultQty=4&childrenQty=0&infantQty=0&onlyBusinessClass=false&slices=%5B%7B%22originAirport%22%3A%22REC%22%2C%22destinationAirport%22%3A%22GRU%22%2C%22departureDate%22%3A%222027-01-13%22%7D%5D",
    "dia": "qua 13/01"
   },
   "juntas": null
