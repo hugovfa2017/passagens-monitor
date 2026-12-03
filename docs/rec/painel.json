@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-03 13:33",
+  "quando": "2026-12-03 14:27",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,30 +37,27 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 227,
+    "voos": 288,
     "conferidos": 11,
-    "ofertas": 9,
+    "ofertas": 11,
     "bloqueio": null,
     "listas": {
-     "vazias": 2,
-     "repetidas": 4,
-     "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | São Paulo GRU CGH · Campinas VCP | Recife REC | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
+     "vazias": 0,
+     "repetidas": 0,
+     "exemplo": null
     },
     "diretos": {
      "telas": 9,
-     "lidas": 8
+     "lidas": 9
     },
-    "sem_preco": {
-     "a lista não abriu": 2,
-     "tela de compra sem vendedores": 1
-    },
-    "seg": 150
+    "sem_preco": {},
+    "seg": 54
    },
-   "Vai de Promo": {
+   "MaxMilhas": {
     "buscas": 8,
     "com_voo": 8
    },
-   "MaxMilhas": {
+   "Vai de Promo": {
     "buscas": 8,
     "com_voo": 8
    },
@@ -68,11 +65,12 @@
     "buscas": 8,
     "com_voo": 8
    },
-   "Viaza": {
-    "buscas": 8,
-    "com_voo": 8
-   },
    "123milhas": {
+    "buscas": 4,
+    "com_voo": 0,
+    "pulado": true
+   },
+   "Viaza": {
     "buscas": 4,
     "com_voo": 0,
     "pulado": true
@@ -84,7 +82,7 @@
   },
   "taxa_mala": {
    "Gol": 136,
-   "LATAM": 110
+   "LATAM": 106
   },
   "grupos": [
    {
@@ -113,9 +111,9 @@
    "saida": "22:00",
    "chegada": "01:05",
    "tipo": "direto",
-   "pp": 1534,
-   "vend": "Viaza",
-   "link": "https://www.viaza.com.br/busca/passagens/ow/cgh/rec?p=4-0-0&dd=2026-12-21",
+   "pp": 1562,
+   "vend": "Vai de Promo",
+   "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/CGHREC261221/4/0/0/Y/",
    "dia": "seg 21/12"
   },
   "mais_barata": null,
@@ -124,7 +122,8 @@
   "momento": {
    "sinal": "acompanhar",
    "motivos": [
-    "R$444 acima da média de 7 dias (R$1.090)",
+    "R$470 acima da média de 7 dias (R$1.092)",
+    "para o Google, preço normal (a rota costuma ficar entre R$1.700 e R$3.625)",
     "faltam 18 dias para o voo"
    ]
   },
@@ -505,6 +504,10 @@
    [
     "2026-12-03 13:33",
     1534
+   ],
+   [
+    "2026-12-03 14:27",
+    1562
    ]
   ]
  },
@@ -520,10 +523,19 @@
  {
   "tipo": "celula",
   "serie": "r.ida",
+  "d": "2026-12-20",
+  "dia": "dom 20/12",
+  "ne": "REC",
+  "pp": 1625,
+  "conf": true
+ },
+ {
+  "tipo": "celula",
+  "serie": "r.ida",
   "d": "2026-12-21",
   "dia": "seg 21/12",
   "ne": "REC",
-  "pp": 1534,
+  "pp": 1562,
   "conf": true
  },
  {
@@ -532,7 +544,7 @@
   "d": "2026-12-22",
   "dia": "ter 22/12",
   "ne": "REC",
-  "pp": 1823,
+  "pp": 1886,
   "conf": true
  },
  {
@@ -573,7 +585,7 @@
   "momento": {
    "sinal": "acompanhar",
    "motivos": [
-    "R$257 acima da média de 7 dias (R$872)",
+    "R$255 acima da média de 7 dias (R$874)",
     "para o Google, preço baixo (a rota costuma ficar entre R$1.350 e R$3.875)"
    ]
   },
@@ -1020,7 +1032,7 @@
   "d": "2027-01-11",
   "dia": "seg 11/01",
   "ne": "REC",
-  "pp": 1335,
+  "pp": 1373,
   "conf": true
  },
  {
@@ -1046,7 +1058,7 @@
   "grupo": "r",
   "id": "U",
   "nome": "U",
-  "pp": 2663,
+  "pp": 2691,
   "ida": {
    "d": "2026-12-21",
    "orig": "CGH",
@@ -1055,9 +1067,9 @@
    "saida": "22:00",
    "chegada": "01:05",
    "tipo": "direto",
-   "pp": 1534,
-   "vend": "Viaza",
-   "link": "https://www.viaza.com.br/busca/passagens/ow/cgh/rec?p=4-0-0&dd=2026-12-21",
+   "pp": 1562,
+   "vend": "Vai de Promo",
+   "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/CGHREC261221/4/0/0/Y/",
    "dia": "seg 21/12"
   },
   "volta": {
@@ -1077,7 +1089,7 @@
    "pp": 2582,
    "vend": "Zupper",
    "link": "https://www.zupper.com.br/resultados?type=roundTrip&adultQty=4&childrenQty=0&infantQty=0&onlyBusinessClass=false&slices=%5B%7B%22originAirport%22%3A%22CGH%22%2C%22destinationAirport%22%3A%22REC%22%2C%22departureDate%22%3A%222026-12-21%22%7D%2C%7B%22originAirport%22%3A%22REC%22%2C%22destinationAirport%22%3A%22GRU%22%2C%22departureDate%22%3A%222027-01-13%22%7D%5D",
-   "economia": 81,
+   "economia": 109,
    "mesmos": true,
    "ida": {
     "d": "2026-12-21",
