@@ -1,4 +1,4 @@
-# PS5 — última varredura: 2026-12-03 01:17 (hora de Brasília)
+# PS5 — última varredura: 2026-12-03 01:50 (hora de Brasília)
 
 **Mais barato agora:** PS5 Digital por R$ 3.823 na Aliexpress com cupom BLACKFF11 · confira se é a versão nacional, parcelado, visto em 4 lugares, postado há 10h
 
@@ -32,7 +32,7 @@ Telegram: sem mensagem nesta varredura
 ## Fontes
 
 - KaBuM!: ok, 30 itens
-- Amazon: ok, 43 itens
+- Amazon: ok, 56 itens
 - Americanas: ok, 14 itens
 - Fast Shop: ok, 5 itens
 - Webcontinental: ok, 50 itens
@@ -43,6 +43,6 @@ Telegram: sem mensagem nesta varredura
 - Telegram: ok, 49 itens (23 de 23 canais)
 - Leilões: ok, 0 itens (3 de 3 sites)
 
-Descartados: 166 não é console PS5, 3 preço fora da faixa de PS5 com leitor de disco
+Descartados: 175 não é console PS5, 4 preço fora da faixa de PS5 com leitor de disco
 
 Painel: https://hugovfa2017.github.io/passagens-monitor/ps5/
