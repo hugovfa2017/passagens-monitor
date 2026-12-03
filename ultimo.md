@@ -1,6 +1,6 @@
-# Passagens: última busca em 2026-12-02 21:22
+# Passagens: última busca em 2026-12-02 22:22
 
-✈️ Passagens · qua 02/12, 21:22
+✈️ Passagens · qua 02/12, 22:22
 Preço por pessoa, sem mala, conferido nesta busca.
 🔥 Hora de comprar: H, volta R$349 (alvo R$350)
 Com 7+ dias de antecedência, dá para desistir em até 24 h sem custo (ANAC). Prefira emissão imediata.
@@ -10,7 +10,7 @@ Volta · 01/02 a 31/03
 ⭐ ✅ R$349 · ter 30/03 · Gol 1511, direto
 └ 09h20 Fortaleza → 13h00 Congonhas · MaxMilhas
 🟢 Bom momento: abaixo do alvo de R$350
-🔗 Todas até R$450 nesta busca (27), da mais barata:
+🔗 Todas até R$450 nesta busca (25), da mais barata:
 • R$324 · qua 17/02 · 03h20 Recife → 06h40 Congonhas · Azul 4716, direto · clique aqui (Zupper)
 • R$339 · qua 17/02 · 02h25 Recife → 05h40 Guarulhos · Azul 4153, direto · clique aqui (Zupper)
 ⭐ R$349 · ter 30/03 · 09h20 Fortaleza → 13h00 Congonhas · Gol 1511, direto · clique aqui (MaxMilhas)
@@ -23,13 +23,13 @@ Volta · 01/02 a 31/03
 • R$371 · qua 17/02 · 20h35 Recife → 23h50 Guarulhos · Azul, direto · clique aqui (Vai de Promo)
 • R$374 · qua 17/02 · 08h30 Recife → 12h00 Congonhas · Azul 4089, direto · clique aqui (Zupper)
 • R$381 · qua 31/03 · 00h20 Fortaleza → 05h40 Guarulhos · Azul, 1 conexão · clique aqui (Zupper)
-• R$398 · sex 05/03 · 12h45 Fortaleza → 16h25 Guarulhos · Gol 1555, direto · clique aqui (Gol)
-• R$398 · qua 10/03 · 12h45 Fortaleza → 16h25 Guarulhos · Gol 1555, direto · clique aqui (Gol)
-• R$398 · seg 15/03 · 02h20 Fortaleza → 06h05 Guarulhos · Gol 1559, direto · clique aqui (Gol)
-… e mais 12, as mais caras até R$450
+• R$404 · ter 02/03 · 03h20 Juazeiro → 06h25 Guarulhos · LATAM 3889, direto · clique aqui (LATAM)
+• R$404 · sáb 06/03 · 03h20 Juazeiro → 06h25 Guarulhos · LATAM 3889, direto · clique aqui (LATAM)
+• R$404 · seg 08/03 · 03h20 Juazeiro → 06h25 Guarulhos · LATAM 3889, direto · clique aqui (LATAM)
+… e mais 10, as mais caras até R$450
 Outras datas, preço ainda não conferido: ter 23/02 R$388 · qui 25/02 R$388
 
-⭐ = melhor opção pela ordem Fortaleza, Mossoró, Juazeiro, Natal, J. Pessoa; Recife só em último caso · Mossoró: nenhum voo à venda · 🧳 mala de 23 kg: +R$79 a R$135 por trecho · 123milhas, Viaza não responderam
+⭐ = melhor opção pela ordem Fortaleza, Mossoró, Juazeiro, Natal, J. Pessoa; Recife só em último caso · Mossoró: nenhum voo à venda · 🧳 mala de 23 kg: +R$98 a R$135 por trecho · 123milhas, Viaza não responderam
 
 Telegram: TELEGRAM_ENVIADO
 
