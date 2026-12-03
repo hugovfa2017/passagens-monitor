@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-02 23:41",
+  "quando": "2026-12-03 00:27",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,33 +37,33 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 146,
-    "conferidos": 5,
-    "ofertas": 6,
+    "voos": 292,
+    "conferidos": 10,
+    "ofertas": 10,
     "bloqueio": null,
     "listas": {
-     "vazias": 4,
-     "repetidas": 5,
-     "exemplo": "dos | Pesquisa de voo | Só ida | 4 | Econômica | São Paulo GRU CGH · Campinas VCP | Recife REC | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca | Nenhum resultado encontrado. |  | Algo deu errado. |  | Atual @ /travel/flights/search"
+     "vazias": 0,
+     "repetidas": 0,
+     "exemplo": null
     },
     "diretos": {
-     "telas": 6,
-     "lidas": 5
+     "telas": 9,
+     "lidas": 9
     },
     "sem_preco": {},
-    "seg": 100
+    "seg": 43
    },
    "MaxMilhas": {
-    "buscas": 5,
-    "com_voo": 5
+    "buscas": 8,
+    "com_voo": 8
    },
    "Vai de Promo": {
-    "buscas": 5,
-    "com_voo": 5
+    "buscas": 8,
+    "com_voo": 8
    },
    "Zupper": {
-    "buscas": 5,
-    "com_voo": 5
+    "buscas": 8,
+    "com_voo": 8
    },
    "123milhas": {
     "buscas": 4,
@@ -82,7 +82,7 @@
   },
   "taxa_mala": {
    "Gol": 136,
-   "LATAM": 81
+   "LATAM": 73
   },
   "grupos": [
    {
@@ -111,7 +111,7 @@
    "saida": "08:55",
    "chegada": "14:35",
    "tipo": "escala 0h45",
-   "pp": 1112,
+   "pp": 1158,
    "vend": "CIA Gol",
    "link": "https://www.google.com/travel/flights/booking?tfs=CBwQAhp0EgoyMDI2LTEyLTIzIiAKA0dSVRIKMjAyNi0xMi0yMxoDRkVOKgJHMzIEMTc3NCIgCgNGRU4SCjIwMjYtMTItMjMaA1JFQyoCRzMyBDE3NzdqBwgBEgNHUlVqBwgBEgNDR0hqBwgBEgNWQ1ByBwgBEgNSRUNAAUABQAFAAUgBcAGCAQsI____________AZgBAg&hl=pt-BR&gl=BR&curr=BRL",
    "dia": "qua 23/12"
@@ -122,9 +122,9 @@
   "momento": {
    "sinal": "bom",
    "motivos": [
-    "R$197 acima do menor de 7 dias (R$915)",
+    "R$243 acima do menor de 7 dias (R$915)",
     "para o Google, preço baixo (a rota costuma ficar entre R$2.250 e R$3.625)",
-    "faltam 21 dias para o voo"
+    "faltam 20 dias para o voo"
    ]
   },
   "fora": null,
@@ -484,6 +484,10 @@
    [
     "2026-12-02 14:27",
     1112
+   ],
+   [
+    "2026-12-03 00:27",
+    1158
    ]
   ]
  },
@@ -520,7 +524,7 @@
   "d": "2026-12-22",
   "dia": "ter 22/12",
   "ne": "REC",
-  "pp": 1740,
+  "pp": 1737,
   "conf": true
  },
  {
@@ -529,7 +533,7 @@
   "d": "2026-12-23",
   "dia": "qua 23/12",
   "ne": "REC",
-  "pp": 1112,
+  "pp": 1158,
   "conf": true
  },
  {
@@ -550,9 +554,9 @@
    "saida": "03:30",
    "chegada": "06:55",
    "tipo": "direto",
-   "pp": 932,
-   "vend": "MaxMilhas",
-   "link": "https://www.maxmilhas.com.br/busca-passagens-aereas/OW/REC/GRU/2027-01-13/4/0/0/EC",
+   "pp": 947,
+   "vend": "Vai de Promo",
+   "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/RECGRU270113/4/0/0/Y/",
    "dia": "qua 13/01"
   },
   "mais_barata": null,
@@ -561,7 +565,7 @@
   "momento": {
    "sinal": "acompanhar",
    "motivos": [
-    "R$71 acima da média de 7 dias (R$861)",
+    "R$85 acima da média de 7 dias (R$862)",
     "para o Google, preço baixo (a rota costuma ficar entre R$1.550 e R$3.375)"
    ]
   },
@@ -966,8 +970,39 @@
    [
     "2026-12-02 20:33",
     932
+   ],
+   [
+    "2026-12-03 00:27",
+    947
    ]
   ]
+ },
+ {
+  "tipo": "celula",
+  "serie": "r.volta",
+  "d": "2027-01-10",
+  "dia": "dom 10/01",
+  "ne": "REC",
+  "pp": 1404,
+  "conf": true
+ },
+ {
+  "tipo": "celula",
+  "serie": "r.volta",
+  "d": "2027-01-11",
+  "dia": "seg 11/01",
+  "ne": "REC",
+  "pp": 1062,
+  "conf": true
+ },
+ {
+  "tipo": "celula",
+  "serie": "r.volta",
+  "d": "2027-01-12",
+  "dia": "ter 12/01",
+  "ne": "REC",
+  "pp": 1210,
+  "conf": true
  },
  {
   "tipo": "celula",
@@ -975,7 +1010,7 @@
   "d": "2027-01-13",
   "dia": "qua 13/01",
   "ne": "REC",
-  "pp": 932,
+  "pp": 947,
   "conf": true
  },
  {
@@ -983,7 +1018,7 @@
   "grupo": "r",
   "id": "U",
   "nome": "U",
-  "pp": 2044,
+  "pp": 2105,
   "ida": {
    "d": "2026-12-23",
    "orig": "GRU",
@@ -992,7 +1027,7 @@
    "saida": "08:55",
    "chegada": "14:35",
    "tipo": "escala 0h45",
-   "pp": 1112,
+   "pp": 1158,
    "vend": "CIA Gol",
    "link": "https://www.google.com/travel/flights/booking?tfs=CBwQAhp0EgoyMDI2LTEyLTIzIiAKA0dSVRIKMjAyNi0xMi0yMxoDRkVOKgJHMzIEMTc3NCIgCgNGRU4SCjIwMjYtMTItMjMaA1JFQyoCRzMyBDE3NzdqBwgBEgNHUlVqBwgBEgNDR0hqBwgBEgNWQ1ByBwgBEgNSRUNAAUABQAFAAUgBcAGCAQsI____________AZgBAg&hl=pt-BR&gl=BR&curr=BRL",
    "dia": "qua 23/12"
@@ -1005,9 +1040,9 @@
    "saida": "03:30",
    "chegada": "06:55",
    "tipo": "direto",
-   "pp": 932,
-   "vend": "MaxMilhas",
-   "link": "https://www.maxmilhas.com.br/busca-passagens-aereas/OW/REC/GRU/2027-01-13/4/0/0/EC",
+   "pp": 947,
+   "vend": "Vai de Promo",
+   "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/RECGRU270113/4/0/0/Y/",
    "dia": "qua 13/01"
   },
   "juntas": null
