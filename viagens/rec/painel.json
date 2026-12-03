@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-03 16:27",
+  "quando": "2026-12-03 17:28",
   "alerta": null,
   "ordem": [
    "REC"
@@ -37,9 +37,9 @@
   "fontes": {
    "Google": {
     "buscas": 9,
-    "voos": 287,
-    "conferidos": 11,
-    "ofertas": 11,
+    "voos": 286,
+    "conferidos": 10,
+    "ofertas": 10,
     "bloqueio": null,
     "listas": {
      "vazias": 0,
@@ -47,11 +47,11 @@
      "exemplo": null
     },
     "diretos": {
-     "telas": 11,
-     "lidas": 11
+     "telas": 10,
+     "lidas": 10
     },
     "sem_preco": {},
-    "seg": 43
+    "seg": 42
    },
    "MaxMilhas": {
     "buscas": 8,
@@ -82,7 +82,7 @@
   },
   "taxa_mala": {
    "Gol": 136,
-   "LATAM": 106
+   "LATAM": 109
   },
   "grupos": [
    {
@@ -111,7 +111,7 @@
    "saida": "23:05",
    "chegada": "02:15",
    "tipo": "direto",
-   "pp": 1521,
+   "pp": 1532,
    "vend": "Vai de Promo",
    "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/GRUREC261223/4/0/0/Y/",
    "dia": "qua 23/12"
@@ -122,7 +122,7 @@
   "momento": {
    "sinal": "bom",
    "motivos": [
-    "R$426 acima da média de 7 dias (R$1.095)",
+    "R$434 acima da média de 7 dias (R$1.098)",
     "para o Google, preço baixo (a rota costuma ficar entre R$2.500 e R$3.625)",
     "faltam 20 dias para o voo"
    ]
@@ -516,6 +516,10 @@
    [
     "2026-12-03 16:27",
     1521
+   ],
+   [
+    "2026-12-03 17:28",
+    1532
    ]
   ]
  },
@@ -534,7 +538,7 @@
   "d": "2026-12-20",
   "dia": "dom 20/12",
   "ne": "REC",
-  "pp": 2143,
+  "pp": 2230,
   "conf": true
  },
  {
@@ -561,7 +565,7 @@
   "d": "2026-12-23",
   "dia": "qua 23/12",
   "ne": "REC",
-  "pp": 1521,
+  "pp": 1532,
   "conf": true
  },
  {
@@ -1044,7 +1048,7 @@
   "d": "2027-01-11",
   "dia": "seg 11/01",
   "ne": "REC",
-  "pp": 1323,
+  "pp": 1285,
   "conf": true
  },
  {
@@ -1070,7 +1074,7 @@
   "grupo": "r",
   "id": "U",
   "nome": "U",
-  "pp": 2421,
+  "pp": 2432,
   "ida": {
    "d": "2026-12-23",
    "orig": "GRU",
@@ -1079,7 +1083,7 @@
    "saida": "23:05",
    "chegada": "02:15",
    "tipo": "direto",
-   "pp": 1521,
+   "pp": 1532,
    "vend": "Vai de Promo",
    "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/GRUREC261223/4/0/0/Y/",
    "dia": "qua 23/12"
@@ -1101,7 +1105,7 @@
    "pp": 2315,
    "vend": "Zupper",
    "link": "https://www.zupper.com.br/resultados?type=roundTrip&adultQty=4&childrenQty=0&infantQty=0&onlyBusinessClass=false&slices=%5B%7B%22originAirport%22%3A%22GRU%22%2C%22destinationAirport%22%3A%22REC%22%2C%22departureDate%22%3A%222026-12-23%22%7D%2C%7B%22originAirport%22%3A%22REC%22%2C%22destinationAirport%22%3A%22CGH%22%2C%22departureDate%22%3A%222027-01-12%22%7D%5D",
-   "economia": 106,
+   "economia": 117,
    "mesmos": true,
    "ida": {
     "d": "2026-12-23",
