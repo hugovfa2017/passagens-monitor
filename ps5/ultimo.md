@@ -1,8 +1,8 @@
-# PS5 — última varredura: 2026-12-04 15:17 (hora de Brasília)
+# PS5 — última varredura: 2026-12-04 15:50 (hora de Brasília)
 
-**Mais barato agora:** PS5 com leitor de disco por R$ 3.955 na Shopee · confira se é a versão nacional, visto em 5 lugares, postado há 1h
+**Mais barato agora:** PS5 com leitor de disco por R$ 3.955 na Shopee · confira se é a versão nacional, visto em 5 lugares, postado há 2h
 
-- **PS5 com leitor de disco**: R$ 3.955 na Shopee · confira se é a versão nacional, visto em 5 lugares, postado há 1h
+- **PS5 com leitor de disco**: R$ 3.955 na Shopee · confira se é a versão nacional, visto em 5 lugares, postado há 2h
 - **PS5 Digital**: R$ 4.122,93 na Magazine Luiza com cupom CUPOMAPPNATALINO · visto em 4 lugares, postado há 3h
    sem cupom: R$ 4.298 na Amazon
 - **PS5 Pro**: R$ 7.999 na KaBuM! · à vista no Pix, visto em 2 lugares
@@ -11,7 +11,7 @@
 
 Nenhum alerta nesta varredura.
 
-Telegram: TELEGRAM_ENVIADO
+Telegram: sem mensagem nesta varredura
 
 ## Cupons para testar no carrinho (não confirmados para console)
 
@@ -23,13 +23,17 @@ Telegram: TELEGRAM_ENVIADO
 
 ## À parte: importado
 
-- PS5 com leitor de disco: R$ 5.224,90 na Amazon · à vista
-- PS5 com leitor de disco: R$ 5.699,90 na Amazon · à vista
+- PS5 Digital: R$ 4.844,90 na Amazon
+- PS5 Digital: R$ 5.034,90 na Amazon
+- PS5 com leitor de disco: R$ 5.224,90 na Amazon · visto em 2 lugares
+- PS5 com leitor de disco: R$ 5.699,90 na Amazon · visto em 2 lugares
+- PS5 com leitor de disco: R$ 5.699,90 na Amazon
+- PS5 Digital: R$ 6.999,90 na Amazon
 
 ## Fontes
 
 - KaBuM!: ok, 30 itens
-- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 25 de 31 buscas hoje
+- Amazon: ok, 43 itens · barrada em 25 de 32 buscas hoje
 - Americanas: ok, 14 itens
 - Fast Shop: ok, 5 itens
 - Webcontinental: ok, 50 itens
@@ -37,10 +41,10 @@ Telegram: TELEGRAM_ENVIADO
 - Zoom: ok, 26 itens
 - Promobit: ok, 12 itens
 - Gatry: ok, 0 itens (40 ofertas no feed)
-- Telegram: ok, 45 itens (23 de 23 canais)
+- Telegram: ok, 37 itens (23 de 23 canais)
 - Leilões: ok, 0 itens (3 de 3 sites)
 
-Descartados: 124 não é console PS5, 4 preço fora da faixa de PS5 com leitor de disco
+Descartados: 155 não é console PS5, 6 preço fora da faixa de PS5 com leitor de disco
 
 Painel: https://hugovfa2017.github.io/passagens-monitor/ps5/
 
