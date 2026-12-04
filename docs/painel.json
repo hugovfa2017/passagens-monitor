@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-03 23:21",
+  "quando": "2026-12-04 00:21",
   "alerta": null,
   "ordem": [
    "FOR",
@@ -66,8 +66,8 @@
    "Google": {
     "buscas": 19,
     "voos": 409,
-    "conferidos": 11,
-    "ofertas": 11,
+    "conferidos": 12,
+    "ofertas": 12,
     "bloqueio": null,
     "listas": {
      "vazias": 0,
@@ -75,23 +75,23 @@
      "exemplo": null
     },
     "diretos": {
-     "telas": 10,
-     "lidas": 10
+     "telas": 12,
+     "lidas": 12
     },
     "sem_preco": {},
-    "seg": 55
-   },
-   "MaxMilhas": {
-    "buscas": 9,
-    "com_voo": 8
+    "seg": 49
    },
    "Vai de Promo": {
-    "buscas": 8,
+    "buscas": 9,
+    "com_voo": 9
+   },
+   "MaxMilhas": {
+    "buscas": 10,
     "com_voo": 8
    },
    "Zupper": {
-    "buscas": 8,
-    "com_voo": 7
+    "buscas": 9,
+    "com_voo": 9
    },
    "123milhas": {
     "buscas": 4,
@@ -110,7 +110,7 @@
   },
   "taxa_mala": {
    "Gol": 119,
-   "LATAM": 102
+   "LATAM": 91
   },
   "grupos": [
    {
@@ -151,7 +151,7 @@
    "sinal": "acompanhar",
    "motivos": [
     "R$60 acima do menor de 7 dias (R$316)",
-    "para o Google, preço baixo (a rota costuma ficar entre R$730 e R$2.550)",
+    "para o Google, preço baixo (a rota costuma ficar entre R$830 e R$3.050)",
     "R$26 acima do alvo (R$350)"
    ]
   },
@@ -606,7 +606,7 @@
   "d": "2027-02-11",
   "dia": "qui 11/02",
   "ne": "NAT",
-  "pp": 710,
+  "pp": 850,
   "conf": false
  },
  {
@@ -678,7 +678,7 @@
   "d": "2027-02-14",
   "dia": "dom 14/02",
   "ne": "JDO",
-  "pp": 675,
+  "pp": 677,
   "conf": false
  },
  {
@@ -885,7 +885,7 @@
   "d": "2027-02-22",
   "dia": "seg 22/02",
   "ne": "JDO",
-  "pp": 398,
+  "pp": 376,
   "conf": true
  },
  {
@@ -912,8 +912,8 @@
   "d": "2027-02-23",
   "dia": "ter 23/02",
   "ne": "JDO",
-  "pp": 376,
-  "conf": true
+  "pp": 435,
+  "conf": false
  },
  {
   "tipo": "celula",
@@ -939,7 +939,7 @@
   "d": "2027-02-24",
   "dia": "qua 24/02",
   "ne": "JDO",
-  "pp": 424,
+  "pp": 376,
   "conf": true
  },
  {
@@ -966,7 +966,7 @@
   "d": "2027-02-25",
   "dia": "qui 25/02",
   "ne": "JDO",
-  "pp": 424,
+  "pp": 376,
   "conf": true
  },
  {
@@ -984,7 +984,7 @@
   "d": "2027-02-25",
   "dia": "qui 25/02",
   "ne": "NAT",
-  "pp": 899,
+  "pp": 909,
   "conf": false
  },
  {
@@ -1021,7 +1021,7 @@
   "dia": "sáb 27/02",
   "ne": "JDO",
   "pp": 424,
-  "conf": false
+  "conf": true
  },
  {
   "tipo": "celula",
@@ -1048,7 +1048,7 @@
   "dia": "dom 28/02",
   "ne": "JDO",
   "pp": 424,
-  "conf": false
+  "conf": true
  },
  {
   "tipo": "celula",
