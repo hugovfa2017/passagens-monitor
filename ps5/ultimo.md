@@ -1,10 +1,9 @@
-# PS5 — última varredura: 2026-12-03 23:50 (hora de Brasília)
+# PS5 — última varredura: 2026-12-04 00:17 (hora de Brasília)
 
 **Mais barato agora:** PS5 Digital por R$ 4.355,02 na Magazine Luiza · à vista, visto em 2 lugares
 
-- **PS5 com leitor de disco**: R$ 4.742 no Mercado Livre · cartão Mercado Pago, visto em 2 lugares, postado há 4h
+- **PS5 com leitor de disco**: R$ 4.742 no Mercado Livre · cartão Mercado Pago, visto em 2 lugares, postado há 5h
 - **PS5 Digital**: R$ 4.355,02 na Magazine Luiza · à vista, visto em 2 lugares
-   não confirmada: R$ 4.052 na Aliexpress com cupom AFFBF08 · a partir de, confira se é a versão nacional, parcelado, postado há 12h
 - **PS5 Pro**: R$ 7.999 na KaBuM! · à vista no Pix, visto em 2 lugares
 
 ## Alertas
@@ -19,6 +18,7 @@ Telegram: sem mensagem nesta varredura
 - Amazon: `INFLUPRIME` (Garanta R$150 OFF em todo o site com cupom #Amazon) → PS5 Digital de R$ 4.364,02 por ~R$ 4.214,02
 - KaBuM!: `MORDIDA1000` (R$ 1.000 OFF em hardwares e PCs gamers com cupom KaBuM!) → PS5 Digital de R$ 4.364,03 por ~R$ 3.364,03; `TOMA10` (Cupom KaBuM!: 10% OFF em todo o site) → PS5 Digital de R$ 4.364,03 por ~R$ 3.927,63; `SENSASEIS` (6% OFF em eletrônicos e hardware com cupom KaBuM!) → PS5 Digital de R$ 4.364,03 por ~R$ 4.102,19; `TONOKABUM` (Cupom de desconto KaBuM!: 5% OFF em eletrônicos e hardware) → PS5 Digital de R$ 4.364,03 por ~R$ 4.145,83; `PLAY100` (R$ 100 OFF em consoles e games com cupom KaBuM!) → PS5 Digital de R$ 4.364,03 por ~R$ 4.264,03
 - Americanas: `PROMOBIT` (Cupom de desconto Americanas: R$ 250 OFF em todo o site) → PS5 Digital de R$ 4.502,05 por ~R$ 4.252,05
+- Mercado Livre: `CONECTAMELI` (10% OFF em compras acima de R$199, limite de R$150 Cupom: «CONECTAMELI)
 
 ## À parte: importado
 
@@ -32,7 +32,7 @@ Telegram: sem mensagem nesta varredura
 ## Fontes
 
 - KaBuM!: ok, 30 itens
-- Amazon: ok, 43 itens · barrada em 17 de 48 buscas hoje
+- Amazon: ok, 55 itens
 - Americanas: ok, 14 itens
 - Fast Shop: ok, 5 itens
 - Webcontinental: ok, 50 itens
@@ -43,7 +43,7 @@ Telegram: sem mensagem nesta varredura
 - Telegram: ok, 40 itens (23 de 23 canais)
 - Leilões: ok, 0 itens (3 de 3 sites)
 
-Descartados: 156 não é console PS5, 5 preço fora da faixa de PS5 com leitor de disco
+Descartados: 167 não é console PS5, 7 preço fora da faixa de PS5 com leitor de disco
 
 Painel: https://hugovfa2017.github.io/passagens-monitor/ps5/
 
