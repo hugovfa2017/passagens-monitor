@@ -834,29 +834,34 @@ def _teste():
                 os.environ['TELEGRAM_TOKEN'] = tk
                 bot_passagens['particular'] = True
                 assert _chats() == ['111111111']
-                # viagem de outra pessoa, com bot próprio: só quem se inscreveu nele recebe; o dono, só no teste
+                # viagem de outra pessoa, com bot próprio (nenhuma cadastrada hoje; bot de mentira): só quem se inscreveu nele
+                # recebe; o dono, só no teste
                 tk2 = '555555555:' + 'R' * 35
-                os.makedirs(os.path.join(d, 'viagens', 'rec'))
-                atendimento.gravar_inscritos(tk2, os.path.join(d, 'viagens', 'rec', 'assinantes.cif'), ['444444444'])
-                configurar({'bot': 'rec', 'painel': 'rec/'})
+                atendimento.BOTS.append(dict(chave='outra', nome='outra viagem', token='TELEGRAM_TOKEN_OUTRA', dono_recebe=False,
+                                             arquivo=os.path.join('viagens', 'outra', 'assinantes.cif'),
+                                             fixos=lambda: atendimento._ids('TELEGRAM_CHAT_ID')[:1], sobre='', descricao=''))
+                os.makedirs(os.path.join(d, 'viagens', 'outra'))
+                atendimento.gravar_inscritos(tk2, os.path.join(d, 'viagens', 'outra', 'assinantes.cif'), ['444444444'])
+                configurar({'bot': 'outra', 'painel': 'outra/'})
                 assert _token() == '' and _chats() == []      # sem o segredo do bot dela, não há token nem como abrir a lista
                 assert telegram('oi', _envio=lambda t, c: None) == 'TELEGRAM_NAO_CONFIGURADO'
-                os.environ['TELEGRAM_TOKEN_REC'] = tk2
+                os.environ['TELEGRAM_TOKEN_OUTRA'] = tk2
                 assert _token() == tk2 and _chats() == ['444444444'] and _chats(so_dono=True) == ['111111111']
-                os.rename(os.path.join(d, 'viagens', 'rec', 'assinantes.cif'), os.path.join(d, 'viagens', 'rec', 'fora.cif'))
+                os.rename(os.path.join(d, 'viagens', 'outra', 'assinantes.cif'), os.path.join(d, 'viagens', 'outra', 'fora.cif'))
                 assert telegram('oi', _envio=lambda t, c: None).startswith('TELEGRAM_SEM_INSCRITOS')   # bot certo, ninguém inscrito ainda
-                os.rename(os.path.join(d, 'viagens', 'rec', 'fora.cif'), os.path.join(d, 'viagens', 'rec', 'assinantes.cif'))
+                os.rename(os.path.join(d, 'viagens', 'outra', 'fora.cif'), os.path.join(d, 'viagens', 'outra', 'assinantes.cif'))
                 foram = []
                 assert telegram('oi', _envio=lambda t, c: foram.append((t, c['chat_id']))) == 'TELEGRAM_ENVIADO' and foram == [(tk2, '444444444')]
-                assert PAINEL_URL == 'https://hugovfa2017.github.io/passagens-monitor/rec/' and PAINEL_BOTAO[0]['url'] == PAINEL_URL
+                assert PAINEL_URL == 'https://hugovfa2017.github.io/passagens-monitor/outra/' and PAINEL_BOTAO[0]['url'] == PAINEL_URL
                 configurar({})
                 assert BOT == 'passagens' and _token() == tk and PAINEL_URL == PAINEL_BASE and _chats() == ['111111111']
             finally:
                 AQUI = aqui_real
+                atendimento.BOTS[:] = [x for x in atendimento.BOTS if x['chave'] != 'outra']
     finally:
         bot_passagens['particular'] = True
         configurar({})
-        os.environ.pop('TELEGRAM_TOKEN_REC', None)
+        os.environ.pop('TELEGRAM_TOKEN_OUTRA', None)
         os.environ.pop('TELEGRAM_CHAT_ID', None)
         os.environ.pop('TELEGRAM_TOKEN', None) if antes is None else os.environ.update(TELEGRAM_TOKEN=antes)
     _teste_registro()
