@@ -1,4 +1,4 @@
-# PS5 — última varredura: 2026-12-04 16:17 (hora de Brasília)
+# PS5 — última varredura: 2026-12-04 16:50 (hora de Brasília)
 
 **Mais barato agora:** PS5 com leitor de disco por R$ 3.955 na Shopee · confira se é a versão nacional, visto em 5 lugares, postado há 2h
 
@@ -29,18 +29,18 @@ Telegram: sem mensagem nesta varredura
 ## Fontes
 
 - KaBuM!: ok, 30 itens
-- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 26 de 33 buscas hoje
+- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 27 de 34 buscas hoje
 - Americanas: ok, 14 itens
 - Fast Shop: ok, 5 itens
-- Webcontinental: ok, 50 itens
+- Webcontinental: ok, 49 itens
 - Bemol: ok, 4 itens
 - Zoom: ok, 26 itens
-- Promobit: ok, 12 itens
+- Promobit: ok, 11 itens
 - Gatry: ok, 0 itens (40 ofertas no feed)
-- Telegram: ok, 37 itens (23 de 23 canais)
+- Telegram: ok, 38 itens (23 de 23 canais)
 - Leilões: ok, 0 itens (3 de 3 sites)
 
-Descartados: 133 não é console PS5, 4 preço fora da faixa de PS5 com leitor de disco
+Descartados: 132 não é console PS5, 4 preço fora da faixa de PS5 com leitor de disco
 
 Painel: https://hugovfa2017.github.io/passagens-monitor/ps5/
 
