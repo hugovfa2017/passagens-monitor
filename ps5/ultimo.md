@@ -1,10 +1,10 @@
-# PS5 — última varredura: 2026-12-04 13:17 (hora de Brasília)
+# PS5 — última varredura: 2026-12-04 13:50 (hora de Brasília)
 
-**Mais barato agora:** PS5 com leitor de disco por R$ 3.955 na Shopee · confira se é a versão nacional, visto em 5 lugares, postado há 0h
+**Mais barato agora:** PS5 com leitor de disco por R$ 3.955 na Shopee · confira se é a versão nacional, visto em 4 lugares, postado há 1h
 
-- **PS5 com leitor de disco**: R$ 3.955 na Shopee · confira se é a versão nacional, visto em 5 lugares, postado há 0h
+- **PS5 com leitor de disco**: R$ 3.955 na Shopee · confira se é a versão nacional, visto em 4 lugares, postado há 1h
 - **PS5 Digital**: R$ 4.122,93 na Magazine Luiza com cupom CUPOMAPPNATALINO · visto em 4 lugares, postado há 1h
-   sem cupom: R$ 4.364,03 na Amazon
+   sem cupom: R$ 4.298 na Amazon
 - **PS5 Pro**: R$ 7.999 na KaBuM! · à vista no Pix, visto em 2 lugares
 
 ## Alertas
@@ -29,15 +29,15 @@ Telegram: sem mensagem nesta varredura
 ## Fontes
 
 - KaBuM!: ok, 30 itens
-- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 21 de 27 buscas hoje
+- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 22 de 28 buscas hoje
 - Americanas: ok, 14 itens
 - Fast Shop: ok, 5 itens
-- Webcontinental: ok, 50 itens
+- Webcontinental: ok, 49 itens
 - Bemol: ok, 4 itens
 - Zoom: ok, 26 itens
 - Promobit: ok, 12 itens
 - Gatry: ok, 0 itens (40 ofertas no feed)
-- Telegram: ok, 42 itens (23 de 23 canais)
+- Telegram: ok, 44 itens (23 de 23 canais)
 - Leilões: ok, 0 itens (3 de 3 sites)
 
 Descartados: 117 não é console PS5, 3 preço fora da faixa de PS5 com leitor de disco
