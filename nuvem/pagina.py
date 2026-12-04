@@ -107,7 +107,7 @@ def gerar(dados=RAIZ, destino=DOCS):
 
 if __name__ == '__main__':
     # python nuvem/pagina.py                       -> docs/ (viagem principal)
-    # python nuvem/pagina.py --viagem viagens/rec  -> docs/rec/ (a página de cada viagem fica na subpasta com o nome dela)
+    # python nuvem/pagina.py --viagem viagens/<pasta>  -> docs/<pasta>/ (a página de cada viagem fica na subpasta com o nome dela)
     if '--viagem' in sys.argv:
         pasta = sys.argv[sys.argv.index('--viagem') + 1]
         gerar(os.path.join(RAIZ, pasta), os.path.join(DOCS, os.path.basename(pasta.rstrip('/'))))

@@ -15,7 +15,7 @@ manda nada e não mexe no histórico.
 
 Uso: python nuvem/rodar.py           (roda tudo e registra)
      python nuvem/rodar.py --rapida  (só o Google; avisa se algum preço caiu)
-     python nuvem/rodar.py --viagem viagens/rec [--rapida]   (outra viagem: viagem.json, histórico e painel na pasta dela)
+     python nuvem/rodar.py --viagem viagens/<pasta> [--rapida]   (outra viagem: viagem.json, histórico e painel na pasta dela)
      python nuvem/rodar.py --teste   (auto-checagem das etapas, sem navegador)
 """
 import asyncio, json, os, re, sys, time

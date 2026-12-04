@@ -41,12 +41,6 @@ BOTS = [
          fixos=lambda: _ids('TELEGRAM_CHAT_ID'), particular=True,
          sobre='Chega uma mensagem por hora com os preços; ela só toca quando um preço fica abaixo do alvo ou bate o menor já visto.',
          descricao='Avisos de preço de passagens. Este bot é particular: os alertas vão só para o dono do monitor.'),
-    # viagem de outra pessoa (viagens/rec): bot próprio; o dono administra e quem se inscreve pelo /start recebe
-    dict(chave='rec', nome='monitor de passagens São Paulo–Recife', token='TELEGRAM_TOKEN_REC',
-         arquivo=os.path.join('viagens', 'rec', 'assinantes.cif'), fixos=lambda: _ids('TELEGRAM_CHAT_ID')[:1], dono_recebe=False,
-         sobre='Chega uma mensagem por hora com os preços da ida e da volta; ela só toca quando um preço bate o menor já visto.',
-         descricao='Avisos de preço de passagens São Paulo–Recife. Toque em Iniciar para receber: a confirmação chega em poucos '
-                   'minutos. Para parar, mande /sair.'),
     dict(chave='ps5', nome='buscador de PS5', token='TELEGRAM_TOKEN_PS5', arquivo=os.path.join('ps5', 'assinantes.cif'),
          fixos=lambda: _ids('TELEGRAM_CHAT_ID_PS5') or _ids('TELEGRAM_CHAT_ID')[:1],
          sobre='A busca roda de 30 em 30 minutos. O aviso toca quando um PS5 fica abaixo do alvo ou bate o menor preço já visto; '
@@ -440,7 +434,7 @@ def _teste():
     textos = [(c, t) for c, t, _ in e['enviado']]
     assert r['inscritos'] == ['222222222'] and textos[0][0] == D[0] and textos[0][1].startswith('🛠') and textos[1][1].startswith('✅ Pronto')
     assert '1 da lista fixa e 1 pelo /start' in textos[2][1] and 'Inscrição nova' in textos[3][1] and textos[3][0] == D[0], textos
-    assert config_bot('rec')['dono_recebe'] is False and config_bot('rec')['token'] == 'TELEGRAM_TOKEN_REC' and config_bot('nada') is None
+    assert config_bot('nada') is None
 
     # ---- lista cheia: não inscreve
     api, e = bot([msg(1, maria)])
@@ -472,8 +466,7 @@ def _teste():
             api2, e2 = bot([msg(3, maria), msg(4, grupo, '/start@Ps5Bot')])
             api_de = lambda token: {tk: api1, outro: api2}[token]
             linhas = rodar(pasta=d, api_de=api_de)
-            # o bot da viagem de outra pessoa ainda não tem token: é pulado, e os outros seguem
-            assert linhas == ['passagens: mensagens=1 novos=0 saidas=2 recebem=1 falhas=0', 'rec: sem token',
+            assert linhas == ['passagens: mensagens=1 novos=0 saidas=2 recebem=1 falhas=0',
                               'ps5: mensagens=3 novos=2 saidas=0 recebem=3 falhas=0'], linhas
             assert inscritos(tk, os.path.join(d, 'assinantes.cif')) == [] and e1['enviado'][0][1].startswith('🔒')
             assert inscritos(outro, os.path.join(d, 'ps5', 'assinantes.cif')) == ['222222222', '-1001234567890']
@@ -483,11 +476,11 @@ def _teste():
             assert not e1['fila'] and not e2['fila'] and confirmar(api_de=api_de) == ['nada a confirmar']
             antes = open(os.path.join(d, 'assinantes.cif')).read()
             linhas = rodar(pasta=d, api_de=api_de)
-            assert linhas == ['passagens: ninguém escreveu (recebem: 1)', 'rec: sem token', 'ps5: ninguém escreveu (recebem: 3)'], linhas
+            assert linhas == ['passagens: ninguém escreveu (recebem: 1)', 'ps5: ninguém escreveu (recebem: 3)'], linhas
             assert open(os.path.join(d, 'assinantes.cif')).read() == antes and e1['ajustes'] == 2 and len(e1['enviado']) == 1
             # sem o token de um bot, ele é pulado e o outro segue
             os.environ.pop('TELEGRAM_TOKEN_PS5')
-            assert rodar(pasta=d, api_de=api_de)[2] == 'ps5: sem token'
+            assert rodar(pasta=d, api_de=api_de)[1] == 'ps5: sem token'
     finally:
         os.environ.clear()
         os.environ.update(ambiente)
