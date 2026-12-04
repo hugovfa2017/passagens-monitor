@@ -1,8 +1,8 @@
-# PS5 — última varredura: 2026-12-03 20:50 (hora de Brasília)
+# PS5 — última varredura: 2026-12-03 21:17 (hora de Brasília)
 
 **Mais barato agora:** PS5 Digital por R$ 4.355,02 na Magazine Luiza · à vista, visto em 2 lugares
 
-- **PS5 com leitor de disco**: R$ 4.742 no Mercado Livre · cartão Mercado Pago, visto em 2 lugares, postado há 1h
+- **PS5 com leitor de disco**: R$ 4.742 no Mercado Livre · cartão Mercado Pago, visto em 2 lugares, postado há 2h
    não confirmada: R$ 4.521,75 na Magazine Luiza com cupom NEGOCIUN100 · postado há 10h
 - **PS5 Digital**: R$ 4.355,02 na Magazine Luiza · à vista, visto em 2 lugares
    não confirmada: R$ 4.052 na Aliexpress com cupom AFFBF08 · a partir de, confira se é a versão nacional, parcelado, postado há 9h
@@ -23,22 +23,21 @@ Telegram: sem mensagem nesta varredura
 
 ## À parte: importado
 
-- PS5 Digital: R$ 4.654,90 na Amazon
 - PS5 Digital: R$ 4.844,90 na Amazon
-- PS5 com leitor de disco: R$ 5.224,90 na Amazon
-- PS5 com leitor de disco: R$ 5.499,90 na Amazon · à vista
+- PS5 Digital: R$ 4.844,90 na Amazon
+- PS5 com leitor de disco: R$ 5.224,90 na Amazon · visto em 2 lugares
 - PS5 com leitor de disco: R$ 5.699,90 na Amazon · visto em 2 lugares
 - PS5 com leitor de disco: R$ 5.699,90 na Amazon
 
 ## Fontes
 
 - KaBuM!: ok, 30 itens
-- Amazon: ok, 42 itens · barrada em 15 de 42 buscas hoje
+- Amazon: ok, 42 itens · barrada em 15 de 43 buscas hoje
 - Americanas: ok, 14 itens
 - Fast Shop: ok, 5 itens
 - Webcontinental: ok, 50 itens
 - Bemol: ok, 4 itens
-- Zoom: ok, 25 itens
+- Zoom: ok, 26 itens
 - Promobit: ok, 11 itens
 - Gatry: ok, 0 itens (40 ofertas no feed)
 - Telegram: ok, 44 itens (23 de 23 canais)
