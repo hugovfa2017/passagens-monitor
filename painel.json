@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-04 17:22",
+  "quando": "2026-12-04 18:22",
   "alerta": "🔥 Hora de comprar: H, volta R$343 (alvo R$350)\nCom 7+ dias de antecedência, dá para desistir em até 24 h sem custo (ANAC). Prefira emissão imediata.",
   "ordem": [
    "FOR",
@@ -65,21 +65,21 @@
   "fontes": {
    "Google": {
     "buscas": 19,
-    "voos": 437,
+    "voos": 416,
     "conferidos": 11,
     "ofertas": 11,
     "bloqueio": null,
     "listas": {
-     "vazias": 0,
-     "repetidas": 3,
+     "vazias": 1,
+     "repetidas": 6,
      "exemplo": "dos | Pesquisa de voo | Só ida | 1 | Econômica | Fortaleza FOR · Mossoró MVF · Juazeiro do Norte JDO · Natal NAT | São Paulo GRU CGH · Campinas VCP | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca |  @ /travel/flights/search"
     },
     "diretos": {
      "telas": 11,
-     "lidas": 10
+     "lidas": 11
     },
     "sem_preco": {},
-    "seg": 111
+    "seg": 87
    },
    "Vai de Promo": {
     "buscas": 8,
@@ -672,8 +672,8 @@
   "serie": "h.depois",
   "d": "2027-02-13",
   "dia": "sáb 13/02",
-  "ne": "FOR",
-  "pp": 833,
+  "ne": "NAT",
+  "pp": 861,
   "conf": false
  },
  {
@@ -681,8 +681,8 @@
   "serie": "h.depois",
   "d": "2027-02-13",
   "dia": "sáb 13/02",
-  "ne": "NAT",
-  "pp": 904,
+  "ne": "FOR",
+  "pp": 923,
   "conf": false
  },
  {
@@ -823,33 +823,6 @@
  {
   "tipo": "celula",
   "serie": "h.depois",
-  "d": "2027-02-19",
-  "dia": "sex 19/02",
-  "ne": "JDO",
-  "pp": 386,
-  "conf": true
- },
- {
-  "tipo": "celula",
-  "serie": "h.depois",
-  "d": "2027-02-19",
-  "dia": "sex 19/02",
-  "ne": "FOR",
-  "pp": 635,
-  "conf": false
- },
- {
-  "tipo": "celula",
-  "serie": "h.depois",
-  "d": "2027-02-19",
-  "dia": "sex 19/02",
-  "ne": "NAT",
-  "pp": 955,
-  "conf": false
- },
- {
-  "tipo": "celula",
-  "serie": "h.depois",
   "d": "2027-02-20",
   "dia": "sáb 20/02",
   "ne": "JDO",
@@ -863,7 +836,7 @@
   "dia": "sáb 20/02",
   "ne": "FOR",
   "pp": 505,
-  "conf": false
+  "conf": true
  },
  {
   "tipo": "celula",
@@ -880,7 +853,7 @@
   "d": "2027-02-21",
   "dia": "dom 21/02",
   "ne": "JDO",
-  "pp": 424,
+  "pp": 374,
   "conf": true
  },
  {
@@ -942,8 +915,8 @@
   "serie": "h.depois",
   "d": "2027-02-23",
   "dia": "ter 23/02",
-  "ne": "JDO",
-  "pp": 677,
+  "ne": "NAT",
+  "pp": 650,
   "conf": false
  },
  {
@@ -951,8 +924,8 @@
   "serie": "h.depois",
   "d": "2027-02-23",
   "dia": "ter 23/02",
-  "ne": "NAT",
-  "pp": 1036,
+  "ne": "JDO",
+  "pp": 677,
   "conf": false
  },
  {
