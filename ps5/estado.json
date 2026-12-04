@@ -253,7 +253,7 @@
    "ressalvas": [],
    "id": "promobit-3292744",
    "publicado": "2026-12-03T21:18:20-0300",
-   "idade_h": 14.0
+   "idade_h": 14.5
   },
   "promobit-3292745": {
    "fonte": "Promobit",
@@ -287,7 +287,7 @@
    "ressalvas": [],
    "id": "promobit-3292857",
    "publicado": "2026-12-03T22:14:48-0300",
-   "idade_h": 13.0
+   "idade_h": 13.6
   },
   "promobit-3292844": {
    "fonte": "Promobit",
@@ -304,7 +304,7 @@
    "ressalvas": [],
    "id": "promobit-3292844",
    "publicado": "2026-12-03T22:07:05-0300",
-   "idade_h": 13.2
+   "idade_h": 13.7
   },
   "promobit-3292798": {
    "fonte": "Promobit",
@@ -321,7 +321,7 @@
    "ressalvas": [],
    "id": "promobit-3292798",
    "publicado": "2026-12-03T21:46:12-0300",
-   "idade_h": 13.5
+   "idade_h": 14.1
   },
   "promobit-3292946": {
    "fonte": "Promobit",
@@ -338,7 +338,7 @@
    "ressalvas": [],
    "id": "promobit-3292946",
    "publicado": "2026-12-03T23:01:54-0300",
-   "idade_h": 12.3
+   "idade_h": 12.8
   },
   "promobit-3292978": {
    "fonte": "Promobit",
@@ -355,7 +355,7 @@
    "ressalvas": [],
    "id": "promobit-3292978",
    "publicado": "2026-12-03T23:33:05-0300",
-   "idade_h": 11.7
+   "idade_h": 12.3
   },
   "promobit-3292975": {
    "fonte": "Promobit",
@@ -372,7 +372,7 @@
    "ressalvas": [],
    "id": "promobit-3292975",
    "publicado": "2026-12-03T23:29:03-0300",
-   "idade_h": 11.8
+   "idade_h": 12.4
   },
   "tg-meups4/56457-0": {
    "fonte": "Telegram",
@@ -391,7 +391,7 @@
    "publicado": "2026-12-04T07:58:55-0300",
    "canal": "MeuPlayStation",
    "preco_de": null,
-   "idade_h": 3.3
+   "idade_h": 3.9
   },
   "promobit-3293256": {
    "fonte": "Promobit",
@@ -408,7 +408,7 @@
    "ressalvas": [],
    "id": "promobit-3293256",
    "publicado": "2026-12-04T08:46:47-0300",
-   "idade_h": 2.5
+   "idade_h": 3.1
   },
   "tg-jogobarato/113733-0": {
    "fonte": "Telegram",
@@ -427,7 +427,7 @@
    "publicado": "2026-12-04T08:34:12-0300",
    "canal": "Jogo Barato",
    "preco_de": null,
-   "idade_h": 2.7
+   "idade_h": 3.3
   },
   "tg-promobyteacheips5/7085-0": {
    "fonte": "Telegram",
@@ -448,7 +448,7 @@
    "publicado": "2026-12-04T10:01:25-0300",
    "canal": "Promobyte Achei PS5",
    "preco_de": null,
-   "idade_h": 1.3
+   "idade_h": 1.8
   },
   "promobit-3293771": {
    "fonte": "Promobit",
@@ -465,7 +465,77 @@
    "ressalvas": [],
    "id": "promobit-3293771",
    "publicado": "2026-12-04T10:37:39-0300",
+   "idade_h": 1.2
+  },
+  "promobit-3294015": {
+   "fonte": "Promobit",
+   "loja": "Mercado Livre",
+   "titulo": "Invincible Vs Edição Colecionador PS5",
+   "preco": 494.99,
+   "link": "https://www.promobit.com.br/oferta/invincible-vs-edicao-colecionador-ps5-3294015/",
+   "tipo": "postada",
+   "origem": "promobit",
+   "cupom": "PROMOTECHCASA",
+   "cupom_origem": "postado",
+   "preco_sem_cupom": null,
+   "obs": "postado no Promobit",
+   "ressalvas": [],
+   "id": "promobit-3294015",
+   "publicado": "2026-12-04T11:45:04-0300",
+   "idade_h": 0.1
+  },
+  "promobit-3293885": {
+   "fonte": "Promobit",
+   "loja": "Mercado Livre",
+   "titulo": "Digimon Story Time Stranger Ps5 Midia Fisica",
+   "preco": 269.97,
+   "link": "https://www.promobit.com.br/oferta/digimon-story-time-stranger-ps5-midia-fisica-3293885/",
+   "tipo": "postada",
+   "origem": "promobit",
+   "cupom": "PROMOTECHCASA",
+   "cupom_origem": "postado",
+   "preco_sem_cupom": null,
+   "obs": "postado no Promobit",
+   "ressalvas": [],
+   "id": "promobit-3293885",
+   "publicado": "2026-12-04T11:09:21-0300",
    "idade_h": 0.7
+  },
+  "promobit-3293880": {
+   "fonte": "Promobit",
+   "loja": "Mercado Livre",
+   "titulo": "Invincible Vs Collectors Edition Ps5 Midia Fisica",
+   "preco": 494.99,
+   "link": "https://www.promobit.com.br/oferta/invincible-vs-collectors-edition-ps5-midia-fisica-3293880/",
+   "tipo": "postada",
+   "origem": "promobit",
+   "cupom": "PROMOTECHCASA",
+   "cupom_origem": "postado",
+   "preco_sem_cupom": null,
+   "obs": "postado no Promobit",
+   "ressalvas": [],
+   "id": "promobit-3293880",
+   "publicado": "2026-12-04T11:06:42-0300",
+   "idade_h": 0.7
+  },
+  "tg-jogobarato/113761-0": {
+   "fonte": "Telegram",
+   "loja": "Amazon",
+   "titulo": "Bundle Console PlayStation 5 Slim Digital + ASTRO BOT + Gran Turismo 7",
+   "preco": 4364.03,
+   "link": "https://t.me/jogobarato/113761",
+   "tipo": "grupo",
+   "origem": "jogobarato",
+   "cupom": "PLAY100",
+   "cupom_origem": "postado",
+   "preco_sem_cupom": null,
+   "obs": "postado no canal Jogo Barato",
+   "ressalvas": [],
+   "id": "tg-jogobarato/113761-0",
+   "publicado": "2026-12-04T11:30:01-0300",
+   "canal": "Jogo Barato",
+   "preco_de": null,
+   "idade_h": 0.3
   }
  },
  "alertados": {
@@ -513,81 +583,81 @@
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-04",
-   "buscas": 23,
+   "buscas": 24,
    "barradas": 0
   },
   "Amazon": {
-   "falhas": 12,
+   "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-04",
-   "buscas": 23,
+   "buscas": 24,
    "barradas": 18
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-04",
-   "buscas": 23,
+   "buscas": 24,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-04",
-   "buscas": 23,
+   "buscas": 24,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-04",
-   "buscas": 23,
+   "buscas": 24,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-04",
-   "buscas": 23,
+   "buscas": 24,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-04",
-   "buscas": 23,
+   "buscas": 24,
    "barradas": 0
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-04",
-   "buscas": 23,
+   "buscas": 24,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-04",
-   "buscas": 23,
+   "buscas": 24,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-04",
-   "buscas": 23,
+   "buscas": 24,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-04",
-   "buscas": 23,
+   "buscas": 24,
    "barradas": 0
   }
  },
- "ultima": "2026-12-04T11:17:17-03:00",
+ "ultima": "2026-12-04T11:50:26-03:00",
  "pular": [],
  "resumo_dia": "2026-12-04",
  "encerradas": {
@@ -603,14 +673,14 @@
    "loja": "Amazon",
    "modelo": "digital",
    "preco": 4364.03,
-   "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
+   "link": "https://www.amazon.com.br/dp/B0FPGF9J2J",
    "titulo": "PlayStation®5 Slim Digital 825GB – Pacote ASTRO BOT e Gran Turismo 7"
   },
   {
    "loja": "Amazon",
    "modelo": "leitor",
    "preco": 4742.91,
-   "link": "https://www.zoom.com.br/console-de-video-game/playstation-5-slim-1tb-bundle-astro-bot-gran-turismo-7",
+   "link": "https://www.amazon.com.br/dp/B0F8R9NDXC",
    "titulo": "PlayStation®5 Slim Disk - Pacote ASTRO BOT e Gran Turismo 7"
   },
   {
@@ -630,14 +700,14 @@
   {
    "loja": "KaBuM!",
    "modelo": "digital",
-   "preco": 4364.03,
-   "link": "https://www.kabum.com.br/produto/989702/console-sony-playstation-5-ssd-825gb-controle-sem-fio-dualsense-2-jogos-digitais-edicao-digital",
-   "titulo": "Console Sony PlayStation 5, SSD 825GB, Controle Sem Fio DualSense + 2 Jogos Digitais, Edição Digital"
+   "preco": 4407.27,
+   "link": "https://www.kabum.com.br/produto/939944/console-playstation-5-slim-digital-edition-825gb-usb-hdmi-branco",
+   "titulo": "Console Playstation 5 Slim Digital Edition, 825GB, USB, HDMI, Branco"
   },
   {
    "loja": "KaBuM!",
    "modelo": "leitor",
-   "preco": 4999,
+   "preco": 5099,
    "link": "https://www.kabum.com.br/produto/934759/console-sony-playstation-5-com-leitor-de-discos-ssd-1tb-controle-sem-fio-dualsense-2-jogos",
    "titulo": "Console Sony PlayStation 5, Com Leitor de Discos, SSD 1TB, Controle Sem Fio DualSense + 2 Jogos"
   },
