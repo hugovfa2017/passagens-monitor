@@ -1,22 +1,5 @@
 {
  "postadas": {
-  "promobit-3289495": {
-   "fonte": "Promobit",
-   "loja": "Shopee",
-   "titulo": "Sand Land - Playstation 5",
-   "preco": 123.4,
-   "link": "https://www.promobit.com.br/oferta/sand-land-playstation-5-3289495/",
-   "tipo": "postada",
-   "origem": "promobit",
-   "cupom": null,
-   "cupom_origem": null,
-   "preco_sem_cupom": null,
-   "obs": "postado no Promobit",
-   "ressalvas": [],
-   "id": "promobit-3289495",
-   "publicado": "2026-12-02T20:17:04-0300",
-   "idade_h": 25.6
-  },
   "promobit-3289751": {
    "fonte": "Promobit",
    "loja": "Magazine Luiza",
@@ -270,7 +253,7 @@
    "ressalvas": [],
    "id": "promobit-3292137",
    "publicado": "2026-12-03T17:16:01-0300",
-   "idade_h": 14.6
+   "idade_h": 15.0
   },
   "promobit-3292322": {
    "fonte": "Promobit",
@@ -287,7 +270,7 @@
    "ressalvas": [],
    "id": "promobit-3292322",
    "publicado": "2026-12-03T18:01:37-0300",
-   "idade_h": 13.8
+   "idade_h": 14.3
   },
   "promobit-3292493": {
    "fonte": "Promobit",
@@ -304,7 +287,7 @@
    "ressalvas": [],
    "id": "promobit-3292493",
    "publicado": "2026-12-03T19:16:06-0300",
-   "idade_h": 12.6
+   "idade_h": 13.0
   },
   "promobit-3292744": {
    "fonte": "Promobit",
@@ -321,7 +304,7 @@
    "ressalvas": [],
    "id": "promobit-3292744",
    "publicado": "2026-12-03T21:18:20-0300",
-   "idade_h": 10.5
+   "idade_h": 11.0
   },
   "promobit-3292745": {
    "fonte": "Promobit",
@@ -338,7 +321,7 @@
    "ressalvas": [],
    "id": "promobit-3292745",
    "publicado": "2026-12-03T21:18:22-0300",
-   "idade_h": 10.5
+   "idade_h": 11.0
   },
   "promobit-3292857": {
    "fonte": "Promobit",
@@ -355,7 +338,7 @@
    "ressalvas": [],
    "id": "promobit-3292857",
    "publicado": "2026-12-03T22:14:48-0300",
-   "idade_h": 9.6
+   "idade_h": 10.0
   },
   "promobit-3292844": {
    "fonte": "Promobit",
@@ -372,7 +355,7 @@
    "ressalvas": [],
    "id": "promobit-3292844",
    "publicado": "2026-12-03T22:07:05-0300",
-   "idade_h": 9.7
+   "idade_h": 10.2
   },
   "promobit-3292798": {
    "fonte": "Promobit",
@@ -389,7 +372,7 @@
    "ressalvas": [],
    "id": "promobit-3292798",
    "publicado": "2026-12-03T21:46:12-0300",
-   "idade_h": 10.1
+   "idade_h": 10.5
   },
   "promobit-3292946": {
    "fonte": "Promobit",
@@ -406,7 +389,7 @@
    "ressalvas": [],
    "id": "promobit-3292946",
    "publicado": "2026-12-03T23:01:54-0300",
-   "idade_h": 8.8
+   "idade_h": 9.3
   },
   "promobit-3292978": {
    "fonte": "Promobit",
@@ -423,7 +406,7 @@
    "ressalvas": [],
    "id": "promobit-3292978",
    "publicado": "2026-12-03T23:33:05-0300",
-   "idade_h": 8.3
+   "idade_h": 8.7
   },
   "promobit-3292975": {
    "fonte": "Promobit",
@@ -440,7 +423,26 @@
    "ressalvas": [],
    "id": "promobit-3292975",
    "publicado": "2026-12-03T23:29:03-0300",
-   "idade_h": 8.4
+   "idade_h": 8.8
+  },
+  "tg-meups4/56457-0": {
+   "fonte": "Telegram",
+   "loja": "Amazon",
+   "titulo": "Console PlayStation 5 Slim Digital + 2 Jogos",
+   "preco": 4364.03,
+   "link": "https://t.me/meups4/56457",
+   "tipo": "grupo",
+   "origem": "meups4",
+   "cupom": null,
+   "cupom_origem": null,
+   "preco_sem_cupom": null,
+   "obs": "postado no canal MeuPlayStation",
+   "ressalvas": [],
+   "id": "tg-meups4/56457-0",
+   "publicado": "2026-12-04T07:58:55-0300",
+   "canal": "MeuPlayStation",
+   "preco_de": null,
+   "idade_h": 0.3
   }
  },
  "alertados": {
@@ -488,81 +490,81 @@
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-04",
-   "buscas": 16,
+   "buscas": 17,
    "barradas": 0
   },
   "Amazon": {
-   "falhas": 5,
+   "falhas": 6,
    "ja_funcionou": true,
    "dia": "2026-12-04",
-   "buscas": 16,
-   "barradas": 11
+   "buscas": 17,
+   "barradas": 12
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-04",
-   "buscas": 16,
+   "buscas": 17,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-04",
-   "buscas": 16,
+   "buscas": 17,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-04",
-   "buscas": 16,
+   "buscas": 17,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-04",
-   "buscas": 16,
+   "buscas": 17,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-04",
-   "buscas": 16,
+   "buscas": 17,
    "barradas": 0
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-04",
-   "buscas": 16,
+   "buscas": 17,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-04",
-   "buscas": 16,
+   "buscas": 17,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-04",
-   "buscas": 16,
+   "buscas": 17,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-04",
-   "buscas": 16,
+   "buscas": 17,
    "barradas": 0
   }
  },
- "ultima": "2026-12-04T07:50:28-03:00",
+ "ultima": "2026-12-04T08:17:16-03:00",
  "pular": [],
  "resumo_dia": "2026-12-03",
  "encerradas": {
@@ -583,14 +585,14 @@
   {
    "loja": "Amazon",
    "modelo": "digital",
-   "preco": 4499,
+   "preco": 4364.03,
    "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
    "titulo": "PlayStation®5 Slim Digital 825GB – Pacote ASTRO BOT e Gran Turismo 7"
   },
   {
    "loja": "Amazon",
    "modelo": "leitor",
-   "preco": 4999,
+   "preco": 4742.91,
    "link": "https://www.zoom.com.br/console-de-video-game/playstation-5-slim-1tb-bundle-astro-bot-gran-turismo-7",
    "titulo": "PlayStation®5 Slim Disk - Pacote ASTRO BOT e Gran Turismo 7"
   },
@@ -618,16 +620,16 @@
   {
    "loja": "KaBuM!",
    "modelo": "leitor",
-   "preco": 4999,
-   "link": "https://www.kabum.com.br/produto/934759/console-sony-playstation-5-com-leitor-de-discos-ssd-1tb-controle-sem-fio-dualsense-2-jogos",
-   "titulo": "Console Sony PlayStation 5, Com Leitor de Discos, SSD 1TB, Controle Sem Fio DualSense + 2 Jogos"
+   "preco": 4742.07,
+   "link": "https://www.kabum.com.br/produto/1049973/console-playstation-5-sony-ssd-1tb-leitor-de-discos-controle-dualsense-astro-s-playroom-branco-1000049892",
+   "titulo": "Console PlayStation 5 Sony, SSD 1TB, Leitor de Discos, Controle DualSense, Astro's Playroom, Branco - 1000049892"
   },
   {
    "loja": "Magazine Luiza",
    "modelo": "digital",
-   "preco": 4355.02,
-   "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
-   "titulo": "Console Sony PlayStation 5, SSD 825GB, Controle Sem Fio DualSense + 2"
+   "preco": 4596.83,
+   "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-edicao-digital-sony-4k",
+   "titulo": "PlayStation 5 Edição Digital 825GB 1 Controle Branco Sony, Branco"
   },
   {
    "loja": "Magazine Luiza",
