@@ -1,22 +1,5 @@
 {
  "postadas": {
-  "promobit-3289173": {
-   "fonte": "Promobit",
-   "loja": "KaBuM!",
-   "titulo": "Base Carregamento Controle PlayStation VR2 Sense",
-   "preco": 125.0,
-   "link": "https://www.promobit.com.br/oferta/base-carregamento-controle-playstation-vr2-sense-3289173/",
-   "tipo": "postada",
-   "origem": "promobit",
-   "cupom": "KORUJAO",
-   "cupom_origem": "postado",
-   "preco_sem_cupom": null,
-   "obs": "postado no Promobit",
-   "ressalvas": [],
-   "id": "promobit-3289173",
-   "publicado": "2026-12-02T18:14:04-0300",
-   "idade_h": 1.1
-  },
   "promobit-3289268": {
    "fonte": "Promobit",
    "loja": "KaBuM!",
@@ -321,7 +304,7 @@
    "ressalvas": [],
    "id": "promobit-3292137",
    "publicado": "2026-12-03T17:16:01-0300",
-   "idade_h": 12.6
+   "idade_h": 13.0
   },
   "promobit-3292322": {
    "fonte": "Promobit",
@@ -338,7 +321,7 @@
    "ressalvas": [],
    "id": "promobit-3292322",
    "publicado": "2026-12-03T18:01:37-0300",
-   "idade_h": 11.8
+   "idade_h": 12.3
   },
   "promobit-3292493": {
    "fonte": "Promobit",
@@ -355,7 +338,7 @@
    "ressalvas": [],
    "id": "promobit-3292493",
    "publicado": "2026-12-03T19:16:06-0300",
-   "idade_h": 10.6
+   "idade_h": 11.0
   },
   "tg-jogobarato/113708-0": {
    "fonte": "Telegram",
@@ -374,7 +357,7 @@
    "publicado": "2026-12-03T19:19:22-0300",
    "canal": "Jogo Barato",
    "preco_de": null,
-   "idade_h": 10.5
+   "idade_h": 11.0
   },
   "tg-jogobarato/113710-0": {
    "fonte": "Telegram",
@@ -393,7 +376,7 @@
    "publicado": "2026-12-03T19:33:57-0300",
    "canal": "Jogo Barato",
    "preco_de": null,
-   "idade_h": 10.3
+   "idade_h": 10.7
   },
   "tg-promobyteacheips5/7084-0": {
    "fonte": "Telegram",
@@ -414,7 +397,7 @@
    "publicado": "2026-12-03T19:24:07-0300",
    "canal": "Promobyte Achei PS5",
    "preco_de": null,
-   "idade_h": 10.4
+   "idade_h": 10.9
   },
   "promobit-3292744": {
    "fonte": "Promobit",
@@ -431,7 +414,7 @@
    "ressalvas": [],
    "id": "promobit-3292744",
    "publicado": "2026-12-03T21:18:20-0300",
-   "idade_h": 8.5
+   "idade_h": 9.0
   },
   "promobit-3292745": {
    "fonte": "Promobit",
@@ -448,7 +431,7 @@
    "ressalvas": [],
    "id": "promobit-3292745",
    "publicado": "2026-12-03T21:18:22-0300",
-   "idade_h": 8.5
+   "idade_h": 9.0
   },
   "promobit-3292857": {
    "fonte": "Promobit",
@@ -465,7 +448,7 @@
    "ressalvas": [],
    "id": "promobit-3292857",
    "publicado": "2026-12-03T22:14:48-0300",
-   "idade_h": 7.6
+   "idade_h": 8.0
   },
   "promobit-3292844": {
    "fonte": "Promobit",
@@ -482,7 +465,7 @@
    "ressalvas": [],
    "id": "promobit-3292844",
    "publicado": "2026-12-03T22:07:05-0300",
-   "idade_h": 7.7
+   "idade_h": 8.2
   },
   "promobit-3292798": {
    "fonte": "Promobit",
@@ -499,7 +482,7 @@
    "ressalvas": [],
    "id": "promobit-3292798",
    "publicado": "2026-12-03T21:46:12-0300",
-   "idade_h": 8.1
+   "idade_h": 8.5
   },
   "promobit-3292946": {
    "fonte": "Promobit",
@@ -516,7 +499,7 @@
    "ressalvas": [],
    "id": "promobit-3292946",
    "publicado": "2026-12-03T23:01:54-0300",
-   "idade_h": 6.8
+   "idade_h": 7.3
   },
   "promobit-3292978": {
    "fonte": "Promobit",
@@ -533,7 +516,7 @@
    "ressalvas": [],
    "id": "promobit-3292978",
    "publicado": "2026-12-03T23:33:05-0300",
-   "idade_h": 6.3
+   "idade_h": 6.7
   },
   "promobit-3292975": {
    "fonte": "Promobit",
@@ -550,7 +533,7 @@
    "ressalvas": [],
    "id": "promobit-3292975",
    "publicado": "2026-12-03T23:29:03-0300",
-   "idade_h": 6.4
+   "idade_h": 6.8
   }
  },
  "alertados": {
@@ -598,81 +581,81 @@
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-04",
-   "buscas": 12,
+   "buscas": 13,
    "barradas": 0
   },
   "Amazon": {
-   "falhas": 1,
+   "falhas": 2,
    "ja_funcionou": true,
    "dia": "2026-12-04",
-   "buscas": 12,
-   "barradas": 7
+   "buscas": 13,
+   "barradas": 8
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-04",
-   "buscas": 12,
+   "buscas": 13,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-04",
-   "buscas": 12,
+   "buscas": 13,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-04",
-   "buscas": 12,
+   "buscas": 13,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-04",
-   "buscas": 12,
+   "buscas": 13,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-04",
-   "buscas": 12,
+   "buscas": 13,
    "barradas": 0
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-04",
-   "buscas": 12,
+   "buscas": 13,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-04",
-   "buscas": 12,
+   "buscas": 13,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-04",
-   "buscas": 12,
+   "buscas": 13,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-04",
-   "buscas": 12,
+   "buscas": 13,
    "barradas": 0
   }
  },
- "ultima": "2026-12-04T05:50:27-03:00",
+ "ultima": "2026-12-04T06:17:16-03:00",
  "pular": [],
  "resumo_dia": "2026-12-03",
  "encerradas": {
@@ -693,7 +676,7 @@
   {
    "loja": "Amazon",
    "modelo": "digital",
-   "preco": 4499,
+   "preco": 4364.03,
    "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
    "titulo": "PlayStation®5 Slim Digital 825GB – Pacote ASTRO BOT e Gran Turismo 7"
   },
@@ -742,9 +725,9 @@
   {
    "loja": "Magazine Luiza",
    "modelo": "leitor",
-   "preco": 4793.06,
-   "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-sony",
-   "titulo": "Console PlayStation 5 Sony, SSD 1TB, Leitor de Discos, Controle DualSe"
+   "preco": 4783.08,
+   "link": "https://www.zoom.com.br/console-de-video-game/pre-venda-console-playstation-5-slim-1-tb-sony-1214a-4k",
+   "titulo": "PlayStation 5 Slim Disk 1TB 1 Controle Branco Sony, Branco"
   },
   {
    "loja": "Webcontinental",
