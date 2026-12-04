@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-04 06:17",
+ "atualizado": "2026-12-04 06:50",
  "mais_barato": {
   "modelo": "digital",
   "fonte": "Zoom",
@@ -46,7 +46,7 @@
     "link": "https://t.me/promobyteacheips5/7084",
     "obs": "postado no canal Promobyte Achei PS5",
     "detalhes": "com jogo/extra",
-    "idade_h": 10.9,
+    "idade_h": 11.4,
     "tipo": "grupo",
     "condicao": "novo",
     "confianca": "B",
@@ -57,13 +57,13 @@
      {
       "fonte": "Promobyte Achei PS5",
       "link": "https://t.me/promobyteacheips5/7084",
-      "idade_h": 10.9,
+      "idade_h": 11.4,
       "tipo": "grupo"
      },
      {
       "fonte": "Jogo Barato",
       "link": "https://t.me/jogobarato/113708",
-      "idade_h": 11.0,
+      "idade_h": 11.5,
       "tipo": "grupo"
      }
     ],
@@ -82,7 +82,7 @@
     "link": "https://t.me/promobyteacheips5/7084",
     "obs": "postado no canal Promobyte Achei PS5",
     "detalhes": "com jogo/extra",
-    "idade_h": 10.9,
+    "idade_h": 11.4,
     "tipo": "grupo",
     "condicao": "novo",
     "confianca": "B",
@@ -93,13 +93,13 @@
      {
       "fonte": "Promobyte Achei PS5",
       "link": "https://t.me/promobyteacheips5/7084",
-      "idade_h": 10.9,
+      "idade_h": 11.4,
       "tipo": "grupo"
      },
      {
       "fonte": "Jogo Barato",
       "link": "https://t.me/jogobarato/113708",
-      "idade_h": 11.0,
+      "idade_h": 11.5,
       "tipo": "grupo"
      }
     ],
@@ -129,7 +129,7 @@
      "link": "https://t.me/promobyteacheips5/7084",
      "obs": "postado no canal Promobyte Achei PS5",
      "detalhes": "com jogo/extra",
-     "idade_h": 10.9,
+     "idade_h": 11.4,
      "tipo": "grupo",
      "condicao": "novo",
      "confianca": "B",
@@ -140,13 +140,13 @@
       {
        "fonte": "Promobyte Achei PS5",
        "link": "https://t.me/promobyteacheips5/7084",
-       "idade_h": 10.9,
+       "idade_h": 11.4,
        "tipo": "grupo"
       },
       {
        "fonte": "Jogo Barato",
        "link": "https://t.me/jogobarato/113708",
-       "idade_h": 11.0,
+       "idade_h": 11.5,
        "tipo": "grupo"
       }
      ],
@@ -632,7 +632,7 @@
     "link": "https://www.kabum.com.br/produto/939943/console-playstation-5-slim-digital-ssd-825gb-4k-uhd-120hz-ray-tracing-controle-dualsense-e-2-jogos-bivolt-branco",
     "obs": "à vista no Pix · oferta relâmpago",
     "detalhes": "com jogo/extra",
-    "idade_h": 10.7,
+    "idade_h": 11.3,
     "tipo": "loja",
     "condicao": "novo",
     "confianca": "A",
@@ -647,7 +647,7 @@
      {
       "fonte": "Jogo Barato",
       "link": "https://t.me/jogobarato/113710",
-      "idade_h": 10.7,
+      "idade_h": 11.3,
       "tipo": "grupo"
      }
     ],
@@ -704,7 +704,7 @@
      "link": "https://www.kabum.com.br/produto/939943/console-playstation-5-slim-digital-ssd-825gb-4k-uhd-120hz-ray-tracing-controle-dualsense-e-2-jogos-bivolt-branco",
      "obs": "à vista no Pix · oferta relâmpago",
      "detalhes": "com jogo/extra",
-     "idade_h": 10.7,
+     "idade_h": 11.3,
      "tipo": "loja",
      "condicao": "novo",
      "confianca": "A",
@@ -719,7 +719,7 @@
       {
        "fonte": "Jogo Barato",
        "link": "https://t.me/jogobarato/113710",
-       "idade_h": 10.7,
+       "idade_h": 11.3,
        "tipo": "grupo"
       }
      ],
@@ -905,7 +905,7 @@
      "fonte": "Zoom",
      "loja": "Amazon",
      "titulo": "PlayStation®5 Slim Edição Digital",
-     "preco": 4844.9,
+     "preco": 5099.9,
      "preco_sem_cupom": null,
      "cupom": null,
      "cupom_origem": null,
@@ -21899,6 +21899,18 @@
    "pro": "7999",
    "pro_cupom": "",
    "pro_loja": "KaBuM!"
+  },
+  {
+   "data_hora": "2026-12-04 06:50",
+   "leitor": "4742.0",
+   "leitor_cupom": "",
+   "leitor_loja": "Mercado Livre",
+   "digital": "4355.02",
+   "digital_cupom": "4361.03",
+   "digital_loja": "Magazine Luiza",
+   "pro": "7999",
+   "pro_cupom": "",
+   "pro_loja": "KaBuM!"
   }
  ],
  "cupons_teste": {
@@ -22139,75 +22151,75 @@
  "fontes": {
   "KaBuM!": {
    "ok": true,
-   "segundos": 0.7,
+   "segundos": 0.3,
    "ofertas": 30,
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 13
+   "buscas_hoje": 14
   },
   "Amazon": {
    "ok": false,
    "erro": "Bloqueado: HTTP 503 (barrou o robô)",
-   "segundos": 0.4,
+   "segundos": 0.1,
    "tipo": "loja",
-   "falhas_seguidas": 2,
-   "barradas_hoje": 8,
-   "buscas_hoje": 13
+   "falhas_seguidas": 3,
+   "barradas_hoje": 9,
+   "buscas_hoje": 14
   },
   "Americanas": {
    "ok": true,
-   "segundos": 1.7,
+   "segundos": 0.8,
    "ofertas": 14,
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 13
+   "buscas_hoje": 14
   },
   "Fast Shop": {
    "ok": true,
-   "segundos": 1.0,
+   "segundos": 0.3,
    "ofertas": 5,
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 13
+   "buscas_hoje": 14
   },
   "Webcontinental": {
    "ok": true,
-   "segundos": 1.6,
-   "ofertas": 49,
+   "segundos": 0.6,
+   "ofertas": 50,
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 13
+   "buscas_hoje": 14
   },
   "Bemol": {
    "ok": true,
-   "segundos": 3.5,
+   "segundos": 0.3,
    "ofertas": 4,
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 13
+   "buscas_hoje": 14
   },
   "Zoom": {
    "ok": true,
-   "segundos": 5.5,
+   "segundos": 3.5,
    "ofertas": 26,
    "tipo": "comparador",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 13
+   "buscas_hoje": 14
   },
   "Promobit": {
    "ok": true,
-   "segundos": 1.3,
+   "segundos": 1.1,
    "ofertas": 11,
    "tipo": "postada",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 13
+   "buscas_hoje": 14
   },
   "Gatry": {
    "ok": true,
@@ -22217,27 +22229,27 @@
    "detalhe": "40 ofertas no feed",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 13
+   "buscas_hoje": 14
   },
   "Telegram": {
    "ok": true,
-   "segundos": 29.6,
+   "segundos": 17.1,
    "ofertas": 39,
    "tipo": "grupo",
    "detalhe": "23 de 23 canais",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 13
+   "buscas_hoje": 14
   },
   "Leilões": {
    "ok": true,
-   "segundos": 4.1,
+   "segundos": 4.2,
    "ofertas": 0,
    "tipo": "leilão",
    "detalhe": "3 de 3 sites",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 13
+   "buscas_hoje": 14
   },
   "Cupons (Promobit)": {
    "ok": true,
