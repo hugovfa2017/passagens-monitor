@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05 14:50",
+ "atualizado": "2026-12-05 15:17",
  "mais_barato": {
   "modelo": "digital",
   "fonte": "Amazon",
@@ -12,7 +12,7 @@
   "link": "https://www.amazon.com.br/dp/B0FPGF9J2J",
   "obs": "",
   "detalhes": "com jogo/extra",
-  "idade_h": 1.0,
+  "idade_h": 1.4,
   "tipo": "loja",
   "condicao": "novo",
   "confianca": "A",
@@ -35,7 +35,7 @@
    {
     "fonte": "Promobyte Achei PS5",
     "link": "https://t.me/promobyteacheips5/7091",
-    "idade_h": 1.0,
+    "idade_h": 1.4,
     "tipo": "grupo"
    }
   ],
@@ -724,7 +724,7 @@
     "link": "https://www.amazon.com.br/dp/B0FPGF9J2J",
     "obs": "",
     "detalhes": "com jogo/extra",
-    "idade_h": 1.0,
+    "idade_h": 1.4,
     "tipo": "loja",
     "condicao": "novo",
     "confianca": "A",
@@ -747,7 +747,7 @@
      {
       "fonte": "Promobyte Achei PS5",
       "link": "https://t.me/promobyteacheips5/7091",
-      "idade_h": 1.0,
+      "idade_h": 1.4,
       "tipo": "grupo"
      }
     ],
@@ -766,7 +766,7 @@
     "link": "https://www.amazon.com.br/dp/B0FPGF9J2J",
     "obs": "",
     "detalhes": "com jogo/extra",
-    "idade_h": 1.0,
+    "idade_h": 1.4,
     "tipo": "loja",
     "condicao": "novo",
     "confianca": "A",
@@ -789,7 +789,7 @@
      {
       "fonte": "Promobyte Achei PS5",
       "link": "https://t.me/promobyteacheips5/7091",
-      "idade_h": 1.0,
+      "idade_h": 1.4,
       "tipo": "grupo"
      }
     ],
@@ -874,7 +874,7 @@
      "link": "https://www.amazon.com.br/dp/B0FPGF9J2J",
      "obs": "",
      "detalhes": "com jogo/extra",
-     "idade_h": 1.0,
+     "idade_h": 1.4,
      "tipo": "loja",
      "condicao": "novo",
      "confianca": "A",
@@ -897,7 +897,7 @@
       {
        "fonte": "Promobyte Achei PS5",
        "link": "https://t.me/promobyteacheips5/7091",
-       "idade_h": 1.0,
+       "idade_h": 1.4,
        "tipo": "grupo"
       }
      ],
@@ -22919,6 +22919,18 @@
    "pro": "7999",
    "pro_cupom": "",
    "pro_loja": "KaBuM!"
+  },
+  {
+   "data_hora": "2026-12-05 15:17",
+   "leitor": "4742.07",
+   "leitor_cupom": "",
+   "leitor_loja": "KaBuM!",
+   "digital": "4369.9",
+   "digital_cupom": "4361.03",
+   "digital_loja": "Amazon",
+   "pro": "7999",
+   "pro_cupom": "",
+   "pro_loja": "KaBuM!"
   }
  ],
  "cupons_teste": {
@@ -23248,105 +23260,105 @@
  "fontes": {
   "KaBuM!": {
    "ok": true,
-   "segundos": 0.3,
+   "segundos": 0.4,
    "ofertas": 30,
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 30
+   "buscas_hoje": 31
   },
   "Amazon": {
    "ok": true,
-   "segundos": 1.1,
-   "ofertas": 43,
+   "segundos": 0.9,
+   "ofertas": 53,
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 26,
-   "buscas_hoje": 30
+   "buscas_hoje": 31
   },
   "Americanas": {
    "ok": true,
-   "segundos": 0.8,
+   "segundos": 0.9,
    "ofertas": 13,
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 30
+   "buscas_hoje": 31
   },
   "Fast Shop": {
    "ok": true,
-   "segundos": 0.2,
+   "segundos": 0.6,
    "ofertas": 5,
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 30
+   "buscas_hoje": 31
   },
   "Webcontinental": {
    "ok": true,
-   "segundos": 0.6,
+   "segundos": 0.8,
    "ofertas": 50,
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 30
+   "buscas_hoje": 31
   },
   "Bemol": {
    "ok": true,
-   "segundos": 0.6,
+   "segundos": 1.2,
    "ofertas": 3,
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 30
+   "buscas_hoje": 31
   },
   "Zoom": {
    "ok": true,
-   "segundos": 2.8,
+   "segundos": 4.5,
    "ofertas": 25,
    "tipo": "comparador",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 30
+   "buscas_hoje": 31
   },
   "Promobit": {
    "ok": true,
-   "segundos": 1.1,
+   "segundos": 1.5,
    "ofertas": 9,
    "tipo": "postada",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 30
+   "buscas_hoje": 31
   },
   "Gatry": {
    "ok": true,
-   "segundos": 0.0,
+   "segundos": 0.1,
    "ofertas": 0,
    "tipo": "postada",
    "detalhe": "40 ofertas no feed",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 30
+   "buscas_hoje": 31
   },
   "Telegram": {
    "ok": true,
-   "segundos": 17.7,
+   "segundos": 19.6,
    "ofertas": 28,
    "tipo": "grupo",
    "detalhe": "23 de 23 canais",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 30
+   "buscas_hoje": 31
   },
   "Leilões": {
    "ok": true,
-   "segundos": 4.7,
+   "segundos": 4.6,
    "ofertas": 0,
    "tipo": "leilão",
    "detalhe": "3 de 3 sites",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 30
+   "buscas_hoje": 31
   },
   "Cupons (Promobit)": {
    "ok": true,
@@ -23355,7 +23367,7 @@
   }
  },
  "descartados": {
-  "não é console PS5": 138,
+  "não é console PS5": 148,
   "preço fora da faixa de PS5 com leitor de disco": 2
  },
  "config": {

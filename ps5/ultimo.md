@@ -1,4 +1,4 @@
-# PS5 — última varredura: 2026-12-05 14:50 (hora de Brasília)
+# PS5 — última varredura: 2026-12-05 15:17 (hora de Brasília)
 
 **Mais barato agora:** PS5 Digital por R$ 4.369,90 na Amazon · cartão Mercado Pago, grupos citam o cupom PLAY100, visto em 3 lugares
 
@@ -31,7 +31,7 @@ Telegram: sem mensagem nesta varredura
 ## Fontes
 
 - KaBuM!: ok, 30 itens
-- Amazon: ok, 43 itens · barrada em 26 de 30 buscas hoje
+- Amazon: ok, 53 itens · barrada em 26 de 31 buscas hoje
 - Americanas: ok, 13 itens
 - Fast Shop: ok, 5 itens
 - Webcontinental: ok, 50 itens
@@ -42,7 +42,7 @@ Telegram: sem mensagem nesta varredura
 - Telegram: ok, 28 itens (23 de 23 canais)
 - Leilões: ok, 0 itens (3 de 3 sites)
 
-Descartados: 138 não é console PS5, 2 preço fora da faixa de PS5 com leitor de disco
+Descartados: 148 não é console PS5, 2 preço fora da faixa de PS5 com leitor de disco
 
 Painel: https://hugovfa2017.github.io/passagens-monitor/ps5/
 
