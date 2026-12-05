@@ -1,9 +1,9 @@
-# PS5 — última varredura: 2026-12-05 16:17 (hora de Brasília)
+# PS5 — última varredura: 2026-12-05 16:50 (hora de Brasília)
 
-**Mais barato agora:** PS5 Digital por R$ 4.369,89 na Amazon · cartão Mercado Pago, post com mais de um preço, grupos citam o cupom PLAY100, visto em 3 lugares
+**Mais barato agora:** PS5 Digital por R$ 4.369,89 na Amazon · cartão Mercado Pago, post com mais de um preço, grupos citam o cupom PLAY100, visto em 4 lugares
 
 - **PS5 com leitor de disco**: R$ 4.742,91 na Amazon · visto em 2 lugares
-- **PS5 Digital**: R$ 4.369,89 na Amazon · cartão Mercado Pago, post com mais de um preço, grupos citam o cupom PLAY100, visto em 3 lugares
+- **PS5 Digital**: R$ 4.369,89 na Amazon · cartão Mercado Pago, post com mais de um preço, grupos citam o cupom PLAY100, visto em 4 lugares
 - **PS5 Pro**: R$ 7.999 na KaBuM! · à vista no Pix, visto em 2 lugares
 
 ## Alertas
@@ -23,25 +23,26 @@ Telegram: sem mensagem nesta varredura
 
 - PS5 Digital: R$ 5.034,90 na Amazon
 - PS5 Digital: R$ 5.034,90 na Amazon
-- PS5 com leitor de disco: R$ 5.319,90 na Amazon · visto em 2 lugares
+- PS5 com leitor de disco: R$ 5.319,90 na Amazon
+- PS5 com leitor de disco: R$ 5.599,90 na Amazon · à vista
 - PS5 com leitor de disco: R$ 5.699,90 na Amazon · visto em 2 lugares
 - PS5 com leitor de disco: R$ 5.699,90 na Amazon
 
 ## Fontes
 
 - KaBuM!: ok, 28 itens
-- Amazon: ok, 53 itens · barrada em 26 de 33 buscas hoje
+- Amazon: ok, 44 itens · barrada em 26 de 34 buscas hoje
 - Americanas: ok, 13 itens
 - Fast Shop: ok, 5 itens
 - Webcontinental: ok, 50 itens
 - Bemol: ok, 3 itens
-- Zoom: ok, 24 itens
+- Zoom: ok, 23 itens
 - Promobit: ok, 9 itens
 - Gatry: ok, 1 itens (40 ofertas no feed)
-- Telegram: ok, 27 itens (23 de 23 canais)
+- Telegram: ok, 26 itens (23 de 23 canais)
 - Leilões: ok, 0 itens (3 de 3 sites)
 
-Descartados: 147 não é console PS5, 4 preço fora da faixa de PS5 com leitor de disco
+Descartados: 140 não é console PS5, 2 preço fora da faixa de PS5 com leitor de disco
 
 Painel: https://hugovfa2017.github.io/passagens-monitor/ps5/
 
