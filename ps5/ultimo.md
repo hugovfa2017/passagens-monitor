@@ -1,4 +1,4 @@
-# PS5 — última varredura: 2026-12-05 05:50 (hora de Brasília)
+# PS5 — última varredura: 2026-12-05 06:17 (hora de Brasília)
 
 **Mais barato agora:** PS5 Digital por R$ 4.364,03 na Amazon · à vista, visto em 2 lugares
 
@@ -22,18 +22,18 @@ Telegram: sem mensagem nesta varredura
 
 ## À parte: importado
 
-- PS5 com leitor de disco: R$ 5.499,90 na Amazon · à vista
+- PS5 com leitor de disco: R$ 5.224,90 na Amazon · à vista
 - PS5 com leitor de disco: R$ 5.699,90 na Amazon · à vista
 
 ## Fontes
 
 - KaBuM!: ok, 31 itens
-- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 12 de 12 buscas hoje
-- Americanas: ok, 14 itens
+- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 13 de 13 buscas hoje
+- Americanas: ok, 13 itens
 - Fast Shop: ok, 3 itens
 - Webcontinental: ok, 50 itens
 - Bemol: ok, 4 itens
-- Zoom: ok, 26 itens
+- Zoom: ok, 27 itens
 - Promobit: ok, 9 itens
 - Gatry: ok, 0 itens (40 ofertas no feed)
 - Telegram: ok, 33 itens (23 de 23 canais)

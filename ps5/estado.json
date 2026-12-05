@@ -1,22 +1,5 @@
 {
  "postadas": {
-  "promobit-3292322": {
-   "fonte": "Promobit",
-   "loja": "Amazon",
-   "titulo": "Persona 5 Royal - Compatível com PlayStation 5",
-   "preco": 169.1,
-   "link": "https://www.promobit.com.br/oferta/persona-5-royal-compativel-com-playstation-5-3292322/",
-   "tipo": "postada",
-   "origem": "promobit",
-   "cupom": null,
-   "cupom_origem": null,
-   "preco_sem_cupom": null,
-   "obs": "postado no Promobit",
-   "ressalvas": [],
-   "id": "promobit-3292322",
-   "publicado": "2026-12-03T18:01:37-0300",
-   "idade_h": 17.3
-  },
   "promobit-3292493": {
    "fonte": "Promobit",
    "loja": "Mercado Livre",
@@ -389,7 +372,7 @@
    "ressalvas": [],
    "id": "promobit-3294804",
    "publicado": "2026-12-04T15:13:11-0300",
-   "idade_h": 14.6
+   "idade_h": 15.1
   },
   "promobit-3294839": {
    "fonte": "Promobit",
@@ -406,7 +389,7 @@
    "ressalvas": [],
    "id": "promobit-3294839",
    "publicado": "2026-12-04T15:18:09-0300",
-   "idade_h": 14.5
+   "idade_h": 15.0
   },
   "promobit-3294841": {
    "fonte": "Promobit",
@@ -423,7 +406,7 @@
    "ressalvas": [],
    "id": "promobit-3294841",
    "publicado": "2026-12-04T15:19:07-0300",
-   "idade_h": 14.5
+   "idade_h": 15.0
   },
   "promobit-3294834": {
    "fonte": "Promobit",
@@ -457,7 +440,7 @@
    "ressalvas": [],
    "id": "promobit-3294824",
    "publicado": "2026-12-04T15:16:45-0300",
-   "idade_h": 14.6
+   "idade_h": 15.0
   },
   "promobit-3294817": {
    "fonte": "Promobit",
@@ -474,7 +457,7 @@
    "ressalvas": [],
    "id": "promobit-3294817",
    "publicado": "2026-12-04T15:15:05-0300",
-   "idade_h": 14.6
+   "idade_h": 15.0
   },
   "promobit-3294818": {
    "fonte": "Promobit",
@@ -491,7 +474,7 @@
    "ressalvas": [],
    "id": "promobit-3294818",
    "publicado": "2026-12-04T15:15:22-0300",
-   "idade_h": 14.6
+   "idade_h": 15.0
   },
   "promobit-3294786": {
    "fonte": "Promobit",
@@ -508,7 +491,7 @@
    "ressalvas": [],
    "id": "promobit-3294786",
    "publicado": "2026-12-04T15:11:14-0300",
-   "idade_h": 14.7
+   "idade_h": 15.1
   },
   "promobit-3294787": {
    "fonte": "Promobit",
@@ -561,7 +544,7 @@
    "publicado": "2026-12-04T23:18:10-0300",
    "canal": "Jogo Barato",
    "preco_de": null,
-   "idade_h": 6.5
+   "idade_h": 7.0
   },
   "tg-jogobarato/113846-1": {
    "fonte": "Telegram",
@@ -580,7 +563,7 @@
    "publicado": "2026-12-04T23:18:10-0300",
    "canal": "Jogo Barato",
    "preco_de": null,
-   "idade_h": 6.5
+   "idade_h": 7.0
   },
   "promobit-3296109": {
    "fonte": "Promobit",
@@ -597,7 +580,24 @@
    "ressalvas": [],
    "id": "promobit-3296109",
    "publicado": "2026-12-04T23:56:04-0300",
-   "idade_h": 5.9
+   "idade_h": 6.4
+  },
+  "promobit-3296307": {
+   "fonte": "Promobit",
+   "loja": "Mercado Livre",
+   "titulo": "Mighty Morphin Power Rangers Ritas Rewind Ps5 Midia Fisica",
+   "preco": 179.99,
+   "link": "https://www.promobit.com.br/oferta/mighty-morphin-power-rangers-ritas-rewind-ps5-midia-fisica-3296307/",
+   "tipo": "postada",
+   "origem": "promobit",
+   "cupom": null,
+   "cupom_origem": null,
+   "preco_sem_cupom": null,
+   "obs": "postado no Promobit",
+   "ressalvas": [],
+   "id": "promobit-3296307",
+   "publicado": "2026-12-05T06:01:20-0300",
+   "idade_h": 0.3
   }
  },
  "alertados": {
@@ -645,81 +645,81 @@
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 12,
+   "buscas": 13,
    "barradas": 0
   },
   "Amazon": {
-   "falhas": 12,
+   "falhas": 13,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 12,
-   "barradas": 12
+   "buscas": 13,
+   "barradas": 13
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 12,
+   "buscas": 13,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 12,
+   "buscas": 13,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 12,
+   "buscas": 13,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 12,
+   "buscas": 13,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 12,
+   "buscas": 13,
    "barradas": 0
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 12,
+   "buscas": 13,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 12,
+   "buscas": 13,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 12,
+   "buscas": 13,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 12,
+   "buscas": 13,
    "barradas": 0
   }
  },
- "ultima": "2026-12-05T05:50:22-03:00",
+ "ultima": "2026-12-05T06:17:14-03:00",
  "pular": [],
  "resumo_dia": "2026-12-04",
  "encerradas": {
