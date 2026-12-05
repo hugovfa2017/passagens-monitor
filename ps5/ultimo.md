@@ -1,9 +1,9 @@
-# PS5 — última varredura: 2026-12-05 14:17 (hora de Brasília)
+# PS5 — última varredura: 2026-12-05 14:50 (hora de Brasília)
 
-**Mais barato agora:** PS5 Digital por R$ 4.369,90 na Amazon · cartão Mercado Pago, grupos citam o cupom PLAY100, visto em 2 lugares
+**Mais barato agora:** PS5 Digital por R$ 4.369,90 na Amazon · cartão Mercado Pago, grupos citam o cupom PLAY100, visto em 3 lugares
 
-- **PS5 com leitor de disco**: R$ 4.742,91 na Amazon · visto em 2 lugares
-- **PS5 Digital**: R$ 4.369,90 na Amazon · cartão Mercado Pago, grupos citam o cupom PLAY100, visto em 2 lugares
+- **PS5 com leitor de disco**: R$ 4.742,07 na KaBuM! · à vista no Pix
+- **PS5 Digital**: R$ 4.369,90 na Amazon · cartão Mercado Pago, grupos citam o cupom PLAY100, visto em 3 lugares
 - **PS5 Pro**: R$ 7.999 na KaBuM! · à vista no Pix, visto em 2 lugares
 
 ## Alertas
@@ -30,19 +30,19 @@ Telegram: sem mensagem nesta varredura
 
 ## Fontes
 
-- KaBuM!: ok, 29 itens
-- Amazon: ok, 43 itens · barrada em 26 de 29 buscas hoje
+- KaBuM!: ok, 30 itens
+- Amazon: ok, 43 itens · barrada em 26 de 30 buscas hoje
 - Americanas: ok, 13 itens
 - Fast Shop: ok, 5 itens
-- Webcontinental: ok, 49 itens
+- Webcontinental: ok, 50 itens
 - Bemol: ok, 3 itens
-- Zoom: ok, 24 itens
+- Zoom: ok, 25 itens
 - Promobit: ok, 9 itens
 - Gatry: ok, 0 itens (40 ofertas no feed)
 - Telegram: ok, 28 itens (23 de 23 canais)
 - Leilões: ok, 0 itens (3 de 3 sites)
 
-Descartados: 137 não é console PS5, 2 preço fora da faixa de PS5 com leitor de disco
+Descartados: 138 não é console PS5, 2 preço fora da faixa de PS5 com leitor de disco
 
 Painel: https://hugovfa2017.github.io/passagens-monitor/ps5/
 
