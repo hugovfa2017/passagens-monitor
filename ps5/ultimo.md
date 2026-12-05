@@ -1,4 +1,4 @@
-# PS5 — última varredura: 2026-12-05 09:50 (hora de Brasília)
+# PS5 — última varredura: 2026-12-05 10:17 (hora de Brasília)
 
 **Mais barato agora:** PS5 Digital por R$ 4.369,90 na Amazon · à vista, visto em 2 lugares
 
@@ -16,8 +16,8 @@ Telegram: sem mensagem nesta varredura
 
 - Amazon: `INFLUPRIME` (Garanta R$150 OFF em todo o site com cupom #Amazon) → PS5 Digital de R$ 4.369,90 por ~R$ 4.219,90
 - KaBuM!: `MORDIDA600` (KaBuM!: cupom de R$ 600 OFF em hardwares e eletrônicos) → PS5 Digital de R$ 4.370,07 por ~R$ 3.770,07; `IDEA5` (Garanta 5% OFF em tecnologia e acessórios com cupom KaBuM!) → PS5 Digital de R$ 4.370,07 por ~R$ 4.151,57; `TONOKABUM` (KaBuM!: cupom de 5% OFF em eletrônicos e hardware) → PS5 Digital de R$ 4.370,07 por ~R$ 4.151,57; `PLAY100` (R$ 100 OFF em consoles e acessórios gamer com cupom KaBuM!) → PS5 Digital de R$ 4.370,07 por ~R$ 4.270,07
+- Magazine Luiza: `INFLU150BLACK` (Cupom de desconto Magalu: R$ 150 OFF em todo o site) → PS5 Digital de R$ 4.417,06 por ~R$ 4.267,06; `INFLU100` (Cupom de desconto Magazine Luiza: R$100 OFF em todo o site) → PS5 Digital de R$ 4.417,06 por ~R$ 4.317,06; `PROMOBIT100` (Cupom de desconto Magazine Luiza: R$ 100 OFF em todo o site) → PS5 Digital de R$ 4.417,06 por ~R$ 4.317,06
 - Americanas: `PROMOBIT` (Cupom de desconto Americanas: R$ 250 OFF em todo o site) → PS5 Digital de R$ 4.654,05 por ~R$ 4.404,05
-- Magazine Luiza: `INFLU150BLACK` (Cupom de desconto Magalu: R$ 150 OFF em todo o site) → PS5 com leitor de disco de R$ 4.783,08 por ~R$ 4.633,08; `INFLU100` (Cupom de desconto Magazine Luiza: R$100 OFF em todo o site) → PS5 com leitor de disco de R$ 4.783,08 por ~R$ 4.683,08; `PROMOBIT100` (Cupom de desconto Magazine Luiza: R$ 100 OFF em todo o site) → PS5 com leitor de disco de R$ 4.783,08 por ~R$ 4.683,08
 
 ## À parte: importado
 
@@ -27,18 +27,18 @@ Telegram: sem mensagem nesta varredura
 ## Fontes
 
 - KaBuM!: ok, 30 itens
-- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 20 de 20 buscas hoje
+- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 21 de 21 buscas hoje
 - Americanas: ok, 14 itens
 - Fast Shop: ok, 5 itens
 - Webcontinental: ok, 50 itens
 - Bemol: ok, 4 itens
-- Zoom: ok, 25 itens
+- Zoom: ok, 27 itens
 - Promobit: ok, 9 itens
 - Gatry: ok, 0 itens (40 ofertas no feed)
 - Telegram: ok, 31 itens (23 de 23 canais)
 - Leilões: ok, 0 itens (3 de 3 sites)
 
-Descartados: 123 não é console PS5
+Descartados: 121 não é console PS5
 
 Painel: https://hugovfa2017.github.io/passagens-monitor/ps5/
 
