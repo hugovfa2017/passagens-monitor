@@ -219,7 +219,7 @@
    "ressalvas": [],
    "id": "promobit-3294804",
    "publicado": "2026-12-04T15:13:11-0300",
-   "idade_h": 21.1
+   "idade_h": 21.6
   },
   "promobit-3294839": {
    "fonte": "Promobit",
@@ -236,7 +236,7 @@
    "ressalvas": [],
    "id": "promobit-3294839",
    "publicado": "2026-12-04T15:18:09-0300",
-   "idade_h": 21.0
+   "idade_h": 21.5
   },
   "promobit-3294841": {
    "fonte": "Promobit",
@@ -253,7 +253,7 @@
    "ressalvas": [],
    "id": "promobit-3294841",
    "publicado": "2026-12-04T15:19:07-0300",
-   "idade_h": 21.0
+   "idade_h": 21.5
   },
   "promobit-3294834": {
    "fonte": "Promobit",
@@ -287,7 +287,7 @@
    "ressalvas": [],
    "id": "promobit-3294824",
    "publicado": "2026-12-04T15:16:45-0300",
-   "idade_h": 21.0
+   "idade_h": 21.6
   },
   "promobit-3294817": {
    "fonte": "Promobit",
@@ -389,7 +389,7 @@
    "ressalvas": [],
    "id": "promobit-3296109",
    "publicado": "2026-12-04T23:56:04-0300",
-   "idade_h": 12.4
+   "idade_h": 12.9
   },
   "promobit-3296307": {
    "fonte": "Promobit",
@@ -406,7 +406,7 @@
    "ressalvas": [],
    "id": "promobit-3296307",
    "publicado": "2026-12-05T06:01:20-0300",
-   "idade_h": 6.3
+   "idade_h": 6.8
   },
   "promobit-3296318": {
    "fonte": "Promobit",
@@ -423,7 +423,7 @@
    "ressalvas": [],
    "id": "promobit-3296318",
    "publicado": "2026-12-05T06:21:32-0300",
-   "idade_h": 5.9
+   "idade_h": 6.5
   },
   "promobit-3296376": {
    "fonte": "Promobit",
@@ -440,7 +440,24 @@
    "ressalvas": [],
    "id": "promobit-3296376",
    "publicado": "2026-12-05T08:38:10-0300",
-   "idade_h": 3.7
+   "idade_h": 4.2
+  },
+  "promobit-3296865": {
+   "fonte": "Promobit",
+   "loja": "Amazon",
+   "titulo": "Marvel's Wolverine PS5",
+   "preco": 267.9,
+   "link": "https://www.promobit.com.br/oferta/marvels-wolverine-ps5-3296865/",
+   "tipo": "postada",
+   "origem": "promobit",
+   "cupom": null,
+   "cupom_origem": null,
+   "preco_sem_cupom": null,
+   "obs": "postado no Promobit",
+   "ressalvas": [],
+   "id": "promobit-3296865",
+   "publicado": "2026-12-05T12:25:04-0300",
+   "idade_h": 0.4
   }
  },
  "alertados": {
@@ -488,84 +505,82 @@
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 25,
+   "buscas": 26,
    "barradas": 0
   },
   "Amazon": {
-   "falhas": 25,
+   "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 25,
+   "buscas": 26,
    "barradas": 25
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 25,
+   "buscas": 26,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 25,
+   "buscas": 26,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 25,
+   "buscas": 26,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 25,
+   "buscas": 26,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 25,
+   "buscas": 26,
    "barradas": 0
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 25,
+   "buscas": 26,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 25,
+   "buscas": 26,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 25,
+   "buscas": 26,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 25,
+   "buscas": 26,
    "barradas": 0
   }
  },
- "ultima": "2026-12-05T12:17:17-03:00",
- "pular": [
-  "Amazon"
- ],
+ "ultima": "2026-12-05T12:50:23-03:00",
+ "pular": [],
  "resumo_dia": "2026-12-05",
  "encerradas": {
   "promobit-3294140": {
@@ -580,14 +595,14 @@
    "loja": "Amazon",
    "modelo": "digital",
    "preco": 4369.9,
-   "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
+   "link": "https://www.amazon.com.br/dp/B0FPGF9J2J",
    "titulo": "PlayStation®5 Slim Digital 825GB – Pacote ASTRO BOT e Gran Turismo 7"
   },
   {
    "loja": "Amazon",
    "modelo": "leitor",
    "preco": 4742.91,
-   "link": "https://www.zoom.com.br/console-de-video-game/playstation-5-slim-1tb-bundle-astro-bot-gran-turismo-7",
+   "link": "https://www.amazon.com.br/dp/B0F8R9NDXC",
    "titulo": "PlayStation®5 Slim Disk - Pacote ASTRO BOT e Gran Turismo 7"
   },
   {
@@ -621,9 +636,9 @@
   {
    "loja": "Magazine Luiza",
    "modelo": "digital",
-   "preco": 4752.03,
-   "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-edicao-digital-sony-4k",
-   "titulo": "PlayStation 5 Edição Digital 825GB 1 Controle Branco Sony, Branco"
+   "preco": 4417.06,
+   "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-4k",
+   "titulo": "Console Sony PlayStation 5 Edição Digital Slim, SSD 825GB, Controle Du"
   },
   {
    "loja": "Magazine Luiza",
