@@ -1,9 +1,9 @@
-# PS5 — última varredura: 2026-12-05 19:50 (hora de Brasília)
+# PS5 — última varredura: 2026-12-05 20:17 (hora de Brasília)
 
-**Mais barato agora:** PS5 Digital por R$ 4.369,90 na Amazon · cartão Mercado Pago, post com mais de um preço, à vista, grupos citam o cupom PLAY100, visto em 3 lugares
+**Mais barato agora:** PS5 Digital por R$ 4.369,90 na Amazon · cartão Mercado Pago, post com mais de um preço, grupos citam o cupom PLAY100, visto em 4 lugares
 
-- **PS5 com leitor de disco**: R$ 4.742,91 na Amazon · à vista
-- **PS5 Digital**: R$ 4.369,90 na Amazon · cartão Mercado Pago, post com mais de um preço, à vista, grupos citam o cupom PLAY100, visto em 3 lugares
+- **PS5 com leitor de disco**: R$ 4.742,91 na Amazon · visto em 2 lugares
+- **PS5 Digital**: R$ 4.369,90 na Amazon · cartão Mercado Pago, post com mais de um preço, grupos citam o cupom PLAY100, visto em 4 lugares
 - **PS5 Pro**: R$ 7.999 na KaBuM! · à vista no Pix, visto em 2 lugares
 
 ## Alertas
@@ -21,24 +21,28 @@ Telegram: sem mensagem nesta varredura
 
 ## À parte: importado
 
+- PS5 Digital: R$ 5.034,90 na Amazon
+- PS5 Digital: R$ 5.034,90 na Amazon
+- PS5 com leitor de disco: R$ 5.319,90 na Amazon
 - PS5 com leitor de disco: R$ 5.599,90 na Amazon · à vista
-- PS5 com leitor de disco: R$ 5.699,90 na Amazon · à vista
+- PS5 com leitor de disco: R$ 5.699,90 na Amazon · visto em 2 lugares
+- PS5 com leitor de disco: R$ 5.699,90 na Amazon
 
 ## Fontes
 
 - KaBuM!: ok, 27 itens
-- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 31 de 40 buscas hoje
+- Amazon: ok, 43 itens · barrada em 31 de 41 buscas hoje
 - Americanas: ok, 13 itens
 - Fast Shop: ok, 5 itens
 - Webcontinental: ok, 50 itens
 - Bemol: ok, 3 itens
-- Zoom: ok, 24 itens
+- Zoom: ok, 23 itens
 - Promobit: ok, 9 itens
 - Gatry: ok, 1 itens (40 ofertas no feed)
 - Telegram: ok, 23 itens (23 de 23 canais)
 - Leilões: ok, 0 itens (3 de 3 sites)
 
-Descartados: 118 não é console PS5, 3 preço fora da faixa de PS5 com leitor de disco
+Descartados: 139 não é console PS5, 5 preço fora da faixa de PS5 com leitor de disco
 
 Painel: https://hugovfa2017.github.io/passagens-monitor/ps5/
 
