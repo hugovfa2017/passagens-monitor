@@ -1,5 +1,5 @@
 {
- "atualizado": "2026-12-05 08:50",
+ "atualizado": "2026-12-05 09:17",
  "mais_barato": {
   "modelo": "digital",
   "fonte": "Zoom",
@@ -12,7 +12,7 @@
   "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
   "obs": "à vista",
   "detalhes": "com jogo/extra",
-  "idade_h": 9.5,
+  "idade_h": 10.0,
   "tipo": "comparador",
   "condicao": "novo",
   "confianca": "A",
@@ -27,7 +27,7 @@
    {
     "fonte": "Jogo Barato",
     "link": "https://t.me/jogobarato/113846",
-    "idade_h": 9.5,
+    "idade_h": 10.0,
     "tipo": "grupo"
    }
   ],
@@ -147,7 +147,7 @@
      "link": "https://www.zoom.com.br/console-de-video-game/playstation-5-slim-1tb-bundle-astro-bot-gran-turismo-7",
      "obs": "à vista",
      "detalhes": "com jogo/extra",
-     "idade_h": 9.5,
+     "idade_h": 10.0,
      "tipo": "comparador",
      "condicao": "novo",
      "confianca": "A",
@@ -162,7 +162,7 @@
       {
        "fonte": "Jogo Barato",
        "link": "https://t.me/jogobarato/113846",
-       "idade_h": 9.5,
+       "idade_h": 10.0,
        "tipo": "grupo"
       }
      ],
@@ -564,7 +564,7 @@
     "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
     "obs": "à vista",
     "detalhes": "com jogo/extra",
-    "idade_h": 9.5,
+    "idade_h": 10.0,
     "tipo": "comparador",
     "condicao": "novo",
     "confianca": "A",
@@ -579,7 +579,7 @@
      {
       "fonte": "Jogo Barato",
       "link": "https://t.me/jogobarato/113846",
-      "idade_h": 9.5,
+      "idade_h": 10.0,
       "tipo": "grupo"
      }
     ],
@@ -598,7 +598,7 @@
     "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
     "obs": "à vista",
     "detalhes": "com jogo/extra",
-    "idade_h": 9.5,
+    "idade_h": 10.0,
     "tipo": "comparador",
     "condicao": "novo",
     "confianca": "A",
@@ -613,7 +613,7 @@
      {
       "fonte": "Jogo Barato",
       "link": "https://t.me/jogobarato/113846",
-      "idade_h": 9.5,
+      "idade_h": 10.0,
       "tipo": "grupo"
      }
     ],
@@ -698,7 +698,7 @@
      "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
      "obs": "à vista",
      "detalhes": "com jogo/extra",
-     "idade_h": 9.5,
+     "idade_h": 10.0,
      "tipo": "comparador",
      "condicao": "novo",
      "confianca": "A",
@@ -713,7 +713,7 @@
       {
        "fonte": "Jogo Barato",
        "link": "https://t.me/jogobarato/113846",
-       "idade_h": 9.5,
+       "idade_h": 10.0,
        "tipo": "grupo"
       }
      ],
@@ -22569,6 +22569,18 @@
    "pro": "7999",
    "pro_cupom": "",
    "pro_loja": "KaBuM!"
+  },
+  {
+   "data_hora": "2026-12-05 09:17",
+   "leitor": "4742.07",
+   "leitor_cupom": "",
+   "leitor_loja": "KaBuM!",
+   "digital": "4369.9",
+   "digital_cupom": "4361.03",
+   "digital_loja": "Amazon",
+   "pro": "7999",
+   "pro_cupom": "",
+   "pro_loja": "KaBuM!"
   }
  ],
  "cupons_teste": {
@@ -22703,23 +22715,6 @@
   "Webcontinental": {
    "pagina": null,
    "cupons": []
-  },
-  "Mercado Livre": {
-   "pagina": null,
-   "cupons": [
-    {
-     "loja": "Mercado Livre",
-     "codigo": "CONECTAMELI",
-     "titulo": "10% OFF em compras acima de R$199, limite de R$150 Cupom: «CONECTAMELI»",
-     "validade": null,
-     "origem": "canal MeuPlayStation",
-     "link": "https://t.me/meups4/56425",
-     "desconto": null,
-     "preco_estimado": null,
-     "modelo": null,
-     "preco_base": null
-    }
-   ]
   }
  },
  "secoes": {
@@ -22802,109 +22797,109 @@
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 18
+   "buscas_hoje": 19
   },
   "Amazon": {
    "ok": false,
    "erro": "Bloqueado: HTTP 503 (barrou o robô)",
-   "segundos": 0.2,
+   "segundos": 0.4,
    "tipo": "loja",
-   "falhas_seguidas": 18,
-   "barradas_hoje": 18,
-   "buscas_hoje": 18
+   "falhas_seguidas": 19,
+   "barradas_hoje": 19,
+   "buscas_hoje": 19
   },
   "Americanas": {
    "ok": true,
-   "segundos": 1.6,
+   "segundos": 1.1,
    "ofertas": 14,
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 18
+   "buscas_hoje": 19
   },
   "Fast Shop": {
    "ok": true,
-   "segundos": 1.0,
+   "segundos": 0.6,
    "ofertas": 5,
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 18
+   "buscas_hoje": 19
   },
   "Webcontinental": {
    "ok": true,
-   "segundos": 1.6,
-   "ofertas": 50,
+   "segundos": 1.2,
+   "ofertas": 49,
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 18
+   "buscas_hoje": 19
   },
   "Bemol": {
    "ok": true,
-   "segundos": 2.4,
+   "segundos": 3.2,
    "ofertas": 4,
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 18
+   "buscas_hoje": 19
   },
   "Zoom": {
    "ok": true,
-   "segundos": 7.6,
+   "segundos": 5.6,
    "ofertas": 27,
    "tipo": "comparador",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 18
+   "buscas_hoje": 19
   },
   "Promobit": {
    "ok": true,
-   "segundos": 1.5,
+   "segundos": 2.2,
    "ofertas": 9,
    "tipo": "postada",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 18
+   "buscas_hoje": 19
   },
   "Gatry": {
    "ok": true,
-   "segundos": 0.1,
+   "segundos": 0.2,
    "ofertas": 0,
    "tipo": "postada",
    "detalhe": "40 ofertas no feed",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 18
+   "buscas_hoje": 19
   },
   "Telegram": {
    "ok": true,
-   "segundos": 27.2,
-   "ofertas": 32,
+   "segundos": 23.4,
+   "ofertas": 31,
    "tipo": "grupo",
    "detalhe": "23 de 23 canais",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 18
+   "buscas_hoje": 19
   },
   "Leilões": {
    "ok": true,
-   "segundos": 6.3,
+   "segundos": 5.7,
    "ofertas": 0,
    "tipo": "leilão",
    "detalhe": "3 de 3 sites",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 18
+   "buscas_hoje": 19
   },
   "Cupons (Promobit)": {
    "ok": true,
-   "ofertas": 165,
+   "ofertas": 164,
    "tipo": "cupom"
   }
  },
  "descartados": {
-  "não é console PS5": 126
+  "não é console PS5": 125
  },
  "config": {
   "queda_minima": 50,

@@ -355,7 +355,7 @@
    "ressalvas": [],
    "id": "promobit-3294804",
    "publicado": "2026-12-04T15:13:11-0300",
-   "idade_h": 17.6
+   "idade_h": 18.1
   },
   "promobit-3294839": {
    "fonte": "Promobit",
@@ -372,7 +372,7 @@
    "ressalvas": [],
    "id": "promobit-3294839",
    "publicado": "2026-12-04T15:18:09-0300",
-   "idade_h": 17.5
+   "idade_h": 18.0
   },
   "promobit-3294841": {
    "fonte": "Promobit",
@@ -389,7 +389,7 @@
    "ressalvas": [],
    "id": "promobit-3294841",
    "publicado": "2026-12-04T15:19:07-0300",
-   "idade_h": 17.5
+   "idade_h": 18.0
   },
   "promobit-3294834": {
    "fonte": "Promobit",
@@ -423,7 +423,7 @@
    "ressalvas": [],
    "id": "promobit-3294824",
    "publicado": "2026-12-04T15:16:45-0300",
-   "idade_h": 17.6
+   "idade_h": 18.0
   },
   "promobit-3294817": {
    "fonte": "Promobit",
@@ -440,7 +440,7 @@
    "ressalvas": [],
    "id": "promobit-3294817",
    "publicado": "2026-12-04T15:15:05-0300",
-   "idade_h": 17.6
+   "idade_h": 18.0
   },
   "promobit-3294818": {
    "fonte": "Promobit",
@@ -527,7 +527,7 @@
    "publicado": "2026-12-04T23:18:10-0300",
    "canal": "Jogo Barato",
    "preco_de": null,
-   "idade_h": 9.5
+   "idade_h": 10.0
   },
   "tg-jogobarato/113846-1": {
    "fonte": "Telegram",
@@ -546,7 +546,7 @@
    "publicado": "2026-12-04T23:18:10-0300",
    "canal": "Jogo Barato",
    "preco_de": null,
-   "idade_h": 9.5
+   "idade_h": 10.0
   },
   "promobit-3296109": {
    "fonte": "Promobit",
@@ -563,7 +563,7 @@
    "ressalvas": [],
    "id": "promobit-3296109",
    "publicado": "2026-12-04T23:56:04-0300",
-   "idade_h": 8.9
+   "idade_h": 9.4
   },
   "promobit-3296307": {
    "fonte": "Promobit",
@@ -580,7 +580,7 @@
    "ressalvas": [],
    "id": "promobit-3296307",
    "publicado": "2026-12-05T06:01:20-0300",
-   "idade_h": 2.8
+   "idade_h": 3.3
   },
   "promobit-3296318": {
    "fonte": "Promobit",
@@ -597,7 +597,7 @@
    "ressalvas": [],
    "id": "promobit-3296318",
    "publicado": "2026-12-05T06:21:32-0300",
-   "idade_h": 2.5
+   "idade_h": 2.9
   },
   "promobit-3296376": {
    "fonte": "Promobit",
@@ -614,7 +614,7 @@
    "ressalvas": [],
    "id": "promobit-3296376",
    "publicado": "2026-12-05T08:38:10-0300",
-   "idade_h": 0.2
+   "idade_h": 0.7
   }
  },
  "alertados": {
@@ -662,83 +662,83 @@
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 18,
+   "buscas": 19,
    "barradas": 0
   },
   "Amazon": {
-   "falhas": 18,
+   "falhas": 19,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 18,
-   "barradas": 18
+   "buscas": 19,
+   "barradas": 19
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 18,
+   "buscas": 19,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 18,
+   "buscas": 19,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 18,
+   "buscas": 19,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 18,
+   "buscas": 19,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 18,
+   "buscas": 19,
    "barradas": 0
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 18,
+   "buscas": 19,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 18,
+   "buscas": 19,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 18,
+   "buscas": 19,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 18,
+   "buscas": 19,
    "barradas": 0
   }
  },
- "ultima": "2026-12-05T08:50:21-03:00",
+ "ultima": "2026-12-05T09:17:16-03:00",
  "pular": [],
- "resumo_dia": "2026-12-04",
+ "resumo_dia": "2026-12-05",
  "encerradas": {
   "promobit-3294140": {
    "loja": "Magazine Luiza",
