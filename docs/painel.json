@@ -2,8 +2,8 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-05 09:21",
-  "alerta": "🔥 Hora de comprar: H, volta R$329 (alvo R$350)\nCom 7+ dias de antecedência, dá para desistir em até 24 h sem custo (ANAC). Prefira emissão imediata.",
+  "quando": "2026-12-05 10:21",
+  "alerta": "🔥 Hora de comprar: H, volta R$334 (alvo R$350)\nCom 7+ dias de antecedência, dá para desistir em até 24 h sem custo (ANAC). Prefira emissão imediata.",
   "ordem": [
    "FOR",
    "MVF",
@@ -65,21 +65,21 @@
   "fontes": {
    "Google": {
     "buscas": 19,
-    "voos": 434,
+    "voos": 435,
     "conferidos": 11,
     "ofertas": 11,
     "bloqueio": null,
     "listas": {
      "vazias": 0,
-     "repetidas": 0,
-     "exemplo": null
+     "repetidas": 1,
+     "exemplo": "dos | Pesquisa de voo | Só ida | 1 | Econômica | Fortaleza FOR · Mossoró MVF · Juazeiro do Norte JDO · Natal NAT | São Paulo GRU CGH · Campinas VCP | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca |  @ /travel/flights/search"
     },
     "diretos": {
      "telas": 11,
      "lidas": 11
     },
     "sem_preco": {},
-    "seg": 48
+    "seg": 60
    },
    "MaxMilhas": {
     "buscas": 9,
@@ -108,8 +108,8 @@
    "voos": 0
   },
   "taxa_mala": {
-   "Gol": 146,
-   "LATAM": 121
+   "Gol": 136,
+   "LATAM": 87
   },
   "grupos": [
    {
@@ -138,7 +138,7 @@
    "saida": "04:50",
    "chegada": "08:05",
    "tipo": "direto",
-   "pp": 329,
+   "pp": 334,
    "vend": "Vai de Promo",
    "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/JDOGRU270224/1/0/0/Y/",
    "dia": "qua 24/02"
@@ -585,6 +585,10 @@
    [
     "2026-12-05 02:21",
     329
+   ],
+   [
+    "2026-12-05 10:21",
+    334
    ]
   ]
  },
@@ -629,8 +633,8 @@
   "serie": "h.depois",
   "d": "2027-02-11",
   "dia": "qui 11/02",
-  "ne": "FOR",
-  "pp": 673,
+  "ne": "JDO",
+  "pp": 693,
   "conf": false
  },
  {
@@ -638,8 +642,8 @@
   "serie": "h.depois",
   "d": "2027-02-11",
   "dia": "qui 11/02",
-  "ne": "JDO",
-  "pp": 693,
+  "ne": "FOR",
+  "pp": 786,
   "conf": false
  },
  {
@@ -648,7 +652,7 @@
   "d": "2027-02-12",
   "dia": "sex 12/02",
   "ne": "FOR",
-  "pp": 456,
+  "pp": 464,
   "conf": true
  },
  {
@@ -972,7 +976,7 @@
   "d": "2027-02-24",
   "dia": "qua 24/02",
   "ne": "JDO",
-  "pp": 329,
+  "pp": 334,
   "conf": true
  },
  {
@@ -1026,7 +1030,7 @@
   "d": "2027-02-26",
   "dia": "sex 26/02",
   "ne": "JDO",
-  "pp": 329,
+  "pp": 336,
   "conf": true
  },
  {
@@ -1053,7 +1057,7 @@
   "d": "2027-02-27",
   "dia": "sáb 27/02",
   "ne": "JDO",
-  "pp": 329,
+  "pp": 334,
   "conf": true
  },
  {
