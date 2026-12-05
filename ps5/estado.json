@@ -372,7 +372,7 @@
    "ressalvas": [],
    "id": "promobit-3294804",
    "publicado": "2026-12-04T15:13:11-0300",
-   "idade_h": 15.1
+   "idade_h": 15.6
   },
   "promobit-3294839": {
    "fonte": "Promobit",
@@ -389,7 +389,7 @@
    "ressalvas": [],
    "id": "promobit-3294839",
    "publicado": "2026-12-04T15:18:09-0300",
-   "idade_h": 15.0
+   "idade_h": 15.5
   },
   "promobit-3294841": {
    "fonte": "Promobit",
@@ -406,7 +406,7 @@
    "ressalvas": [],
    "id": "promobit-3294841",
    "publicado": "2026-12-04T15:19:07-0300",
-   "idade_h": 15.0
+   "idade_h": 15.5
   },
   "promobit-3294834": {
    "fonte": "Promobit",
@@ -440,7 +440,7 @@
    "ressalvas": [],
    "id": "promobit-3294824",
    "publicado": "2026-12-04T15:16:45-0300",
-   "idade_h": 15.0
+   "idade_h": 15.6
   },
   "promobit-3294817": {
    "fonte": "Promobit",
@@ -457,7 +457,7 @@
    "ressalvas": [],
    "id": "promobit-3294817",
    "publicado": "2026-12-04T15:15:05-0300",
-   "idade_h": 15.0
+   "idade_h": 15.6
   },
   "promobit-3294818": {
    "fonte": "Promobit",
@@ -474,7 +474,7 @@
    "ressalvas": [],
    "id": "promobit-3294818",
    "publicado": "2026-12-04T15:15:22-0300",
-   "idade_h": 15.0
+   "idade_h": 15.6
   },
   "promobit-3294786": {
    "fonte": "Promobit",
@@ -544,7 +544,7 @@
    "publicado": "2026-12-04T23:18:10-0300",
    "canal": "Jogo Barato",
    "preco_de": null,
-   "idade_h": 7.0
+   "idade_h": 7.5
   },
   "tg-jogobarato/113846-1": {
    "fonte": "Telegram",
@@ -563,7 +563,7 @@
    "publicado": "2026-12-04T23:18:10-0300",
    "canal": "Jogo Barato",
    "preco_de": null,
-   "idade_h": 7.0
+   "idade_h": 7.5
   },
   "promobit-3296109": {
    "fonte": "Promobit",
@@ -580,7 +580,7 @@
    "ressalvas": [],
    "id": "promobit-3296109",
    "publicado": "2026-12-04T23:56:04-0300",
-   "idade_h": 6.4
+   "idade_h": 6.9
   },
   "promobit-3296307": {
    "fonte": "Promobit",
@@ -597,7 +597,24 @@
    "ressalvas": [],
    "id": "promobit-3296307",
    "publicado": "2026-12-05T06:01:20-0300",
-   "idade_h": 0.3
+   "idade_h": 0.8
+  },
+  "promobit-3296318": {
+   "fonte": "Promobit",
+   "loja": "Amazon",
+   "titulo": "Persona 4 Revival - PlayStation 5",
+   "preco": 263.91,
+   "link": "https://www.promobit.com.br/oferta/persona-4-revival-playstation-5-3296318/",
+   "tipo": "postada",
+   "origem": "promobit",
+   "cupom": "PRIMEGAME5",
+   "cupom_origem": "postado",
+   "preco_sem_cupom": null,
+   "obs": "postado no Promobit",
+   "ressalvas": [],
+   "id": "promobit-3296318",
+   "publicado": "2026-12-05T06:21:32-0300",
+   "idade_h": 0.5
   }
  },
  "alertados": {
@@ -645,81 +662,81 @@
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 13,
+   "buscas": 14,
    "barradas": 0
   },
   "Amazon": {
-   "falhas": 13,
+   "falhas": 14,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 13,
-   "barradas": 13
+   "buscas": 14,
+   "barradas": 14
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 13,
+   "buscas": 14,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 13,
+   "buscas": 14,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 13,
+   "buscas": 14,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 13,
+   "buscas": 14,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 13,
+   "buscas": 14,
    "barradas": 0
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 13,
+   "buscas": 14,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 13,
+   "buscas": 14,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 13,
+   "buscas": 14,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 13,
+   "buscas": 14,
    "barradas": 0
   }
  },
- "ultima": "2026-12-05T06:17:14-03:00",
+ "ultima": "2026-12-05T06:50:20-03:00",
  "pular": [],
  "resumo_dia": "2026-12-04",
  "encerradas": {
@@ -734,7 +751,7 @@
   {
    "loja": "Amazon",
    "modelo": "digital",
-   "preco": 4364.03,
+   "preco": 4369.9,
    "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
    "titulo": "PlayStation®5 Slim Digital 825GB – Pacote ASTRO BOT e Gran Turismo 7"
   },
