@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-05 12:21",
+  "quando": "2026-12-05 13:21",
   "alerta": "🔥 Hora de comprar: H, volta R$323 (alvo R$350)\nCom 7+ dias de antecedência, dá para desistir em até 24 h sem custo (ANAC). Prefira emissão imediata.",
   "ordem": [
    "FOR",
@@ -65,7 +65,7 @@
   "fontes": {
    "Google": {
     "buscas": 19,
-    "voos": 426,
+    "voos": 422,
     "conferidos": 12,
     "ofertas": 12,
     "bloqueio": null,
@@ -79,14 +79,14 @@
      "lidas": 12
     },
     "sem_preco": {},
-    "seg": 57
-   },
-   "MaxMilhas": {
-    "buscas": 9,
-    "com_voo": 8
+    "seg": 46
    },
    "Vai de Promo": {
     "buscas": 8,
+    "com_voo": 8
+   },
+   "MaxMilhas": {
+    "buscas": 9,
     "com_voo": 8
    },
    "Zupper": {
@@ -613,7 +613,7 @@
   "d": "2027-02-10",
   "dia": "qua 10/02",
   "ne": "NAT",
-  "pp": 1395,
+  "pp": 1369,
   "conf": false
  },
  {
@@ -631,7 +631,7 @@
   "d": "2027-02-11",
   "dia": "qui 11/02",
   "ne": "JDO",
-  "pp": 693,
+  "pp": 692,
   "conf": false
  },
  {
@@ -658,7 +658,7 @@
   "d": "2027-02-12",
   "dia": "sex 12/02",
   "ne": "NAT",
-  "pp": 620,
+  "pp": 642,
   "conf": true
  },
  {
@@ -712,7 +712,7 @@
   "d": "2027-02-14",
   "dia": "dom 14/02",
   "ne": "JDO",
-  "pp": 622,
+  "pp": 630,
   "conf": false
  },
  {
@@ -748,7 +748,7 @@
   "d": "2027-02-15",
   "dia": "seg 15/02",
   "ne": "NAT",
-  "pp": 910,
+  "pp": 895,
   "conf": false
  },
  {
@@ -775,7 +775,7 @@
   "d": "2027-02-16",
   "dia": "ter 16/02",
   "ne": "NAT",
-  "pp": 965,
+  "pp": 964,
   "conf": false
  },
  {
@@ -784,7 +784,7 @@
   "d": "2027-02-17",
   "dia": "qua 17/02",
   "ne": "JDO",
-  "pp": 440,
+  "pp": 426,
   "conf": false
  },
  {
@@ -802,7 +802,7 @@
   "d": "2027-02-17",
   "dia": "qua 17/02",
   "ne": "NAT",
-  "pp": 983,
+  "pp": 982,
   "conf": false
  },
  {
@@ -811,7 +811,7 @@
   "d": "2027-02-18",
   "dia": "qui 18/02",
   "ne": "JDO",
-  "pp": 437,
+  "pp": 431,
   "conf": false
  },
  {
@@ -865,7 +865,7 @@
   "d": "2027-02-20",
   "dia": "sáb 20/02",
   "ne": "JDO",
-  "pp": 440,
+  "pp": 441,
   "conf": false
  },
  {
@@ -910,7 +910,7 @@
   "d": "2027-02-21",
   "dia": "dom 21/02",
   "ne": "NAT",
-  "pp": 620,
+  "pp": 964,
   "conf": false
  },
  {
@@ -928,7 +928,7 @@
   "d": "2027-02-22",
   "dia": "seg 22/02",
   "ne": "JDO",
-  "pp": 678,
+  "pp": 676,
   "conf": false
  },
  {
@@ -937,7 +937,7 @@
   "d": "2027-02-22",
   "dia": "seg 22/02",
   "ne": "NAT",
-  "pp": 965,
+  "pp": 964,
   "conf": false
  },
  {
@@ -964,7 +964,7 @@
   "d": "2027-02-23",
   "dia": "ter 23/02",
   "ne": "JDO",
-  "pp": 678,
+  "pp": 676,
   "conf": false
  },
  {
@@ -1018,7 +1018,7 @@
   "d": "2027-02-25",
   "dia": "qui 25/02",
   "ne": "NAT",
-  "pp": 912,
+  "pp": 921,
   "conf": false
  },
  {
@@ -1090,7 +1090,7 @@
   "d": "2027-02-28",
   "dia": "dom 28/02",
   "ne": "FOR",
-  "pp": 663,
+  "pp": 667,
   "conf": false
  },
  {
