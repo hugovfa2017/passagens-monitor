@@ -389,7 +389,7 @@
    "ressalvas": [],
    "id": "promobit-3294804",
    "publicado": "2026-12-04T15:13:11-0300",
-   "idade_h": 14.1
+   "idade_h": 14.6
   },
   "promobit-3294839": {
    "fonte": "Promobit",
@@ -406,7 +406,7 @@
    "ressalvas": [],
    "id": "promobit-3294839",
    "publicado": "2026-12-04T15:18:09-0300",
-   "idade_h": 14.0
+   "idade_h": 14.5
   },
   "promobit-3294841": {
    "fonte": "Promobit",
@@ -423,7 +423,7 @@
    "ressalvas": [],
    "id": "promobit-3294841",
    "publicado": "2026-12-04T15:19:07-0300",
-   "idade_h": 14.0
+   "idade_h": 14.5
   },
   "promobit-3294834": {
    "fonte": "Promobit",
@@ -457,7 +457,7 @@
    "ressalvas": [],
    "id": "promobit-3294824",
    "publicado": "2026-12-04T15:16:45-0300",
-   "idade_h": 14.0
+   "idade_h": 14.6
   },
   "promobit-3294817": {
    "fonte": "Promobit",
@@ -474,7 +474,7 @@
    "ressalvas": [],
    "id": "promobit-3294817",
    "publicado": "2026-12-04T15:15:05-0300",
-   "idade_h": 14.0
+   "idade_h": 14.6
   },
   "promobit-3294818": {
    "fonte": "Promobit",
@@ -491,7 +491,7 @@
    "ressalvas": [],
    "id": "promobit-3294818",
    "publicado": "2026-12-04T15:15:22-0300",
-   "idade_h": 14.0
+   "idade_h": 14.6
   },
   "promobit-3294786": {
    "fonte": "Promobit",
@@ -508,7 +508,7 @@
    "ressalvas": [],
    "id": "promobit-3294786",
    "publicado": "2026-12-04T15:11:14-0300",
-   "idade_h": 14.1
+   "idade_h": 14.7
   },
   "promobit-3294787": {
    "fonte": "Promobit",
@@ -525,7 +525,7 @@
    "ressalvas": [],
    "id": "promobit-3294787",
    "publicado": "2026-12-04T15:11:14-0300",
-   "idade_h": 14.1
+   "idade_h": 14.7
   },
   "promobit-3295304": {
    "fonte": "Promobit",
@@ -561,7 +561,7 @@
    "publicado": "2026-12-04T23:18:10-0300",
    "canal": "Jogo Barato",
    "preco_de": null,
-   "idade_h": 6.0
+   "idade_h": 6.5
   },
   "tg-jogobarato/113846-1": {
    "fonte": "Telegram",
@@ -580,7 +580,7 @@
    "publicado": "2026-12-04T23:18:10-0300",
    "canal": "Jogo Barato",
    "preco_de": null,
-   "idade_h": 6.0
+   "idade_h": 6.5
   },
   "promobit-3296109": {
    "fonte": "Promobit",
@@ -597,7 +597,7 @@
    "ressalvas": [],
    "id": "promobit-3296109",
    "publicado": "2026-12-04T23:56:04-0300",
-   "idade_h": 5.4
+   "idade_h": 5.9
   }
  },
  "alertados": {
@@ -645,81 +645,81 @@
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 11,
+   "buscas": 12,
    "barradas": 0
   },
   "Amazon": {
-   "falhas": 11,
+   "falhas": 12,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 11,
-   "barradas": 11
+   "buscas": 12,
+   "barradas": 12
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 11,
+   "buscas": 12,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 11,
+   "buscas": 12,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 11,
+   "buscas": 12,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 11,
+   "buscas": 12,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 11,
+   "buscas": 12,
    "barradas": 0
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 11,
+   "buscas": 12,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 11,
+   "buscas": 12,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 11,
+   "buscas": 12,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 11,
+   "buscas": 12,
    "barradas": 0
   }
  },
- "ultima": "2026-12-05T05:17:14-03:00",
+ "ultima": "2026-12-05T05:50:22-03:00",
  "pular": [],
  "resumo_dia": "2026-12-04",
  "encerradas": {
@@ -741,7 +741,7 @@
   {
    "loja": "Amazon",
    "modelo": "leitor",
-   "preco": 5099,
+   "preco": 4742.91,
    "link": "https://www.zoom.com.br/console-de-video-game/playstation-5-slim-1tb-bundle-astro-bot-gran-turismo-7",
    "titulo": "PlayStation®5 Slim Disk - Pacote ASTRO BOT e Gran Turismo 7"
   },
