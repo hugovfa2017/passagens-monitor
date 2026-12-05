@@ -219,7 +219,7 @@
    "ressalvas": [],
    "id": "promobit-3294804",
    "publicado": "2026-12-04T15:13:11-0300",
-   "idade_h": 20.6
+   "idade_h": 21.1
   },
   "promobit-3294839": {
    "fonte": "Promobit",
@@ -236,7 +236,7 @@
    "ressalvas": [],
    "id": "promobit-3294839",
    "publicado": "2026-12-04T15:18:09-0300",
-   "idade_h": 20.5
+   "idade_h": 21.0
   },
   "promobit-3294841": {
    "fonte": "Promobit",
@@ -253,7 +253,7 @@
    "ressalvas": [],
    "id": "promobit-3294841",
    "publicado": "2026-12-04T15:19:07-0300",
-   "idade_h": 20.5
+   "idade_h": 21.0
   },
   "promobit-3294834": {
    "fonte": "Promobit",
@@ -287,7 +287,7 @@
    "ressalvas": [],
    "id": "promobit-3294824",
    "publicado": "2026-12-04T15:16:45-0300",
-   "idade_h": 20.6
+   "idade_h": 21.0
   },
   "promobit-3294817": {
    "fonte": "Promobit",
@@ -304,7 +304,7 @@
    "ressalvas": [],
    "id": "promobit-3294817",
    "publicado": "2026-12-04T15:15:05-0300",
-   "idade_h": 20.6
+   "idade_h": 21.0
   },
   "promobit-3294818": {
    "fonte": "Promobit",
@@ -389,7 +389,7 @@
    "ressalvas": [],
    "id": "promobit-3296109",
    "publicado": "2026-12-04T23:56:04-0300",
-   "idade_h": 11.9
+   "idade_h": 12.4
   },
   "promobit-3296307": {
    "fonte": "Promobit",
@@ -406,7 +406,7 @@
    "ressalvas": [],
    "id": "promobit-3296307",
    "publicado": "2026-12-05T06:01:20-0300",
-   "idade_h": 5.8
+   "idade_h": 6.3
   },
   "promobit-3296318": {
    "fonte": "Promobit",
@@ -423,7 +423,7 @@
    "ressalvas": [],
    "id": "promobit-3296318",
    "publicado": "2026-12-05T06:21:32-0300",
-   "idade_h": 5.5
+   "idade_h": 5.9
   },
   "promobit-3296376": {
    "fonte": "Promobit",
@@ -440,7 +440,7 @@
    "ressalvas": [],
    "id": "promobit-3296376",
    "publicado": "2026-12-05T08:38:10-0300",
-   "idade_h": 3.2
+   "idade_h": 3.7
   }
  },
  "alertados": {
@@ -488,82 +488,84 @@
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 24,
+   "buscas": 25,
    "barradas": 0
   },
   "Amazon": {
-   "falhas": 24,
+   "falhas": 25,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 24,
-   "barradas": 24
+   "buscas": 25,
+   "barradas": 25
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 24,
+   "buscas": 25,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 24,
+   "buscas": 25,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 24,
+   "buscas": 25,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 24,
+   "buscas": 25,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 24,
+   "buscas": 25,
    "barradas": 0
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 24,
+   "buscas": 25,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 24,
+   "buscas": 25,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 24,
+   "buscas": 25,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 24,
+   "buscas": 25,
    "barradas": 0
   }
  },
- "ultima": "2026-12-05T11:50:18-03:00",
- "pular": [],
+ "ultima": "2026-12-05T12:17:17-03:00",
+ "pular": [
+  "Amazon"
+ ],
  "resumo_dia": "2026-12-05",
  "encerradas": {
   "promobit-3294140": {
@@ -577,7 +579,7 @@
   {
    "loja": "Amazon",
    "modelo": "digital",
-   "preco": 4599,
+   "preco": 4369.9,
    "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
    "titulo": "PlayStation®5 Slim Digital 825GB – Pacote ASTRO BOT e Gran Turismo 7"
   },
