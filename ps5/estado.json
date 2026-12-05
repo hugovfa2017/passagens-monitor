@@ -1,22 +1,5 @@
 {
  "postadas": {
-  "promobit-3293256": {
-   "fonte": "Promobit",
-   "loja": "Amazon",
-   "titulo": "Ghost of Ytei Complete Edition - PlayStation 5",
-   "preco": 273.9,
-   "link": "https://www.promobit.com.br/oferta/ghost-of-ytei-complete-edition-playstation-5-3293256/",
-   "tipo": "postada",
-   "origem": "promobit",
-   "cupom": null,
-   "cupom_origem": null,
-   "preco_sem_cupom": null,
-   "obs": "postado no Promobit",
-   "ressalvas": [],
-   "id": "promobit-3293256",
-   "publicado": "2026-12-04T08:46:47-0300",
-   "idade_h": 6.5
-  },
   "promobit-3293771": {
    "fonte": "Promobit",
    "loja": "Mercado Livre",
@@ -219,7 +202,7 @@
    "ressalvas": [],
    "id": "promobit-3294804",
    "publicado": "2026-12-04T15:13:11-0300",
-   "idade_h": 29.1
+   "idade_h": 29.6
   },
   "promobit-3294839": {
    "fonte": "Promobit",
@@ -389,7 +372,7 @@
    "ressalvas": [],
    "id": "promobit-3296109",
    "publicado": "2026-12-04T23:56:04-0300",
-   "idade_h": 20.4
+   "idade_h": 20.9
   },
   "promobit-3296307": {
    "fonte": "Promobit",
@@ -406,7 +389,7 @@
    "ressalvas": [],
    "id": "promobit-3296307",
    "publicado": "2026-12-05T06:01:20-0300",
-   "idade_h": 14.3
+   "idade_h": 14.8
   },
   "promobit-3296318": {
    "fonte": "Promobit",
@@ -423,7 +406,7 @@
    "ressalvas": [],
    "id": "promobit-3296318",
    "publicado": "2026-12-05T06:21:32-0300",
-   "idade_h": 13.9
+   "idade_h": 14.5
   },
   "promobit-3296376": {
    "fonte": "Promobit",
@@ -440,7 +423,7 @@
    "ressalvas": [],
    "id": "promobit-3296376",
    "publicado": "2026-12-05T08:38:10-0300",
-   "idade_h": 11.7
+   "idade_h": 12.2
   },
   "promobit-3296865": {
    "fonte": "Promobit",
@@ -457,7 +440,7 @@
    "ressalvas": [],
    "id": "promobit-3296865",
    "publicado": "2026-12-05T12:25:04-0300",
-   "idade_h": 7.9
+   "idade_h": 8.4
   },
   "tg-promobyteacheips5/7091-0": {
    "fonte": "Telegram",
@@ -478,7 +461,7 @@
    "publicado": "2026-12-05T13:51:22-0300",
    "canal": "Promobyte Achei PS5",
    "preco_de": null,
-   "idade_h": 6.4
+   "idade_h": 7.0
   },
   "gatry-2f5219d4-56b5-410e-9b76-c1b75102711d": {
    "fonte": "Gatry",
@@ -495,7 +478,7 @@
    "ressalvas": [],
    "id": "gatry-2f5219d4-56b5-410e-9b76-c1b75102711d",
    "publicado": "2026-12-05T16:17:13-0300",
-   "idade_h": 4.0
+   "idade_h": 4.6
   },
   "tg-meups4/56520-0": {
    "fonte": "Telegram",
@@ -516,7 +499,7 @@
    "publicado": "2026-12-05T16:06:01-0300",
    "canal": "MeuPlayStation",
    "preco_de": null,
-   "idade_h": 4.2
+   "idade_h": 4.7
   },
   "promobit-3297367": {
    "fonte": "Promobit",
@@ -533,7 +516,7 @@
    "ressalvas": [],
    "id": "promobit-3297367",
    "publicado": "2026-12-05T18:47:43-0300",
-   "idade_h": 1.5
+   "idade_h": 2.0
   },
   "promobit-3297411": {
    "fonte": "Promobit",
@@ -550,7 +533,24 @@
    "ressalvas": [],
    "id": "promobit-3297411",
    "publicado": "2026-12-05T19:30:08-0300",
-   "idade_h": 0.8
+   "idade_h": 1.3
+  },
+  "promobit-3297480": {
+   "fonte": "Promobit",
+   "loja": "Magazine Luiza",
+   "titulo": "Tomb Raider I-III Remastered Starring Lara Croft PS5 Midia Fisica",
+   "preco": 158.37,
+   "link": "https://www.promobit.com.br/oferta/tomb-raider-i-iii-remastered-starring-lara-croft-ps5-midia-fisica-3297480/",
+   "tipo": "postada",
+   "origem": "promobit",
+   "cupom": null,
+   "cupom_origem": null,
+   "preco_sem_cupom": null,
+   "obs": "postado no Promobit",
+   "ressalvas": [],
+   "id": "promobit-3297480",
+   "publicado": "2026-12-05T20:26:34-0300",
+   "idade_h": 0.4
   }
  },
  "alertados": {
@@ -598,81 +598,81 @@
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 41,
+   "buscas": 42,
    "barradas": 0
   },
   "Amazon": {
-   "falhas": 0,
+   "falhas": 1,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 41,
-   "barradas": 31
+   "buscas": 42,
+   "barradas": 32
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 41,
+   "buscas": 42,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 41,
+   "buscas": 42,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 41,
+   "buscas": 42,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 41,
+   "buscas": 42,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 41,
+   "buscas": 42,
    "barradas": 0
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 41,
+   "buscas": 42,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 41,
+   "buscas": 42,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 41,
+   "buscas": 42,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 41,
+   "buscas": 42,
    "barradas": 0
   }
  },
- "ultima": "2026-12-05T20:17:23-03:00",
+ "ultima": "2026-12-05T20:50:18-03:00",
  "pular": [],
  "resumo_dia": "2026-12-05",
  "encerradas": {
@@ -688,14 +688,14 @@
    "loja": "Amazon",
    "modelo": "digital",
    "preco": 4369.9,
-   "link": "https://www.amazon.com.br/dp/B0FPGF9J2J",
+   "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
    "titulo": "PlayStation®5 Slim Digital 825GB – Pacote ASTRO BOT e Gran Turismo 7"
   },
   {
    "loja": "Amazon",
    "modelo": "leitor",
    "preco": 4742.91,
-   "link": "https://www.amazon.com.br/dp/B0F8R9NDXC",
+   "link": "https://www.zoom.com.br/console-de-video-game/playstation-5-slim-1tb-bundle-astro-bot-gran-turismo-7",
    "titulo": "PlayStation®5 Slim Disk - Pacote ASTRO BOT e Gran Turismo 7"
   },
   {
@@ -725,13 +725,6 @@
    "preco": 5099,
    "link": "https://www.kabum.com.br/produto/934759/console-sony-playstation-5-com-leitor-de-discos-ssd-1tb-controle-sem-fio-dualsense-2-jogos",
    "titulo": "Console Sony PlayStation 5, Com Leitor de Discos, SSD 1TB, Controle Sem Fio DualSense + 2 Jogos"
-  },
-  {
-   "loja": "Magazine Luiza",
-   "modelo": "digital",
-   "preco": 4752.03,
-   "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-edicao-digital-sony-4k",
-   "titulo": "PlayStation 5 Edição Digital 825GB 1 Controle Branco Sony, Branco"
   },
   {
    "loja": "Magazine Luiza",
