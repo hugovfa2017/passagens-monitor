@@ -355,7 +355,7 @@
    "ressalvas": [],
    "id": "promobit-3294804",
    "publicado": "2026-12-04T15:13:11-0300",
-   "idade_h": 16.1
+   "idade_h": 16.6
   },
   "promobit-3294839": {
    "fonte": "Promobit",
@@ -372,7 +372,7 @@
    "ressalvas": [],
    "id": "promobit-3294839",
    "publicado": "2026-12-04T15:18:09-0300",
-   "idade_h": 16.0
+   "idade_h": 16.5
   },
   "promobit-3294841": {
    "fonte": "Promobit",
@@ -389,7 +389,7 @@
    "ressalvas": [],
    "id": "promobit-3294841",
    "publicado": "2026-12-04T15:19:07-0300",
-   "idade_h": 16.0
+   "idade_h": 16.5
   },
   "promobit-3294834": {
    "fonte": "Promobit",
@@ -423,7 +423,7 @@
    "ressalvas": [],
    "id": "promobit-3294824",
    "publicado": "2026-12-04T15:16:45-0300",
-   "idade_h": 16.0
+   "idade_h": 16.6
   },
   "promobit-3294817": {
    "fonte": "Promobit",
@@ -440,7 +440,7 @@
    "ressalvas": [],
    "id": "promobit-3294817",
    "publicado": "2026-12-04T15:15:05-0300",
-   "idade_h": 16.0
+   "idade_h": 16.6
   },
   "promobit-3294818": {
    "fonte": "Promobit",
@@ -457,7 +457,7 @@
    "ressalvas": [],
    "id": "promobit-3294818",
    "publicado": "2026-12-04T15:15:22-0300",
-   "idade_h": 16.0
+   "idade_h": 16.6
   },
   "promobit-3294786": {
    "fonte": "Promobit",
@@ -527,7 +527,7 @@
    "publicado": "2026-12-04T23:18:10-0300",
    "canal": "Jogo Barato",
    "preco_de": null,
-   "idade_h": 8.0
+   "idade_h": 8.5
   },
   "tg-jogobarato/113846-1": {
    "fonte": "Telegram",
@@ -546,7 +546,7 @@
    "publicado": "2026-12-04T23:18:10-0300",
    "canal": "Jogo Barato",
    "preco_de": null,
-   "idade_h": 8.0
+   "idade_h": 8.5
   },
   "promobit-3296109": {
    "fonte": "Promobit",
@@ -563,7 +563,7 @@
    "ressalvas": [],
    "id": "promobit-3296109",
    "publicado": "2026-12-04T23:56:04-0300",
-   "idade_h": 7.4
+   "idade_h": 7.9
   },
   "promobit-3296307": {
    "fonte": "Promobit",
@@ -580,7 +580,7 @@
    "ressalvas": [],
    "id": "promobit-3296307",
    "publicado": "2026-12-05T06:01:20-0300",
-   "idade_h": 1.3
+   "idade_h": 1.8
   },
   "promobit-3296318": {
    "fonte": "Promobit",
@@ -597,7 +597,7 @@
    "ressalvas": [],
    "id": "promobit-3296318",
    "publicado": "2026-12-05T06:21:32-0300",
-   "idade_h": 0.9
+   "idade_h": 1.5
   }
  },
  "alertados": {
@@ -645,81 +645,81 @@
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 15,
+   "buscas": 16,
    "barradas": 0
   },
   "Amazon": {
-   "falhas": 15,
+   "falhas": 16,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 15,
-   "barradas": 15
+   "buscas": 16,
+   "barradas": 16
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 15,
+   "buscas": 16,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 15,
+   "buscas": 16,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 15,
+   "buscas": 16,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 15,
+   "buscas": 16,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 15,
+   "buscas": 16,
    "barradas": 0
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 15,
+   "buscas": 16,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 15,
+   "buscas": 16,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 15,
+   "buscas": 16,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-05",
-   "buscas": 15,
+   "buscas": 16,
    "barradas": 0
   }
  },
- "ultima": "2026-12-05T07:17:16-03:00",
+ "ultima": "2026-12-05T07:50:20-03:00",
  "pular": [],
  "resumo_dia": "2026-12-04",
  "encerradas": {
@@ -776,9 +776,9 @@
   {
    "loja": "Magazine Luiza",
    "modelo": "digital",
-   "preco": 4417.06,
-   "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-4k",
-   "titulo": "Console Sony PlayStation 5 Edição Digital Slim, SSD 825GB, Controle Du"
+   "preco": 4752.03,
+   "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-edicao-digital-sony-4k",
+   "titulo": "PlayStation 5 Edição Digital 825GB 1 Controle Branco Sony, Branco"
   },
   {
    "loja": "Magazine Luiza",
