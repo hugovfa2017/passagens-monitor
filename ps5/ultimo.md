@@ -1,4 +1,4 @@
-# PS5 — última varredura: 2026-12-04 22:17 (hora de Brasília)
+# PS5 — última varredura: 2026-12-04 22:46 (hora de Brasília)
 
 **Mais barato agora:** PS5 com leitor de disco por R$ 3.955 na Shopee · confira se é a versão nacional, visto em 5 lugares, postado há 8h
 
@@ -17,8 +17,8 @@ Telegram: sem mensagem nesta varredura
 
 - Amazon: `INFLUPRIME` (Garanta R$150 OFF em todo o site com cupom #Amazon) → PS5 Digital de R$ 4.364,03 por ~R$ 4.214,03
 - KaBuM!: `MORDIDA600` (KaBuM!: cupom de R$ 600 OFF em hardwares e eletrônicos) → PS5 Digital de R$ 4.370,07 por ~R$ 3.770,07; `IDEA5` (Garanta 5% OFF em tecnologia e acessórios com cupom KaBuM!) → PS5 Digital de R$ 4.370,07 por ~R$ 4.151,57; `TONOKABUM` (KaBuM!: cupom de 5% OFF em eletrônicos e hardware) → PS5 Digital de R$ 4.370,07 por ~R$ 4.151,57; `PLAY100` (R$ 100 OFF em consoles e acessórios gamer com cupom KaBuM!) → PS5 Digital de R$ 4.370,07 por ~R$ 4.270,07
+- Magazine Luiza: `INFLU150BLACK` (Cupom de desconto Magalu: R$ 150 OFF em todo o site) → PS5 Digital de R$ 4.417,06 por ~R$ 4.267,06; `INFLU100` (Cupom de desconto Magazine Luiza: R$100 OFF em todo o site) → PS5 Digital de R$ 4.417,06 por ~R$ 4.317,06; `PROMOBIT100` (Cupom de desconto Magazine Luiza: R$ 100 OFF em todo o site) → PS5 Digital de R$ 4.417,06 por ~R$ 4.317,06
 - Americanas: `PROMOBIT` (Cupom de desconto Americanas: R$ 250 OFF em todo o site) → PS5 Digital de R$ 4.654,05 por ~R$ 4.404,05
-- Magazine Luiza: `INFLU150BLACK` (Cupom de desconto Magalu: R$ 150 OFF em todo o site) → PS5 com leitor de disco de R$ 4.783,08 por ~R$ 4.633,08; `INFLU100` (Cupom de desconto Magazine Luiza: R$100 OFF em todo o site) → PS5 com leitor de disco de R$ 4.783,08 por ~R$ 4.683,08; `PROMOBIT100` (Cupom de desconto Magazine Luiza: R$ 100 OFF em todo o site) → PS5 com leitor de disco de R$ 4.783,08 por ~R$ 4.683,08
 - Mercado Livre: `CONECTAMELI` (10% OFF em compras acima de R$199, limite de R$150 Cupom: «CONECTAMELI)
 
 ## À parte: importado
@@ -29,12 +29,12 @@ Telegram: sem mensagem nesta varredura
 ## Fontes
 
 - KaBuM!: ok, 31 itens
-- Amazon: falhou (Bloqueado: a Amazon pediu verificação (página sem resultados)) · barrada em 38 de 45 buscas hoje
+- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 39 de 46 buscas hoje
 - Americanas: ok, 14 itens
 - Fast Shop: ok, 3 itens
 - Webcontinental: ok, 50 itens
 - Bemol: ok, 4 itens
-- Zoom: ok, 23 itens
+- Zoom: ok, 25 itens
 - Promobit: ok, 9 itens
 - Gatry: ok, 0 itens (40 ofertas no feed)
 - Telegram: ok, 34 itens (23 de 23 canais)
