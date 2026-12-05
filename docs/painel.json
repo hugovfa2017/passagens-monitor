@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-05 14:21",
+  "quando": "2026-12-05 15:21",
   "alerta": "🔥 Hora de comprar: H, volta R$330 (alvo R$350)\nCom 7+ dias de antecedência, dá para desistir em até 24 h sem custo (ANAC). Prefira emissão imediata.",
   "ordem": [
    "FOR",
@@ -65,25 +65,25 @@
   "fontes": {
    "Google": {
     "buscas": 19,
-    "voos": 431,
+    "voos": 429,
     "conferidos": 12,
     "ofertas": 12,
     "bloqueio": null,
     "listas": {
      "vazias": 0,
-     "repetidas": 3,
-     "exemplo": "dos | Pesquisa de voo | Só ida | 1 | Econômica | Fortaleza FOR · Mossoró MVF · Juazeiro do Norte JDO · Natal NAT | São Paulo GRU CGH · Campinas VCP | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca |  @ /travel/flights/search"
+     "repetidas": 0,
+     "exemplo": null
     },
     "diretos": {
      "telas": 12,
      "lidas": 12
     },
     "sem_preco": {},
-    "seg": 58
+    "seg": 55
    },
    "MaxMilhas": {
     "buscas": 9,
-    "com_voo": 8
+    "com_voo": 9
    },
    "Vai de Promo": {
     "buscas": 8,
@@ -106,7 +106,7 @@
   },
   "mossoro": {
    "buscas": 1,
-   "voos": 0
+   "voos": 3
   },
   "taxa_mala": {
    "Gol": 132,
@@ -132,17 +132,17 @@
   "alvo": 350,
   "igual_a": null,
   "recomendada": {
-   "d": "2027-02-27",
+   "d": "2027-02-24",
    "orig": "JDO",
    "dest": "GRU",
    "cia": "Gol",
-   "saida": "19:05",
-   "chegada": "22:20",
+   "saida": "04:50",
+   "chegada": "08:05",
    "tipo": "direto",
    "pp": 330,
    "vend": "MaxMilhas",
-   "link": "https://www.maxmilhas.com.br/busca-passagens-aereas/OW/JDO/GRU/2027-02-27/1/0/0/EC",
-   "dia": "sáb 27/02"
+   "link": "https://www.maxmilhas.com.br/busca-passagens-aereas/OW/JDO/GRU/2027-02-24/1/0/0/EC",
+   "dia": "qua 24/02"
   },
   "mais_barata": null,
   "comprado": null,
@@ -155,10 +155,6 @@
   },
   "fora": null,
   "historico": [
-   [
-    "2026-11-21 13:27",
-    374
-   ],
    [
     "2026-11-21 14:26",
     371
@@ -649,7 +645,7 @@
   "d": "2027-02-12",
   "dia": "sex 12/02",
   "ne": "FOR",
-  "pp": 459,
+  "pp": 481,
   "conf": true
  },
  {
@@ -1024,10 +1020,19 @@
  {
   "tipo": "celula",
   "serie": "h.depois",
+  "d": "2027-02-25",
+  "dia": "qui 25/02",
+  "ne": "MVF",
+  "pp": 863,
+  "conf": true
+ },
+ {
+  "tipo": "celula",
+  "serie": "h.depois",
   "d": "2027-02-26",
   "dia": "sex 26/02",
   "ne": "JDO",
-  "pp": 346,
+  "pp": 330,
   "conf": true
  },
  {
@@ -1054,7 +1059,7 @@
   "d": "2027-02-27",
   "dia": "sáb 27/02",
   "ne": "JDO",
-  "pp": 330,
+  "pp": 346,
   "conf": true
  },
  {
