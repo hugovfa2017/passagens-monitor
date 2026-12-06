@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-06 19:22",
+  "quando": "2026-12-06 20:21",
   "alerta": "🔥 Hora de comprar: H, volta R$343 (alvo R$350)\nCom 7+ dias de antecedência, dá para desistir em até 24 h sem custo (ANAC). Prefira emissão imediata.",
   "ordem": [
    "FOR",
@@ -65,28 +65,28 @@
   "fontes": {
    "Google": {
     "buscas": 19,
-    "voos": 433,
+    "voos": 421,
     "conferidos": 11,
     "ofertas": 11,
     "bloqueio": null,
     "listas": {
      "vazias": 0,
-     "repetidas": 2,
-     "exemplo": "dos | Pesquisa de voo | Só ida | 1 | Econômica | Fortaleza FOR · Mossoró MVF · Juazeiro do Norte JDO · Natal NAT | São Paulo GRU CGH · Campinas VCP | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca |  @ /travel/flights/search"
+     "repetidas": 0,
+     "exemplo": null
     },
     "diretos": {
      "telas": 11,
      "lidas": 11
     },
     "sem_preco": {},
-    "seg": 74
-   },
-   "MaxMilhas": {
-    "buscas": 9,
-    "com_voo": 8
+    "seg": 50
    },
    "Vai de Promo": {
     "buscas": 8,
+    "com_voo": 8
+   },
+   "MaxMilhas": {
+    "buscas": 9,
     "com_voo": 8
    },
    "Zupper": {
@@ -109,7 +109,7 @@
    "voos": 0
   },
   "taxa_mala": {
-   "Gol": 136,
+   "Gol": 146,
    "LATAM": 121
   },
   "grupos": [
@@ -155,10 +155,6 @@
   },
   "fora": null,
   "historico": [
-   [
-    "2026-11-22 18:25",
-    372
-   ],
    [
     "2026-11-22 19:27",
     384
@@ -1032,7 +1028,7 @@
   "d": "2027-02-25",
   "dia": "qui 25/02",
   "ne": "JDO",
-  "pp": 367,
+  "pp": 362,
   "conf": true
  },
  {
@@ -1113,7 +1109,7 @@
   "d": "2027-02-28",
   "dia": "dom 28/02",
   "ne": "JDO",
-  "pp": 362,
+  "pp": 367,
   "conf": true
  },
  {
