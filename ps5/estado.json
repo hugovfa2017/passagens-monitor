@@ -134,7 +134,7 @@
    "ressalvas": [],
    "id": "promobit-3294804",
    "publicado": "2026-12-04T15:13:11-0300",
-   "idade_h": 32.6
+   "idade_h": 33.1
   },
   "promobit-3294839": {
    "fonte": "Promobit",
@@ -151,7 +151,7 @@
    "ressalvas": [],
    "id": "promobit-3294839",
    "publicado": "2026-12-04T15:18:09-0300",
-   "idade_h": 29.0
+   "idade_h": 33.0
   },
   "promobit-3294841": {
    "fonte": "Promobit",
@@ -304,7 +304,7 @@
    "ressalvas": [],
    "id": "promobit-3296109",
    "publicado": "2026-12-04T23:56:04-0300",
-   "idade_h": 23.9
+   "idade_h": 24.4
   },
   "promobit-3296307": {
    "fonte": "Promobit",
@@ -321,7 +321,7 @@
    "ressalvas": [],
    "id": "promobit-3296307",
    "publicado": "2026-12-05T06:01:20-0300",
-   "idade_h": 17.8
+   "idade_h": 18.3
   },
   "promobit-3296318": {
    "fonte": "Promobit",
@@ -338,7 +338,7 @@
    "ressalvas": [],
    "id": "promobit-3296318",
    "publicado": "2026-12-05T06:21:32-0300",
-   "idade_h": 17.5
+   "idade_h": 17.9
   },
   "promobit-3296376": {
    "fonte": "Promobit",
@@ -355,7 +355,7 @@
    "ressalvas": [],
    "id": "promobit-3296376",
    "publicado": "2026-12-05T08:38:10-0300",
-   "idade_h": 15.2
+   "idade_h": 15.7
   },
   "promobit-3296865": {
    "fonte": "Promobit",
@@ -372,7 +372,7 @@
    "ressalvas": [],
    "id": "promobit-3296865",
    "publicado": "2026-12-05T12:25:04-0300",
-   "idade_h": 11.4
+   "idade_h": 11.9
   },
   "tg-promobyteacheips5/7091-0": {
    "fonte": "Telegram",
@@ -393,7 +393,7 @@
    "publicado": "2026-12-05T13:51:22-0300",
    "canal": "Promobyte Achei PS5",
    "preco_de": null,
-   "idade_h": 10.0
+   "idade_h": 10.4
   },
   "gatry-2f5219d4-56b5-410e-9b76-c1b75102711d": {
    "fonte": "Gatry",
@@ -410,7 +410,7 @@
    "ressalvas": [],
    "id": "gatry-2f5219d4-56b5-410e-9b76-c1b75102711d",
    "publicado": "2026-12-05T16:17:13-0300",
-   "idade_h": 7.6
+   "idade_h": 8.0
   },
   "tg-meups4/56520-0": {
    "fonte": "Telegram",
@@ -431,7 +431,7 @@
    "publicado": "2026-12-05T16:06:01-0300",
    "canal": "MeuPlayStation",
    "preco_de": null,
-   "idade_h": 7.7
+   "idade_h": 8.2
   },
   "promobit-3297367": {
    "fonte": "Promobit",
@@ -448,7 +448,7 @@
    "ressalvas": [],
    "id": "promobit-3297367",
    "publicado": "2026-12-05T18:47:43-0300",
-   "idade_h": 5.0
+   "idade_h": 5.5
   },
   "promobit-3297411": {
    "fonte": "Promobit",
@@ -465,7 +465,7 @@
    "ressalvas": [],
    "id": "promobit-3297411",
    "publicado": "2026-12-05T19:30:08-0300",
-   "idade_h": 4.3
+   "idade_h": 4.8
   },
   "promobit-3297480": {
    "fonte": "Promobit",
@@ -482,7 +482,64 @@
    "ressalvas": [],
    "id": "promobit-3297480",
    "publicado": "2026-12-05T20:26:34-0300",
-   "idade_h": 3.4
+   "idade_h": 3.8
+  },
+  "tg-nerdofertas/158533-0": {
+   "fonte": "Telegram",
+   "loja": "Shopee",
+   "titulo": "Console PlayStation 5 Slim Edição Disk 1TB SSD PS5",
+   "preco": 3955.91,
+   "link": "https://t.me/nerdofertas/158533",
+   "tipo": "grupo",
+   "origem": "nerdofertas",
+   "cupom": null,
+   "cupom_origem": null,
+   "preco_sem_cupom": null,
+   "obs": "postado no canal Nerd Ofertas",
+   "ressalvas": [],
+   "id": "tg-nerdofertas/158533-0",
+   "publicado": "2026-12-06T00:13:24-0300",
+   "canal": "Nerd Ofertas",
+   "preco_de": null,
+   "idade_h": 0.1
+  },
+  "tg-superofertasbr/35403-0": {
+   "fonte": "Telegram",
+   "loja": "?",
+   "titulo": "Console PlayStation 5 Slim Edição Disk 1TB SSD PS5",
+   "preco": 3955.91,
+   "link": "https://t.me/superofertasbr/35403",
+   "tipo": "grupo",
+   "origem": "nerdofertas",
+   "cupom": null,
+   "cupom_origem": null,
+   "preco_sem_cupom": null,
+   "obs": "postado no canal Super Ofertas BR",
+   "ressalvas": [],
+   "id": "tg-superofertasbr/35403-0",
+   "publicado": "2026-12-06T00:13:42-0300",
+   "canal": "Super Ofertas BR",
+   "preco_de": null,
+   "idade_h": 0.1
+  },
+  "tg-cjpromos/86880-0": {
+   "fonte": "Telegram",
+   "loja": "Shopee",
+   "titulo": "Console PlayStation 5 Slim Edição Disk 1TB SSD PS5",
+   "preco": 3955.91,
+   "link": "https://t.me/cjpromos/86880",
+   "tipo": "grupo",
+   "origem": "cjpromos",
+   "cupom": null,
+   "cupom_origem": null,
+   "preco_sem_cupom": null,
+   "obs": "postado no canal CJ Promoções",
+   "ressalvas": [],
+   "id": "tg-cjpromos/86880-0",
+   "publicado": "2026-12-06T00:13:24-0300",
+   "canal": "CJ Promoções",
+   "preco_de": null,
+   "idade_h": 0.1
   }
  },
  "alertados": {
@@ -529,82 +586,82 @@
   "KaBuM!": {
    "falhas": 0,
    "ja_funcionou": true,
-   "dia": "2026-12-05",
-   "buscas": 48,
+   "dia": "2026-12-06",
+   "buscas": 1,
    "barradas": 0
   },
   "Amazon": {
-   "falhas": 2,
+   "falhas": 3,
    "ja_funcionou": true,
-   "dia": "2026-12-05",
-   "buscas": 48,
-   "barradas": 37
+   "dia": "2026-12-06",
+   "buscas": 1,
+   "barradas": 1
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
-   "dia": "2026-12-05",
-   "buscas": 48,
+   "dia": "2026-12-06",
+   "buscas": 1,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
-   "dia": "2026-12-05",
-   "buscas": 48,
+   "dia": "2026-12-06",
+   "buscas": 1,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
-   "dia": "2026-12-05",
-   "buscas": 48,
+   "dia": "2026-12-06",
+   "buscas": 1,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
-   "dia": "2026-12-05",
-   "buscas": 48,
+   "dia": "2026-12-06",
+   "buscas": 1,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
-   "dia": "2026-12-05",
-   "buscas": 48,
+   "dia": "2026-12-06",
+   "buscas": 1,
    "barradas": 0
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
-   "dia": "2026-12-05",
-   "buscas": 48,
+   "dia": "2026-12-06",
+   "buscas": 1,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
-   "dia": "2026-12-05",
-   "buscas": 48,
+   "dia": "2026-12-06",
+   "buscas": 1,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
-   "dia": "2026-12-05",
-   "buscas": 48,
+   "dia": "2026-12-06",
+   "buscas": 1,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
-   "dia": "2026-12-05",
-   "buscas": 48,
+   "dia": "2026-12-06",
+   "buscas": 1,
    "barradas": 0
   }
  },
- "ultima": "2026-12-05T23:50:20-03:00",
+ "ultima": "2026-12-06T00:17:16-03:00",
  "pular": [],
  "resumo_dia": "2026-12-05",
  "encerradas": {
@@ -648,15 +705,22 @@
    "loja": "KaBuM!",
    "modelo": "digital",
    "preco": 4461.03,
-   "link": "https://www.kabum.com.br/produto/989702/console-sony-playstation-5-ssd-825gb-controle-sem-fio-dualsense-2-jogos-digitais-edicao-digital",
-   "titulo": "Console Sony PlayStation 5, SSD 825GB, Controle Sem Fio DualSense + 2 Jogos Digitais, Edição Digital"
+   "link": "https://www.kabum.com.br/produto/934760/console-sony-playstation-5-edicao-digital-ssd-825gb-controle-sem-fio-dualsense-2-jogos-digitais",
+   "titulo": "Console Sony PlayStation 5, Edição Digital, SSD 825GB, Controle Sem Fio DualSense + 2 Jogos Digitais"
+  },
+  {
+   "loja": "KaBuM!",
+   "modelo": "leitor",
+   "preco": 4742.07,
+   "link": "https://www.kabum.com.br/produto/1049973/console-playstation-5-sony-ssd-1tb-leitor-de-discos-controle-dualsense-astro-s-playroom-branco-1000049892",
+   "titulo": "Console PlayStation 5 Sony, SSD 1TB, Leitor de Discos, Controle DualSense, Astro's Playroom, Branco - 1000049892"
   },
   {
    "loja": "Magazine Luiza",
    "modelo": "digital",
    "preco": 4752.03,
    "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-edicao-digital-sony-4k",
-   "titulo": "PlayStation 5 Edição Digital 825GB 1 Controle Branco Sony, Branco"
+   "titulo": "PlayStation 5 Edição Digital 825GB"
   },
   {
    "loja": "Magazine Luiza",
