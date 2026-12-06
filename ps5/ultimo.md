@@ -1,4 +1,4 @@
-# PS5 — última varredura: 2026-12-05 23:17 (hora de Brasília)
+# PS5 — última varredura: 2026-12-05 23:50 (hora de Brasília)
 
 **Mais barato agora:** PS5 Digital por R$ 4.361,03 na KaBuM! · Magalu com cupom PLAY100 (sem cupom R$ 4.461,03) · à vista no Pix
 
@@ -27,19 +27,19 @@ Telegram: sem mensagem nesta varredura
 
 ## Fontes
 
-- KaBuM!: ok, 28 itens
-- Amazon: falhou (Bloqueado: a Amazon pediu verificação (página sem resultados)) · barrada em 36 de 47 buscas hoje
+- KaBuM!: ok, 26 itens
+- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 37 de 48 buscas hoje
 - Americanas: ok, 13 itens
 - Fast Shop: ok, 5 itens
 - Webcontinental: ok, 50 itens
 - Bemol: ok, 3 itens
-- Zoom: ok, 24 itens
+- Zoom: ok, 23 itens
 - Promobit: ok, 9 itens
 - Gatry: ok, 1 itens (40 ofertas no feed)
 - Telegram: ok, 23 itens (23 de 23 canais)
 - Leilões: ok, 0 itens (3 de 3 sites)
 
-Descartados: 115 não é console PS5, 3 preço fora da faixa de PS5 com leitor de disco
+Descartados: 114 não é console PS5, 3 preço fora da faixa de PS5 com leitor de disco
 
 Painel: https://hugovfa2017.github.io/passagens-monitor/ps5/
 
