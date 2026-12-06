@@ -1,6 +1,6 @@
-# Passagens: última busca em 2026-12-05 22:22
+# Passagens: última busca em 2026-12-05 23:22
 
-✈️ Passagens · sáb 05/12, 22:22
+✈️ Passagens · sáb 05/12, 23:22
 Preço por pessoa, sem mala, conferido nesta busca.
 🔥 Hora de comprar: H, volta R$343 (alvo R$350)
 Com 7+ dias de antecedência, dá para desistir em até 24 h sem custo (ANAC). Prefira emissão imediata.
@@ -19,14 +19,14 @@ Volta · 10 a 28/02
 • R$368 · dom 28/02 · 03h20 Juazeiro → 06h25 Guarulhos · LATAM 3889, direto · clique aqui (LATAM)
 • R$369 · qua 24/02 · 18h30 Juazeiro → 21h35 Guarulhos · LATAM 4687, direto · clique aqui (Zupper)
 • R$374 · qua 24/02 · 03h20 Juazeiro → 06h25 Guarulhos · LATAM 3889, direto · clique aqui (MaxMilhas)
-• R$374 · sex 26/02 · 03h20 Juazeiro → 06h25 Guarulhos · LATAM 3889, direto · clique aqui (MaxMilhas)
+• R$378 · sex 26/02 · 03h20 Juazeiro → 06h25 Guarulhos · LATAM 3889, direto · clique aqui (Vai de Promo)
 • R$381 · sex 19/02 · 18h30 Juazeiro → 21h35 Guarulhos · LATAM, direto · clique aqui (MaxMilhas)
-• R$389 · dom 28/02 · 11h20 Juazeiro → 14h25 Guarulhos · LATAM, direto · clique aqui (MaxMilhas)
+• R$393 · dom 28/02 · 11h20 Juazeiro → 14h25 Guarulhos · LATAM, direto · clique aqui (Vai de Promo)
 • R$432 · qua 24/02 · 18h10 Juazeiro → 21h25 Guarulhos · Gol 1579, direto · clique aqui (Vai de Promo)
-📅 Outras datas conferidas: ter 16/02 R$481 (Fortaleza) · dom 21/02 R$505 (Fortaleza) · ter 23/02 R$505 (Fortaleza) · qui 11/02 R$652 (Natal)
-Outras datas, preço ainda não conferido: qui 18/02 R$434 · qua 17/02 R$439
+📅 Outras datas conferidas: sex 12/02 R$481 (Fortaleza) · ter 16/02 R$505 (Fortaleza) · sáb 20/02 R$505 (Fortaleza) · seg 22/02 R$505 (Fortaleza)
+Outras datas, preço ainda não conferido: qui 18/02 R$434 · ter 23/02 R$505
 
-⭐ = melhor opção pela ordem Fortaleza, Mossoró, Juazeiro, Natal · Mossoró: nenhum voo à venda · 🧳 mala de 23 kg: +R$119 a R$121 por trecho · 123milhas, Viaza não responderam
+⭐ = melhor opção pela ordem Fortaleza, Mossoró, Juazeiro, Natal · 🧳 mala de 23 kg: +R$119 a R$121 por trecho · 123milhas, Viaza não responderam
 
 Telegram: TELEGRAM_ENVIADO
 
