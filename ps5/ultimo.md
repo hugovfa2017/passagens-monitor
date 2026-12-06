@@ -1,11 +1,11 @@
-# PS5 — última varredura: 2026-12-06 19:17 (hora de Brasília)
+# PS5 — última varredura: 2026-12-06 19:50 (hora de Brasília)
 
 **Mais barato agora:** PS5 com leitor de disco por R$ 4.342 na Amazon com cupom GAMES15OFF · assinante Prime, visto em 5 lugares, postado há 1h
 
 - **PS5 com leitor de disco**: R$ 4.342 na Amazon com cupom GAMES15OFF · assinante Prime, visto em 5 lugares, postado há 1h
    sem cupom: R$ 4.742,91 na Amazon
 - **PS5 Digital**: R$ 4.364 na Amazon · postado há 10h
-   não confirmada: R$ 4.179,05 na Magazine Luiza · postado há 1h
+   não confirmada: R$ 4.179,05 na Magazine Luiza · postado há 2h
 - **PS5 Pro**: R$ 7.999 na Amazon · visto em 2 lugares
 
 ## Alertas
@@ -18,7 +18,7 @@ Telegram: sem mensagem nesta varredura
 
 - Americanas: `PROMOBIT` (Cupom de desconto Americanas: R$ 250 OFF em todo o site) → PS5 Digital de R$ 4.654,05 por ~R$ 4.404,05
 - Amazon: `INFLUPRIME` (Garanta R$150 OFF em todo o site com cupom #Amazon) → PS5 com leitor de disco de R$ 4.742,91 por ~R$ 4.592,91
-- Magazine Luiza: `INFLU150BLACK` (Cupom de desconto Magalu: R$ 150 OFF em todo o site) → PS5 Digital de R$ 4.752,03 por ~R$ 4.602,03; `INFLU100` (Cupom de desconto Magazine Luiza: R$100 OFF em todo o site) → PS5 Digital de R$ 4.752,03 por ~R$ 4.652,03; `PROMOBIT100` (Cupom de desconto Magazine Luiza: R$ 100 OFF em todo o site) → PS5 Digital de R$ 4.752,03 por ~R$ 4.652,03
+- Magazine Luiza: `INFLU150BLACK` (Cupom de desconto Magalu: R$ 150 OFF em todo o site) → PS5 com leitor de disco de R$ 4.783,08 por ~R$ 4.633,08; `INFLU100` (Cupom de desconto Magazine Luiza: R$100 OFF em todo o site) → PS5 com leitor de disco de R$ 4.783,08 por ~R$ 4.683,08; `PROMOBIT100` (Cupom de desconto Magazine Luiza: R$ 100 OFF em todo o site) → PS5 com leitor de disco de R$ 4.783,08 por ~R$ 4.683,08
 - KaBuM!: `PLAY100` (R$ 100 OFF em consoles e acessórios gamer com cupom KaBuM!)
 
 ## À parte: importado
@@ -32,18 +32,18 @@ Telegram: sem mensagem nesta varredura
 
 ## Fontes
 
-- KaBuM!: ok, 24 itens
-- Amazon: ok, 55 itens · barrada em 17 de 39 buscas hoje
+- KaBuM!: ok, 23 itens
+- Amazon: ok, 42 itens · barrada em 17 de 40 buscas hoje
 - Americanas: ok, 13 itens
 - Fast Shop: ok, 5 itens
 - Webcontinental: ok, 49 itens
 - Bemol: ok, 3 itens
-- Zoom: ok, 18 itens
+- Zoom: ok, 17 itens
 - Promobit: ok, 12 itens
 - Gatry: ok, 1 itens (39 ofertas no feed)
 - Telegram: ok, 15 itens (23 de 23 canais)
 - Leilões: ok, 0 itens (3 de 3 sites)
 
-Descartados: 158 não é console PS5, 4 preço fora da faixa de PS5 com leitor de disco
+Descartados: 150 não é console PS5, 4 preço fora da faixa de PS5 com leitor de disco
 
 Painel: https://hugovfa2017.github.io/passagens-monitor/ps5/
