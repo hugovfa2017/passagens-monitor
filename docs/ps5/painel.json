@@ -1,31 +1,57 @@
 {
- "atualizado": "2026-12-06 18:17",
+ "atualizado": "2026-12-06 18:50",
  "mais_barato": {
-  "modelo": "digital",
-  "fonte": "Zoom",
-  "loja": "Magazine Luiza",
-  "titulo": "Console PlayStation 5 Slim Digital 825GB com controle Dualsense - Sony",
-  "preco": 4179.05,
+  "modelo": "leitor",
+  "fonte": "Promobit",
+  "loja": "Amazon",
+  "titulo": "PlayStation5 Slim Disk - Pacote ASTRO BOT e Gran Turismo 7",
+  "preco": 4342.0,
   "preco_sem_cupom": null,
-  "cupom": null,
-  "cupom_origem": null,
-  "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-4k",
-  "obs": "à vista",
-  "detalhes": "",
-  "idade_h": null,
-  "tipo": "comparador",
+  "cupom": "GAMES15OFF",
+  "cupom_origem": "postado",
+  "link": "https://www.promobit.com.br/oferta/playstation5-slim-disk-pacote-astro-bot-e-gran-turismo-7-3298414/",
+  "obs": "postado no Promobit (saiu da lista; pode ter acabado)",
+  "detalhes": "com jogo/extra",
+  "idade_h": 0.4,
+  "tipo": "postada",
   "condicao": "novo",
-  "confianca": "A",
-  "ressalvas": [],
+  "confianca": "B",
+  "ressalvas": [
+   "assinante Prime"
+  ],
   "visto_em": [
    {
-    "fonte": "Zoom",
-    "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-4k",
-    "idade_h": null,
-    "tipo": "comparador"
+    "fonte": "Promobit",
+    "link": "https://www.promobit.com.br/oferta/playstation5-slim-disk-pacote-astro-bot-e-gran-turismo-7-3298414/",
+    "idade_h": 4.0,
+    "tipo": "postada"
+   },
+   {
+    "fonte": "Jogo Barato",
+    "link": "https://t.me/jogobarato/113872",
+    "idade_h": 0.4,
+    "tipo": "grupo"
+   },
+   {
+    "fonte": "Promobyte Achei PS5",
+    "link": "https://t.me/promobyteacheips5/7094",
+    "idade_h": 3.4,
+    "tipo": "grupo"
+   },
+   {
+    "fonte": "Pechinchou",
+    "link": "https://t.me/pechinchou/244297",
+    "idade_h": 4.0,
+    "tipo": "grupo"
+   },
+   {
+    "fonte": "Promobyte Achei PS5",
+    "link": "https://t.me/promobyteacheips5/7093",
+    "idade_h": 4.1,
+    "tipo": "grupo"
    }
   ],
-  "n_vistos": 1,
+  "n_vistos": 5,
   "cupom_citado": null
  },
  "modelos": [
@@ -46,7 +72,7 @@
     "link": "https://www.promobit.com.br/oferta/playstation5-slim-disk-pacote-astro-bot-e-gran-turismo-7-3298414/",
     "obs": "postado no Promobit (saiu da lista; pode ter acabado)",
     "detalhes": "com jogo/extra",
-    "idade_h": 2.9,
+    "idade_h": 0.4,
     "tipo": "postada",
     "condicao": "novo",
     "confianca": "B",
@@ -57,29 +83,35 @@
      {
       "fonte": "Promobit",
       "link": "https://www.promobit.com.br/oferta/playstation5-slim-disk-pacote-astro-bot-e-gran-turismo-7-3298414/",
-      "idade_h": 3.5,
+      "idade_h": 4.0,
       "tipo": "postada"
+     },
+     {
+      "fonte": "Jogo Barato",
+      "link": "https://t.me/jogobarato/113872",
+      "idade_h": 0.4,
+      "tipo": "grupo"
      },
      {
       "fonte": "Promobyte Achei PS5",
       "link": "https://t.me/promobyteacheips5/7094",
-      "idade_h": 2.9,
+      "idade_h": 3.4,
       "tipo": "grupo"
      },
      {
       "fonte": "Pechinchou",
       "link": "https://t.me/pechinchou/244297",
-      "idade_h": 3.4,
+      "idade_h": 4.0,
       "tipo": "grupo"
      },
      {
       "fonte": "Promobyte Achei PS5",
       "link": "https://t.me/promobyteacheips5/7093",
-      "idade_h": 3.5,
+      "idade_h": 4.1,
       "tipo": "grupo"
      }
     ],
-    "n_vistos": 4,
+    "n_vistos": 5,
     "cupom_citado": null
    },
    "sem": {
@@ -128,7 +160,7 @@
     "link": "https://www.promobit.com.br/oferta/playstation5-slim-disk-pacote-astro-bot-e-gran-turismo-7-3298414/",
     "obs": "postado no Promobit (saiu da lista; pode ter acabado)",
     "detalhes": "com jogo/extra",
-    "idade_h": 2.9,
+    "idade_h": 0.4,
     "tipo": "postada",
     "condicao": "novo",
     "confianca": "B",
@@ -139,29 +171,35 @@
      {
       "fonte": "Promobit",
       "link": "https://www.promobit.com.br/oferta/playstation5-slim-disk-pacote-astro-bot-e-gran-turismo-7-3298414/",
-      "idade_h": 3.5,
+      "idade_h": 4.0,
       "tipo": "postada"
+     },
+     {
+      "fonte": "Jogo Barato",
+      "link": "https://t.me/jogobarato/113872",
+      "idade_h": 0.4,
+      "tipo": "grupo"
      },
      {
       "fonte": "Promobyte Achei PS5",
       "link": "https://t.me/promobyteacheips5/7094",
-      "idade_h": 2.9,
+      "idade_h": 3.4,
       "tipo": "grupo"
      },
      {
       "fonte": "Pechinchou",
       "link": "https://t.me/pechinchou/244297",
-      "idade_h": 3.4,
+      "idade_h": 4.0,
       "tipo": "grupo"
      },
      {
       "fonte": "Promobyte Achei PS5",
       "link": "https://t.me/promobyteacheips5/7093",
-      "idade_h": 3.5,
+      "idade_h": 4.1,
       "tipo": "grupo"
      }
     ],
-    "n_vistos": 4,
+    "n_vistos": 5,
     "cupom_citado": null
    },
    "nao_confirmada": null,
@@ -186,7 +224,7 @@
      "link": "https://www.promobit.com.br/oferta/playstation5-slim-disk-pacote-astro-bot-e-gran-turismo-7-3298414/",
      "obs": "postado no Promobit (saiu da lista; pode ter acabado)",
      "detalhes": "com jogo/extra",
-     "idade_h": 2.9,
+     "idade_h": 0.4,
      "tipo": "postada",
      "condicao": "novo",
      "confianca": "B",
@@ -197,29 +235,35 @@
       {
        "fonte": "Promobit",
        "link": "https://www.promobit.com.br/oferta/playstation5-slim-disk-pacote-astro-bot-e-gran-turismo-7-3298414/",
-       "idade_h": 3.5,
+       "idade_h": 4.0,
        "tipo": "postada"
+      },
+      {
+       "fonte": "Jogo Barato",
+       "link": "https://t.me/jogobarato/113872",
+       "idade_h": 0.4,
+       "tipo": "grupo"
       },
       {
        "fonte": "Promobyte Achei PS5",
        "link": "https://t.me/promobyteacheips5/7094",
-       "idade_h": 2.9,
+       "idade_h": 3.4,
        "tipo": "grupo"
       },
       {
        "fonte": "Pechinchou",
        "link": "https://t.me/pechinchou/244297",
-       "idade_h": 3.4,
+       "idade_h": 4.0,
        "tipo": "grupo"
       },
       {
        "fonte": "Promobyte Achei PS5",
        "link": "https://t.me/promobyteacheips5/7093",
-       "idade_h": 3.5,
+       "idade_h": 4.1,
        "tipo": "grupo"
       }
      ],
-     "n_vistos": 4,
+     "n_vistos": 5,
      "cupom_citado": null
     },
     {
@@ -372,6 +416,40 @@
       }
      ],
      "n_vistos": 1,
+     "cupom_citado": null
+    },
+    {
+     "modelo": "leitor",
+     "fonte": "KaBuM!",
+     "loja": "KaBuM!",
+     "titulo": "Console Sony PlayStation 5, Com Leitor de Discos, SSD 1TB, Controle Sem Fio DualSense + 2 Jogos",
+     "preco": 5099,
+     "preco_sem_cupom": null,
+     "cupom": null,
+     "cupom_origem": null,
+     "link": "https://www.kabum.com.br/produto/934759/console-sony-playstation-5-com-leitor-de-discos-ssd-1tb-controle-sem-fio-dualsense-2-jogos",
+     "obs": "à vista no Pix",
+     "detalhes": "com jogo/extra",
+     "idade_h": null,
+     "tipo": "loja",
+     "condicao": "novo",
+     "confianca": "A",
+     "ressalvas": [],
+     "visto_em": [
+      {
+       "fonte": "KaBuM!",
+       "link": "https://www.kabum.com.br/produto/934759/console-sony-playstation-5-com-leitor-de-discos-ssd-1tb-controle-sem-fio-dualsense-2-jogos",
+       "idade_h": null,
+       "tipo": "loja"
+      },
+      {
+       "fonte": "Zoom",
+       "link": "https://www.zoom.com.br/console-de-video-game/playstation-5-slim-1tb-bundle-astro-bot-gran-turismo-7",
+       "idade_h": null,
+       "tipo": "comparador"
+      }
+     ],
+     "n_vistos": 2,
      "cupom_citado": null
     },
     {
@@ -578,34 +656,6 @@
     },
     {
      "modelo": "leitor",
-     "fonte": "Zoom",
-     "loja": "Amazon",
-     "titulo": "Console PlayStation 5",
-     "preco": 5599.9,
-     "preco_sem_cupom": null,
-     "cupom": null,
-     "cupom_origem": null,
-     "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-sony",
-     "obs": "à vista",
-     "detalhes": "",
-     "idade_h": null,
-     "tipo": "comparador",
-     "condicao": "novo",
-     "confianca": "A",
-     "ressalvas": [],
-     "visto_em": [
-      {
-       "fonte": "Zoom",
-       "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-sony",
-       "idade_h": null,
-       "tipo": "comparador"
-      }
-     ],
-     "n_vistos": 1,
-     "cupom_citado": null
-    },
-    {
-     "modelo": "leitor",
      "fonte": "Amazon",
      "loja": "Amazon",
      "titulo": "Sony PlayStation 5 Slim 1TB Spider-Man 2",
@@ -627,40 +677,6 @@
        "link": "https://www.amazon.com.br/dp/B0CKZGY5B6",
        "idade_h": null,
        "tipo": "loja"
-      },
-      {
-       "fonte": "Zoom",
-       "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-sony",
-       "idade_h": null,
-       "tipo": "comparador"
-      }
-     ],
-     "n_vistos": 2,
-     "cupom_citado": null
-    },
-    {
-     "modelo": "leitor",
-     "fonte": "Zoom",
-     "loja": "Amazon",
-     "titulo": "PlayStation®5 Slim Disk + 2 Jogos",
-     "preco": 5849,
-     "preco_sem_cupom": null,
-     "cupom": null,
-     "cupom_origem": null,
-     "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-1-tb-sony-4k",
-     "obs": "à vista",
-     "detalhes": "com jogo/extra",
-     "idade_h": null,
-     "tipo": "comparador",
-     "condicao": "novo",
-     "confianca": "A",
-     "ressalvas": [],
-     "visto_em": [
-      {
-       "fonte": "Zoom",
-       "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-1-tb-sony-4k",
-       "idade_h": null,
-       "tipo": "comparador"
       }
      ],
      "n_vistos": 1,
@@ -698,7 +714,35 @@
      "modelo": "leitor",
      "fonte": "Zoom",
      "loja": "Amazon",
-     "titulo": "Console PlayStation 5",
+     "titulo": "PlayStation®5 Slim Disk + 2 Jogos",
+     "preco": 5849,
+     "preco_sem_cupom": null,
+     "cupom": null,
+     "cupom_origem": null,
+     "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-1-tb-sony-4k",
+     "obs": "à vista",
+     "detalhes": "com jogo/extra",
+     "idade_h": null,
+     "tipo": "comparador",
+     "condicao": "novo",
+     "confianca": "A",
+     "ressalvas": [],
+     "visto_em": [
+      {
+       "fonte": "Zoom",
+       "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-1-tb-sony-4k",
+       "idade_h": null,
+       "tipo": "comparador"
+      }
+     ],
+     "n_vistos": 1,
+     "cupom_citado": null
+    },
+    {
+     "modelo": "leitor",
+     "fonte": "Zoom",
+     "loja": "Amazon",
+     "titulo": "PlayStation 5 Console [videogame]",
      "preco": 5999.9,
      "preco_sem_cupom": null,
      "cupom": null,
@@ -754,14 +798,14 @@
      "modelo": "leitor",
      "fonte": "Zoom",
      "loja": "Amazon",
-     "titulo": "Sony PlayStation 5 Slim 1TB Spider-Man 2",
+     "titulo": "Console PlayStation 5",
      "preco": 5999.9,
      "preco_sem_cupom": null,
      "cupom": null,
      "cupom_origem": null,
-     "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-1-tb-sony-playstation-4k",
+     "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-sony",
      "obs": "à vista",
-     "detalhes": "com jogo/extra",
+     "detalhes": "",
      "idade_h": null,
      "tipo": "comparador",
      "condicao": "novo",
@@ -770,7 +814,7 @@
      "visto_em": [
       {
        "fonte": "Zoom",
-       "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-1-tb-sony-playstation-4k",
+       "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-sony",
        "idade_h": null,
        "tipo": "comparador"
       }
@@ -787,27 +831,27 @@
    "alerta": true,
    "melhor": {
     "modelo": "digital",
-    "fonte": "Zoom",
-    "loja": "Magazine Luiza",
-    "titulo": "Console PlayStation 5 Slim Digital 825GB com controle Dualsense - Sony",
-    "preco": 4179.05,
+    "fonte": "Promobit",
+    "loja": "Amazon",
+    "titulo": "PlayStation5 Slim Digital 825GB Pacote ASTRO BOT e Gran Turismo 7",
+    "preco": 4364.0,
     "preco_sem_cupom": null,
     "cupom": null,
     "cupom_origem": null,
-    "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-4k",
-    "obs": "à vista",
-    "detalhes": "",
-    "idade_h": null,
-    "tipo": "comparador",
+    "link": "https://www.promobit.com.br/oferta/playstation5-slim-digital-825gb-pacote-astro-bot-e-gran-turismo-7-3297898/",
+    "obs": "postado no Promobit (saiu da lista; pode ter acabado)",
+    "detalhes": "com jogo/extra",
+    "idade_h": 9.0,
+    "tipo": "postada",
     "condicao": "novo",
-    "confianca": "A",
+    "confianca": "B",
     "ressalvas": [],
     "visto_em": [
      {
-      "fonte": "Zoom",
-      "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-4k",
-      "idade_h": null,
-      "tipo": "comparador"
+      "fonte": "Promobit",
+      "link": "https://www.promobit.com.br/oferta/playstation5-slim-digital-825gb-pacote-astro-bot-e-gran-turismo-7-3297898/",
+      "idade_h": 9.0,
+      "tipo": "postada"
      }
     ],
     "n_vistos": 1,
@@ -815,27 +859,27 @@
    },
    "sem": {
     "modelo": "digital",
-    "fonte": "Zoom",
-    "loja": "Magazine Luiza",
-    "titulo": "Console PlayStation 5 Slim Digital 825GB com controle Dualsense - Sony",
-    "preco": 4179.05,
+    "fonte": "Promobit",
+    "loja": "Amazon",
+    "titulo": "PlayStation5 Slim Digital 825GB Pacote ASTRO BOT e Gran Turismo 7",
+    "preco": 4364.0,
     "preco_sem_cupom": null,
     "cupom": null,
     "cupom_origem": null,
-    "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-4k",
-    "obs": "à vista",
-    "detalhes": "",
-    "idade_h": null,
-    "tipo": "comparador",
+    "link": "https://www.promobit.com.br/oferta/playstation5-slim-digital-825gb-pacote-astro-bot-e-gran-turismo-7-3297898/",
+    "obs": "postado no Promobit (saiu da lista; pode ter acabado)",
+    "detalhes": "com jogo/extra",
+    "idade_h": 9.0,
+    "tipo": "postada",
     "condicao": "novo",
-    "confianca": "A",
+    "confianca": "B",
     "ressalvas": [],
     "visto_em": [
      {
-      "fonte": "Zoom",
-      "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-4k",
-      "idade_h": null,
-      "tipo": "comparador"
+      "fonte": "Promobit",
+      "link": "https://www.promobit.com.br/oferta/playstation5-slim-digital-825gb-pacote-astro-bot-e-gran-turismo-7-3297898/",
+      "idade_h": 9.0,
+      "tipo": "postada"
      }
     ],
     "n_vistos": 1,
@@ -853,7 +897,7 @@
     "link": "https://www.kabum.com.br/produto/939943/console-playstation-5-slim-digital-ssd-825gb-4k-uhd-120hz-ray-tracing-controle-dualsense-e-2-jogos-bivolt-branco",
     "obs": "à vista no Pix · oferta relâmpago",
     "detalhes": "com jogo/extra",
-    "idade_h": 5.8,
+    "idade_h": 6.3,
     "tipo": "loja",
     "condicao": "novo",
     "confianca": "A",
@@ -868,14 +912,41 @@
      {
       "fonte": "Hardmob Promo",
       "link": "https://t.me/hardmob_promo/488762",
-      "idade_h": 5.8,
+      "idade_h": 6.3,
       "tipo": "grupo"
      }
     ],
     "n_vistos": 2,
     "cupom_citado": null
    },
-   "nao_confirmada": null,
+   "nao_confirmada": {
+    "modelo": "digital",
+    "fonte": "Telegram",
+    "loja": "Magazine Luiza",
+    "titulo": "Console PlayStation 5 Slim Digital",
+    "preco": 4179.05,
+    "preco_sem_cupom": null,
+    "cupom": null,
+    "cupom_origem": null,
+    "link": "https://t.me/jogobarato/113871",
+    "obs": "postado no canal Jogo Barato",
+    "detalhes": "",
+    "idade_h": 0.5,
+    "tipo": "grupo",
+    "condicao": "novo",
+    "confianca": "C",
+    "ressalvas": [],
+    "visto_em": [
+     {
+      "fonte": "Jogo Barato",
+      "link": "https://t.me/jogobarato/113871",
+      "idade_h": 0.5,
+      "tipo": "grupo"
+     }
+    ],
+    "n_vistos": 1,
+    "cupom_citado": null
+   },
    "recorde": {
     "preco": 3210.0,
     "quando": "2026-11-26 14:00",
@@ -887,27 +958,27 @@
    "ofertas": [
     {
      "modelo": "digital",
-     "fonte": "Zoom",
+     "fonte": "Telegram",
      "loja": "Magazine Luiza",
-     "titulo": "Console PlayStation 5 Slim Digital 825GB com controle Dualsense - Sony",
+     "titulo": "Console PlayStation 5 Slim Digital",
      "preco": 4179.05,
      "preco_sem_cupom": null,
      "cupom": null,
      "cupom_origem": null,
-     "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-4k",
-     "obs": "à vista",
+     "link": "https://t.me/jogobarato/113871",
+     "obs": "postado no canal Jogo Barato",
      "detalhes": "",
-     "idade_h": null,
-     "tipo": "comparador",
+     "idade_h": 0.5,
+     "tipo": "grupo",
      "condicao": "novo",
-     "confianca": "A",
+     "confianca": "C",
      "ressalvas": [],
      "visto_em": [
       {
-       "fonte": "Zoom",
-       "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-4k",
-       "idade_h": null,
-       "tipo": "comparador"
+       "fonte": "Jogo Barato",
+       "link": "https://t.me/jogobarato/113871",
+       "idade_h": 0.5,
+       "tipo": "grupo"
       }
      ],
      "n_vistos": 1,
@@ -925,7 +996,7 @@
      "link": "https://www.kabum.com.br/produto/939943/console-playstation-5-slim-digital-ssd-825gb-4k-uhd-120hz-ray-tracing-controle-dualsense-e-2-jogos-bivolt-branco",
      "obs": "à vista no Pix · oferta relâmpago",
      "detalhes": "com jogo/extra",
-     "idade_h": 5.8,
+     "idade_h": 6.3,
      "tipo": "loja",
      "condicao": "novo",
      "confianca": "A",
@@ -940,7 +1011,7 @@
       {
        "fonte": "Hardmob Promo",
        "link": "https://t.me/hardmob_promo/488762",
-       "idade_h": 5.8,
+       "idade_h": 6.3,
        "tipo": "grupo"
       }
      ],
@@ -959,7 +1030,7 @@
      "link": "https://www.promobit.com.br/oferta/playstation5-slim-digital-825gb-pacote-astro-bot-e-gran-turismo-7-3297898/",
      "obs": "postado no Promobit (saiu da lista; pode ter acabado)",
      "detalhes": "com jogo/extra",
-     "idade_h": 8.5,
+     "idade_h": 9.0,
      "tipo": "postada",
      "condicao": "novo",
      "confianca": "B",
@@ -968,7 +1039,7 @@
       {
        "fonte": "Promobit",
        "link": "https://www.promobit.com.br/oferta/playstation5-slim-digital-825gb-pacote-astro-bot-e-gran-turismo-7-3297898/",
-       "idade_h": 8.5,
+       "idade_h": 9.0,
        "tipo": "postada"
       }
      ],
@@ -977,61 +1048,27 @@
     },
     {
      "modelo": "digital",
-     "fonte": "KaBuM!",
+     "fonte": "Zoom",
      "loja": "KaBuM!",
      "titulo": "Console Sony PlayStation 5, Edição Digital, SSD 825GB, Controle Sem Fio DualSense + 2 Jogos Digitais",
      "preco": 4461.03,
      "preco_sem_cupom": null,
      "cupom": null,
      "cupom_origem": null,
-     "link": "https://www.kabum.com.br/produto/934760/console-sony-playstation-5-edicao-digital-ssd-825gb-controle-sem-fio-dualsense-2-jogos-digitais",
-     "obs": "à vista no Pix",
+     "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
+     "obs": "à vista",
      "detalhes": "com jogo/extra",
      "idade_h": null,
-     "tipo": "loja",
+     "tipo": "comparador",
      "condicao": "novo",
      "confianca": "A",
      "ressalvas": [],
      "visto_em": [
-      {
-       "fonte": "KaBuM!",
-       "link": "https://www.kabum.com.br/produto/934760/console-sony-playstation-5-edicao-digital-ssd-825gb-controle-sem-fio-dualsense-2-jogos-digitais",
-       "idade_h": null,
-       "tipo": "loja"
-      },
       {
        "fonte": "Zoom",
        "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
        "idade_h": null,
        "tipo": "comparador"
-      }
-     ],
-     "n_vistos": 2,
-     "cupom_citado": null
-    },
-    {
-     "modelo": "digital",
-     "fonte": "Amazon",
-     "loja": "Amazon",
-     "titulo": "Sony PlayStation 5 Edição Digital 825GB 1 Controle",
-     "preco": 4634.0,
-     "preco_sem_cupom": null,
-     "cupom": null,
-     "cupom_origem": null,
-     "link": "https://www.amazon.com.br/dp/B0GWNKJDCZ",
-     "obs": "",
-     "detalhes": "",
-     "idade_h": null,
-     "tipo": "loja",
-     "condicao": "novo",
-     "confianca": "A",
-     "ressalvas": [],
-     "visto_em": [
-      {
-       "fonte": "Amazon",
-       "link": "https://www.amazon.com.br/dp/B0GWNKJDCZ",
-       "idade_h": null,
-       "tipo": "loja"
       }
      ],
      "n_vistos": 1,
@@ -1077,7 +1114,7 @@
      "link": "https://www.promobit.com.br/oferta/playstation-5-edicao-digital-825gb-1-controle-branco-sony-3297838/",
      "obs": "postado no Promobit (saiu da lista; pode ter acabado)",
      "detalhes": "",
-     "idade_h": 9.1,
+     "idade_h": 9.6,
      "tipo": "postada",
      "condicao": "novo",
      "confianca": "B",
@@ -1086,8 +1123,36 @@
       {
        "fonte": "Promobit",
        "link": "https://www.promobit.com.br/oferta/playstation-5-edicao-digital-825gb-1-controle-branco-sony-3297838/",
-       "idade_h": 9.1,
+       "idade_h": 9.6,
        "tipo": "postada"
+      }
+     ],
+     "n_vistos": 1,
+     "cupom_citado": null
+    },
+    {
+     "modelo": "digital",
+     "fonte": "Amazon",
+     "loja": "Amazon",
+     "titulo": "Sony PlayStation 5 Edição Digital 825GB 1 Controle",
+     "preco": 4799.9,
+     "preco_sem_cupom": null,
+     "cupom": null,
+     "cupom_origem": null,
+     "link": "https://www.amazon.com.br/dp/B0GWNKJDCZ",
+     "obs": "",
+     "detalhes": "",
+     "idade_h": null,
+     "tipo": "loja",
+     "condicao": "novo",
+     "confianca": "A",
+     "ressalvas": [],
+     "visto_em": [
+      {
+       "fonte": "Amazon",
+       "link": "https://www.amazon.com.br/dp/B0GWNKJDCZ",
+       "idade_h": null,
+       "tipo": "loja"
       }
      ],
      "n_vistos": 1,
@@ -23538,50 +23603,21 @@
    "pro": "7999.0",
    "pro_cupom": "",
    "pro_loja": "Amazon"
+  },
+  {
+   "data_hora": "2026-12-06 18:50",
+   "leitor": "4742.91",
+   "leitor_cupom": "4342.0",
+   "leitor_loja": "Amazon",
+   "digital": "4364.0",
+   "digital_cupom": "4361.03",
+   "digital_loja": "Amazon",
+   "pro": "7999.0",
+   "pro_cupom": "",
+   "pro_loja": "Amazon"
   }
  ],
  "cupons_teste": {
-  "Magazine Luiza": {
-   "pagina": "https://www.promobit.com.br/cupons/loja/magazine-luiza/",
-   "cupons": [
-    {
-     "loja": "Magazine Luiza",
-     "codigo": "INFLU150BLACK",
-     "titulo": "Cupom de desconto Magalu: R$ 150 OFF em todo o site",
-     "validade": null,
-     "origem": "Promobit",
-     "link": "https://www.promobit.com.br/cupons/loja/magazine-luiza/",
-     "desconto": 150,
-     "preco_estimado": 4029.05,
-     "modelo": "PS5 Digital",
-     "preco_base": 4179.05
-    },
-    {
-     "loja": "Magazine Luiza",
-     "codigo": "INFLU100",
-     "titulo": "Cupom de desconto Magazine Luiza: R$100 OFF em todo o site",
-     "validade": null,
-     "origem": "Promobit",
-     "link": "https://www.promobit.com.br/cupons/loja/magazine-luiza/",
-     "desconto": 100,
-     "preco_estimado": 4079.05,
-     "modelo": "PS5 Digital",
-     "preco_base": 4179.05
-    },
-    {
-     "loja": "Magazine Luiza",
-     "codigo": "PROMOBIT100",
-     "titulo": "Cupom de desconto Magazine Luiza: R$ 100 OFF em todo o site",
-     "validade": null,
-     "origem": "Promobit",
-     "link": "https://www.promobit.com.br/cupons/loja/magazine-luiza/",
-     "desconto": 100,
-     "preco_estimado": 4079.05,
-     "modelo": "PS5 Digital",
-     "preco_base": 4179.05
-    }
-   ]
-  },
   "KaBuM!": {
    "pagina": "https://www.promobit.com.br/cupons/loja/kabum/",
    "cupons": [
@@ -23635,23 +23671,6 @@
     }
    ]
   },
-  "Amazon": {
-   "pagina": "https://www.promobit.com.br/cupons/loja/amazon/",
-   "cupons": [
-    {
-     "loja": "Amazon",
-     "codigo": "INFLUPRIME",
-     "titulo": "Garanta R$150 OFF em todo o site com cupom #Amazon",
-     "validade": null,
-     "origem": "Promobit",
-     "link": "https://www.promobit.com.br/cupons/loja/amazon/",
-     "desconto": 150,
-     "preco_estimado": 4484.0,
-     "modelo": "PS5 Digital",
-     "preco_base": 4634.0
-    }
-   ]
-  },
   "Americanas": {
    "pagina": "https://www.promobit.com.br/cupons/loja/americanas/",
    "cupons": [
@@ -23669,9 +23688,67 @@
     }
    ]
   },
+  "Amazon": {
+   "pagina": "https://www.promobit.com.br/cupons/loja/amazon/",
+   "cupons": [
+    {
+     "loja": "Amazon",
+     "codigo": "INFLUPRIME",
+     "titulo": "Garanta R$150 OFF em todo o site com cupom #Amazon",
+     "validade": null,
+     "origem": "Promobit",
+     "link": "https://www.promobit.com.br/cupons/loja/amazon/",
+     "desconto": 150,
+     "preco_estimado": 4592.91,
+     "modelo": "PS5 com leitor de disco",
+     "preco_base": 4742.91
+    }
+   ]
+  },
   "Webcontinental": {
    "pagina": null,
    "cupons": []
+  },
+  "Magazine Luiza": {
+   "pagina": "https://www.promobit.com.br/cupons/loja/magazine-luiza/",
+   "cupons": [
+    {
+     "loja": "Magazine Luiza",
+     "codigo": "INFLU150BLACK",
+     "titulo": "Cupom de desconto Magalu: R$ 150 OFF em todo o site",
+     "validade": null,
+     "origem": "Promobit",
+     "link": "https://www.promobit.com.br/cupons/loja/magazine-luiza/",
+     "desconto": 150,
+     "preco_estimado": 4633.08,
+     "modelo": "PS5 com leitor de disco",
+     "preco_base": 4783.08
+    },
+    {
+     "loja": "Magazine Luiza",
+     "codigo": "INFLU100",
+     "titulo": "Cupom de desconto Magazine Luiza: R$100 OFF em todo o site",
+     "validade": null,
+     "origem": "Promobit",
+     "link": "https://www.promobit.com.br/cupons/loja/magazine-luiza/",
+     "desconto": 100,
+     "preco_estimado": 4683.08,
+     "modelo": "PS5 com leitor de disco",
+     "preco_base": 4783.08
+    },
+    {
+     "loja": "Magazine Luiza",
+     "codigo": "PROMOBIT100",
+     "titulo": "Cupom de desconto Magazine Luiza: R$ 100 OFF em todo o site",
+     "validade": null,
+     "origem": "Promobit",
+     "link": "https://www.promobit.com.br/cupons/loja/magazine-luiza/",
+     "desconto": 100,
+     "preco_estimado": 4683.08,
+     "modelo": "PS5 com leitor de disco",
+     "preco_base": 4783.08
+    }
+   ]
   }
  },
  "secoes": {
@@ -23853,7 +23930,41 @@
   ]
  },
  "leiloes": [],
- "alertas": [],
+ "alertas": [
+  {
+   "modelo": "digital",
+   "motivo": "oferta de grupo ainda NÃO confirmada (confira antes de se animar)",
+   "som": false,
+   "oferta": {
+    "modelo": "digital",
+    "fonte": "Telegram",
+    "loja": "Magazine Luiza",
+    "titulo": "Console PlayStation 5 Slim Digital",
+    "preco": 4179.05,
+    "preco_sem_cupom": null,
+    "cupom": null,
+    "cupom_origem": null,
+    "link": "https://t.me/jogobarato/113871",
+    "obs": "postado no canal Jogo Barato",
+    "detalhes": "",
+    "idade_h": 0.5,
+    "tipo": "grupo",
+    "condicao": "novo",
+    "confianca": "C",
+    "ressalvas": [],
+    "visto_em": [
+     {
+      "fonte": "Jogo Barato",
+      "link": "https://t.me/jogobarato/113871",
+      "idade_h": 0.5,
+      "tipo": "grupo"
+     }
+    ],
+    "n_vistos": 1,
+    "cupom_citado": null
+   }
+  }
+ ],
  "cupons_possiveis": [
   {
    "modelo": "digital",
@@ -23872,100 +23983,100 @@
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 37
+   "buscas_hoje": 38
   },
   "Amazon": {
    "ok": true,
-   "segundos": 0.8,
+   "segundos": 1.0,
    "ofertas": 46,
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 17,
-   "buscas_hoje": 37
+   "buscas_hoje": 38
   },
   "Americanas": {
    "ok": true,
-   "segundos": 1.1,
+   "segundos": 1.6,
    "ofertas": 13,
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 37
+   "buscas_hoje": 38
   },
   "Fast Shop": {
    "ok": true,
-   "segundos": 0.5,
+   "segundos": 0.8,
    "ofertas": 5,
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 37
+   "buscas_hoje": 38
   },
   "Webcontinental": {
    "ok": true,
-   "segundos": 1.1,
+   "segundos": 1.6,
    "ofertas": 50,
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 37
+   "buscas_hoje": 38
   },
   "Bemol": {
    "ok": true,
-   "segundos": 4.5,
+   "segundos": 1.2,
    "ofertas": 3,
    "tipo": "loja",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 37
+   "buscas_hoje": 38
   },
   "Zoom": {
    "ok": true,
-   "segundos": 4.9,
+   "segundos": 5.8,
    "ofertas": 19,
    "tipo": "comparador",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 37
+   "buscas_hoje": 38
   },
   "Promobit": {
    "ok": true,
-   "segundos": 1.2,
+   "segundos": 2.4,
    "ofertas": 12,
    "tipo": "postada",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 37
+   "buscas_hoje": 38
   },
   "Gatry": {
    "ok": true,
-   "segundos": 0.1,
+   "segundos": 0.4,
    "ofertas": 1,
    "tipo": "postada",
    "detalhe": "39 ofertas no feed",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 37
+   "buscas_hoje": 38
   },
   "Telegram": {
    "ok": true,
-   "segundos": 22.4,
-   "ofertas": 13,
+   "segundos": 27.4,
+   "ofertas": 15,
    "tipo": "grupo",
    "detalhe": "23 de 23 canais",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 37
+   "buscas_hoje": 38
   },
   "Leilões": {
    "ok": true,
-   "segundos": 5.1,
+   "segundos": 6.2,
    "ofertas": 0,
    "tipo": "leilão",
    "detalhe": "3 de 3 sites",
    "falhas_seguidas": 0,
    "barradas_hoje": 0,
-   "buscas_hoje": 37
+   "buscas_hoje": 38
   },
   "Cupons (Promobit)": {
    "ok": true,
@@ -23975,7 +24086,7 @@
  },
  "descartados": {
   "não é console PS5": 147,
-  "preço fora da faixa de PS5 com leitor de disco": 3
+  "preço fora da faixa de PS5 com leitor de disco": 4
  },
  "config": {
   "queda_minima": 50,
