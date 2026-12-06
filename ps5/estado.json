@@ -15,7 +15,7 @@
    "ressalvas": [],
    "id": "promobit-3296307",
    "publicado": "2026-12-05T06:01:20-0300",
-   "idade_h": 32.3
+   "idade_h": 32.8
   },
   "promobit-3296318": {
    "fonte": "Promobit",
@@ -32,7 +32,7 @@
    "ressalvas": [],
    "id": "promobit-3296318",
    "publicado": "2026-12-05T06:21:32-0300",
-   "idade_h": 31.9
+   "idade_h": 32.5
   },
   "promobit-3296376": {
    "fonte": "Promobit",
@@ -49,7 +49,7 @@
    "ressalvas": [],
    "id": "promobit-3296376",
    "publicado": "2026-12-05T08:38:10-0300",
-   "idade_h": 29.7
+   "idade_h": 30.2
   },
   "promobit-3296865": {
    "fonte": "Promobit",
@@ -66,7 +66,7 @@
    "ressalvas": [],
    "id": "promobit-3296865",
    "publicado": "2026-12-05T12:25:04-0300",
-   "idade_h": 25.9
+   "idade_h": 26.4
   },
   "gatry-2f5219d4-56b5-410e-9b76-c1b75102711d": {
    "fonte": "Gatry",
@@ -83,7 +83,7 @@
    "ressalvas": [],
    "id": "gatry-2f5219d4-56b5-410e-9b76-c1b75102711d",
    "publicado": "2026-12-05T16:17:13-0300",
-   "idade_h": 22.0
+   "idade_h": 22.6
   },
   "promobit-3297367": {
    "fonte": "Promobit",
@@ -117,7 +117,7 @@
    "ressalvas": [],
    "id": "promobit-3297411",
    "publicado": "2026-12-05T19:30:08-0300",
-   "idade_h": 18.8
+   "idade_h": 19.3
   },
   "promobit-3297480": {
    "fonte": "Promobit",
@@ -134,7 +134,7 @@
    "ressalvas": [],
    "id": "promobit-3297480",
    "publicado": "2026-12-05T20:26:34-0300",
-   "idade_h": 17.8
+   "idade_h": 18.4
   },
   "promobit-3297838": {
    "fonte": "Promobit",
@@ -151,7 +151,7 @@
    "ressalvas": [],
    "id": "promobit-3297838",
    "publicado": "2026-12-06T09:11:21-0300",
-   "idade_h": 5.1
+   "idade_h": 5.6
   },
   "promobit-3297898": {
    "fonte": "Promobit",
@@ -168,7 +168,7 @@
    "ressalvas": [],
    "id": "promobit-3297898",
    "publicado": "2026-12-06T09:48:58-0300",
-   "idade_h": 4.5
+   "idade_h": 5.0
   },
   "tg-hardmob_promo/488762-0": {
    "fonte": "Telegram",
@@ -187,7 +187,60 @@
    "publicado": "2026-12-06T12:31:38-0300",
    "canal": "Hardmob Promo",
    "preco_de": null,
-   "idade_h": 1.8
+   "idade_h": 2.3
+  },
+  "promobit-3298400": {
+   "fonte": "Promobit",
+   "loja": "Amazon",
+   "titulo": "Base Carregamento Controle PlayStation VR2 Sense",
+   "preco": 118.0,
+   "link": "https://www.promobit.com.br/oferta/base-carregamento-controle-playstation-vr2-sense-3298400/",
+   "tipo": "postada",
+   "origem": "promobit",
+   "cupom": null,
+   "cupom_origem": null,
+   "preco_sem_cupom": null,
+   "obs": "postado no Promobit",
+   "ressalvas": [],
+   "id": "promobit-3298400",
+   "publicado": "2026-12-06T14:42:04-0300",
+   "idade_h": 0.1
+  },
+  "promobit-3298392": {
+   "fonte": "Promobit",
+   "loja": "Amazon",
+   "titulo": "2 Jogos + DLCs: Coleção NIOH Collection - PS5 - Mídia Física",
+   "preco": 92.17,
+   "link": "https://www.promobit.com.br/oferta/2-jogos-dlcs-colecao-nioh-collection-ps5-midia-fisica-3298392/",
+   "tipo": "postada",
+   "origem": "promobit",
+   "cupom": null,
+   "cupom_origem": null,
+   "preco_sem_cupom": null,
+   "obs": "postado no Promobit",
+   "ressalvas": [],
+   "id": "promobit-3298392",
+   "publicado": "2026-12-06T14:38:09-0300",
+   "idade_h": 0.2
+  },
+  "tg-promobyteacheips5/7093-0": {
+   "fonte": "Telegram",
+   "loja": "Amazon",
+   "titulo": "Console PlayStation 5 Slim com Leitor de Discos + 2 Jogos",
+   "preco": 4342.0,
+   "link": "https://t.me/promobyteacheips5/7093",
+   "tipo": "grupo",
+   "origem": "promobyteacheips5",
+   "cupom": "cupom (na página)",
+   "cupom_origem": "postado",
+   "preco_sem_cupom": null,
+   "obs": "postado no canal Promobyte Achei PS5",
+   "ressalvas": [],
+   "id": "tg-promobyteacheips5/7093-0",
+   "publicado": "2026-12-06T14:46:36-0300",
+   "canal": "Promobyte Achei PS5",
+   "preco_de": null,
+   "idade_h": 0.1
   }
  },
  "alertados": {
@@ -198,7 +251,8 @@
   "digital|aliexpress|377": "2026-12-02T16:20:22-03:00",
   "digital|aliexpress|381": "2026-12-02T16:50:21-03:00",
   "nc|leitor|magazine luiza|452": "2026-12-03T11:17:16-03:00",
-  "nc|digital|aliexpress|405": "2026-12-03T12:50:22-03:00"
+  "nc|digital|aliexpress|405": "2026-12-03T12:50:22-03:00",
+  "nc|leitor|amazon|434": "2026-12-06T14:50:19-03:00"
  },
  "menor": {
   "leitor": {
@@ -235,81 +289,81 @@
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 29,
+   "buscas": 30,
    "barradas": 0
   },
   "Amazon": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 29,
+   "buscas": 30,
    "barradas": 15
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 29,
+   "buscas": 30,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 29,
+   "buscas": 30,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 29,
+   "buscas": 30,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 29,
+   "buscas": 30,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 29,
+   "buscas": 30,
    "barradas": 0
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 29,
+   "buscas": 30,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 29,
+   "buscas": 30,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 29,
+   "buscas": 30,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 29,
+   "buscas": 30,
    "barradas": 0
   }
  },
- "ultima": "2026-12-06T14:17:14-03:00",
+ "ultima": "2026-12-06T14:50:19-03:00",
  "pular": [],
  "resumo_dia": "2026-12-06",
  "encerradas": {},
@@ -355,13 +409,6 @@
    "preco": 5099,
    "link": "https://www.kabum.com.br/produto/934759/console-sony-playstation-5-com-leitor-de-discos-ssd-1tb-controle-sem-fio-dualsense-2-jogos",
    "titulo": "Console Sony PlayStation 5, Com Leitor de Discos, SSD 1TB, Controle Sem Fio DualSense + 2 Jogos"
-  },
-  {
-   "loja": "Magazine Luiza",
-   "modelo": "digital",
-   "preco": 4752.03,
-   "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-edicao-digital-sony-4k",
-   "titulo": "PlayStation 5 Edição Digital 825GB 1 Controle Branco Sony, Branco"
   },
   {
    "loja": "Magazine Luiza",
