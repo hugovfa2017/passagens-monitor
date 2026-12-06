@@ -1,17 +1,17 @@
-# PS5 — última varredura: 2026-12-06 14:50 (hora de Brasília)
+# PS5 — última varredura: 2026-12-06 15:17 (hora de Brasília)
 
-**Mais barato agora:** PS5 Digital por R$ 4.364,03 na Amazon · visto em 3 lugares
+**Mais barato agora:** PS5 com leitor de disco por R$ 4.342 na Amazon com cupom GAMES15OFF · assinante Prime, visto em 4 lugares, postado há 0h
 
-- **PS5 com leitor de disco**: R$ 4.742,91 na Amazon · visto em 2 lugares
-   não confirmada: R$ 4.342 na Amazon com cupom (na página) · postado há 0h
-- **PS5 Digital**: R$ 4.364,03 na Amazon · visto em 3 lugares
+- **PS5 com leitor de disco**: R$ 4.342 na Amazon com cupom GAMES15OFF · assinante Prime, visto em 4 lugares, postado há 0h
+   sem cupom: R$ 4.742,91 na Amazon
+- **PS5 Digital**: R$ 4.364,03 na Amazon · à vista, visto em 2 lugares
 - **PS5 Pro**: R$ 7.999 na KaBuM! · à vista no Pix, visto em 2 lugares
 
 ## Alertas
 
-- PS5 com leitor de disco: oferta de grupo ainda NÃO confirmada (confira antes de se animar)
+Nenhum alerta nesta varredura.
 
-Telegram: TELEGRAM_ENVIADO
+Telegram: sem mensagem nesta varredura
 
 ## Cupons para testar no carrinho (não confirmados para console)
 
@@ -22,26 +22,24 @@ Telegram: TELEGRAM_ENVIADO
 
 ## À parte: importado
 
-- PS5 Digital: R$ 5.034,90 na Amazon
 - PS5 com leitor de disco: R$ 5.599,90 na Amazon · à vista
-- PS5 com leitor de disco: R$ 5.699,90 na Amazon · visto em 2 lugares
-- PS5 com leitor de disco: R$ 5.699,90 na Amazon
+- PS5 com leitor de disco: R$ 5.699,90 na Amazon · à vista
 
 ## Fontes
 
 - KaBuM!: ok, 27 itens
-- Amazon: ok, 44 itens · barrada em 15 de 30 buscas hoje
+- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 16 de 31 buscas hoje
 - Americanas: ok, 13 itens
 - Fast Shop: ok, 5 itens
-- Webcontinental: ok, 48 itens
+- Webcontinental: ok, 50 itens
 - Bemol: ok, 3 itens
-- Zoom: ok, 21 itens
-- Promobit: ok, 11 itens
+- Zoom: ok, 20 itens
+- Promobit: ok, 12 itens
 - Gatry: ok, 1 itens (40 ofertas no feed)
-- Telegram: ok, 15 itens (23 de 23 canais)
+- Telegram: ok, 16 itens (23 de 23 canais)
 - Leilões: ok, 0 itens (3 de 3 sites)
 
-Descartados: 121 não é console PS5, 1 preço fora da faixa de PS5 Digital, 5 preço fora da faixa de PS5 com leitor de disco
+Descartados: 106 não é console PS5, 2 preço fora da faixa de PS5 com leitor de disco
 
 Painel: https://hugovfa2017.github.io/passagens-monitor/ps5/
 
