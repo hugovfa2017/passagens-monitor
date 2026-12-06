@@ -100,7 +100,7 @@
    "ressalvas": [],
    "id": "gatry-2f5219d4-56b5-410e-9b76-c1b75102711d",
    "publicado": "2026-12-05T16:17:13-0300",
-   "idade_h": 17.6
+   "idade_h": 18.0
   },
   "promobit-3297367": {
    "fonte": "Promobit",
@@ -170,7 +170,7 @@
    "publicado": "2026-12-06T00:13:24-0300",
    "canal": "Nerd Ofertas",
    "preco_de": null,
-   "idade_h": 9.6
+   "idade_h": 10.1
   },
   "tg-superofertasbr/35403-0": {
    "fonte": "Telegram",
@@ -189,7 +189,7 @@
    "publicado": "2026-12-06T00:13:42-0300",
    "canal": "Super Ofertas BR",
    "preco_de": null,
-   "idade_h": 9.6
+   "idade_h": 10.1
   },
   "tg-cjpromos/86880-0": {
    "fonte": "Telegram",
@@ -208,7 +208,7 @@
    "publicado": "2026-12-06T00:13:24-0300",
    "canal": "CJ Promoções",
    "preco_de": null,
-   "idade_h": 9.6
+   "idade_h": 10.1
   },
   "tg-hardmob_promo/488587-0": {
    "fonte": "Telegram",
@@ -227,7 +227,7 @@
    "publicado": "2026-12-06T00:42:48-0300",
    "canal": "Hardmob Promo",
    "preco_de": null,
-   "idade_h": 9.1
+   "idade_h": 9.6
   },
   "tg-OfertasDoDia/497235-0": {
    "fonte": "Telegram",
@@ -246,7 +246,7 @@
    "publicado": "2026-12-06T00:42:27-0300",
    "canal": "Ofertas do Dia",
    "preco_de": null,
-   "idade_h": 9.1
+   "idade_h": 9.6
   },
   "promobit-3297838": {
    "fonte": "Promobit",
@@ -311,81 +311,81 @@
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 20,
+   "buscas": 21,
    "barradas": 0
   },
   "Amazon": {
-   "falhas": 0,
+   "falhas": 1,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 20,
-   "barradas": 9
+   "buscas": 21,
+   "barradas": 10
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 20,
+   "buscas": 21,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 20,
+   "buscas": 21,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 20,
+   "buscas": 21,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 20,
+   "buscas": 21,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 20,
+   "buscas": 21,
    "barradas": 0
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 20,
+   "buscas": 21,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 20,
+   "buscas": 21,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 20,
+   "buscas": 21,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 20,
+   "buscas": 21,
    "barradas": 0
   }
  },
- "ultima": "2026-12-06T09:50:19-03:00",
+ "ultima": "2026-12-06T10:17:16-03:00",
  "pular": [],
  "resumo_dia": "2026-12-06",
  "encerradas": {},
@@ -394,14 +394,14 @@
    "loja": "Amazon",
    "modelo": "digital",
    "preco": 4364.03,
-   "link": "https://www.amazon.com.br/dp/B0FPGF9J2J",
+   "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
    "titulo": "PlayStation®5 Slim Digital 825GB – Pacote ASTRO BOT e Gran Turismo 7"
   },
   {
    "loja": "Amazon",
    "modelo": "leitor",
    "preco": 4742.91,
-   "link": "https://www.amazon.com.br/dp/B0F8R9NDXC",
+   "link": "https://www.zoom.com.br/console-de-video-game/playstation-5-slim-1tb-bundle-astro-bot-gran-turismo-7",
    "titulo": "PlayStation®5 Slim Disk - Pacote ASTRO BOT e Gran Turismo 7"
   },
   {
