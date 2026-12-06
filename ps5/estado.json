@@ -83,7 +83,7 @@
    "ressalvas": [],
    "id": "gatry-2f5219d4-56b5-410e-9b76-c1b75102711d",
    "publicado": "2026-12-05T16:17:13-0300",
-   "idade_h": 23.0
+   "idade_h": 23.6
   },
   "promobit-3297367": {
    "fonte": "Promobit",
@@ -187,7 +187,7 @@
    "publicado": "2026-12-06T12:31:38-0300",
    "canal": "Hardmob Promo",
    "preco_de": null,
-   "idade_h": 2.8
+   "idade_h": 3.3
   },
   "promobit-3298400": {
    "fonte": "Promobit",
@@ -204,7 +204,7 @@
    "ressalvas": [],
    "id": "promobit-3298400",
    "publicado": "2026-12-06T14:42:04-0300",
-   "idade_h": 0.6
+   "idade_h": 1.1
   },
   "promobit-3298392": {
    "fonte": "Promobit",
@@ -240,7 +240,7 @@
    "publicado": "2026-12-06T14:46:36-0300",
    "canal": "Promobyte Achei PS5",
    "preco_de": null,
-   "idade_h": 0.5
+   "idade_h": 1.1
   },
   "promobit-3298452": {
    "fonte": "Promobit",
@@ -257,7 +257,7 @@
    "ressalvas": [],
    "id": "promobit-3298452",
    "publicado": "2026-12-06T15:13:56-0300",
-   "idade_h": 0.1
+   "idade_h": 0.6
   },
   "promobit-3298450": {
    "fonte": "Promobit",
@@ -274,7 +274,7 @@
    "ressalvas": [],
    "id": "promobit-3298450",
    "publicado": "2026-12-06T15:12:40-0300",
-   "idade_h": 0.1
+   "idade_h": 0.6
   },
   "promobit-3298439": {
    "fonte": "Promobit",
@@ -291,7 +291,7 @@
    "ressalvas": [],
    "id": "promobit-3298439",
    "publicado": "2026-12-06T15:02:08-0300",
-   "idade_h": 0.3
+   "idade_h": 0.8
   },
   "promobit-3298432": {
    "fonte": "Promobit",
@@ -308,7 +308,7 @@
    "ressalvas": [],
    "id": "promobit-3298432",
    "publicado": "2026-12-06T14:57:06-0300",
-   "idade_h": 0.3
+   "idade_h": 0.9
   },
   "promobit-3298430": {
    "fonte": "Promobit",
@@ -325,7 +325,7 @@
    "ressalvas": [],
    "id": "promobit-3298430",
    "publicado": "2026-12-06T14:55:07-0300",
-   "idade_h": 0.4
+   "idade_h": 0.9
   },
   "promobit-3298423": {
    "fonte": "Promobit",
@@ -342,7 +342,7 @@
    "ressalvas": [],
    "id": "promobit-3298423",
    "publicado": "2026-12-06T14:53:08-0300",
-   "idade_h": 0.4
+   "idade_h": 1.0
   },
   "promobit-3298421": {
    "fonte": "Promobit",
@@ -359,7 +359,7 @@
    "ressalvas": [],
    "id": "promobit-3298421",
    "publicado": "2026-12-06T14:53:04-0300",
-   "idade_h": 0.4
+   "idade_h": 1.0
   },
   "promobit-3298412": {
    "fonte": "Promobit",
@@ -376,7 +376,7 @@
    "ressalvas": [],
    "id": "promobit-3298412",
    "publicado": "2026-12-06T14:47:06-0300",
-   "idade_h": 0.5
+   "idade_h": 1.1
   },
   "promobit-3298414": {
    "fonte": "Promobit",
@@ -393,7 +393,7 @@
    "ressalvas": [],
    "id": "promobit-3298414",
    "publicado": "2026-12-06T14:48:54-0300",
-   "idade_h": 0.5
+   "idade_h": 1.0
   },
   "promobit-3298399": {
    "fonte": "Promobit",
@@ -410,7 +410,7 @@
    "ressalvas": [],
    "id": "promobit-3298399",
    "publicado": "2026-12-06T14:42:03-0300",
-   "idade_h": 0.6
+   "idade_h": 1.1
   },
   "tg-pechinchou/244297-0": {
    "fonte": "Telegram",
@@ -430,6 +430,42 @@
    "id": "tg-pechinchou/244297-0",
    "publicado": "2026-12-06T14:51:04-0300",
    "canal": "Pechinchou",
+   "preco_de": null,
+   "idade_h": 1.0
+  },
+  "promobit-3298457": {
+   "fonte": "Promobit",
+   "loja": "Amazon",
+   "titulo": "Marvel's Spider-Man 2 PS5",
+   "preco": 124.01,
+   "link": "https://www.promobit.com.br/oferta/marvels-spider-man-2-ps5-3298457/",
+   "tipo": "postada",
+   "origem": "promobit",
+   "cupom": "GAMES15OFF",
+   "cupom_origem": "postado",
+   "preco_sem_cupom": null,
+   "obs": "postado no Promobit",
+   "ressalvas": [],
+   "id": "promobit-3298457",
+   "publicado": "2026-12-06T15:17:31-0300",
+   "idade_h": 0.5
+  },
+  "tg-promobyteacheips5/7094-0": {
+   "fonte": "Telegram",
+   "loja": "Amazon",
+   "titulo": "PS5 SLIM 1TB COM LEITOR DE DISCO MÍDIA FÍSICA + 2 JOGOS 💿",
+   "preco": 4352.0,
+   "link": "https://t.me/promobyteacheips5/7094",
+   "tipo": "grupo",
+   "origem": "promobyteacheips5",
+   "cupom": "GAMES15OFF",
+   "cupom_origem": "postado",
+   "preco_sem_cupom": null,
+   "obs": "postado no canal Promobyte Achei PS5",
+   "ressalvas": [],
+   "id": "tg-promobyteacheips5/7094-0",
+   "publicado": "2026-12-06T15:23:37-0300",
+   "canal": "Promobyte Achei PS5",
    "preco_de": null,
    "idade_h": 0.4
   }
@@ -480,81 +516,81 @@
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 31,
+   "buscas": 32,
    "barradas": 0
   },
   "Amazon": {
-   "falhas": 1,
+   "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 31,
+   "buscas": 32,
    "barradas": 16
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 31,
+   "buscas": 32,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 31,
+   "buscas": 32,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 31,
+   "buscas": 32,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 31,
+   "buscas": 32,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 31,
+   "buscas": 32,
    "barradas": 0
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 31,
+   "buscas": 32,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 31,
+   "buscas": 32,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 31,
+   "buscas": 32,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 31,
+   "buscas": 32,
    "barradas": 0
   }
  },
- "ultima": "2026-12-06T15:17:16-03:00",
+ "ultima": "2026-12-06T15:50:26-03:00",
  "pular": [],
  "resumo_dia": "2026-12-06",
  "encerradas": {},
@@ -562,15 +598,15 @@
   {
    "loja": "Amazon",
    "modelo": "digital",
-   "preco": 4364.03,
-   "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
-   "titulo": "PlayStation®5 Slim Digital 825GB – Pacote ASTRO BOT e Gran Turismo 7"
+   "preco": 4634.0,
+   "link": "https://www.amazon.com.br/dp/B0GWNKJDCZ",
+   "titulo": "Sony PlayStation 5 Edição Digital 825GB 1 Controle"
   },
   {
    "loja": "Amazon",
    "modelo": "leitor",
    "preco": 4742.91,
-   "link": "https://www.zoom.com.br/console-de-video-game/playstation-5-slim-1tb-bundle-astro-bot-gran-turismo-7",
+   "link": "https://www.amazon.com.br/dp/B0F8R9NDXC",
    "titulo": "PlayStation®5 Slim Disk - Pacote ASTRO BOT e Gran Turismo 7"
   },
   {
@@ -591,8 +627,8 @@
    "loja": "KaBuM!",
    "modelo": "digital",
    "preco": 4461.03,
-   "link": "https://www.kabum.com.br/produto/934760/console-sony-playstation-5-edicao-digital-ssd-825gb-controle-sem-fio-dualsense-2-jogos-digitais",
-   "titulo": "Console Sony PlayStation 5, Edição Digital, SSD 825GB, Controle Sem Fio DualSense + 2 Jogos Digitais"
+   "link": "https://www.kabum.com.br/produto/989702/console-sony-playstation-5-ssd-825gb-controle-sem-fio-dualsense-2-jogos-digitais-edicao-digital",
+   "titulo": "Console Sony PlayStation 5, SSD 825GB, Controle Sem Fio DualSense + 2 Jogos Digitais, Edição Digital"
   },
   {
    "loja": "KaBuM!",
