@@ -15,7 +15,7 @@
    "ressalvas": [],
    "id": "promobit-3296109",
    "publicado": "2026-12-04T23:56:04-0300",
-   "idade_h": 31.4
+   "idade_h": 31.9
   },
   "promobit-3296307": {
    "fonte": "Promobit",
@@ -32,7 +32,7 @@
    "ressalvas": [],
    "id": "promobit-3296307",
    "publicado": "2026-12-05T06:01:20-0300",
-   "idade_h": 25.3
+   "idade_h": 25.8
   },
   "promobit-3296318": {
    "fonte": "Promobit",
@@ -49,7 +49,7 @@
    "ressalvas": [],
    "id": "promobit-3296318",
    "publicado": "2026-12-05T06:21:32-0300",
-   "idade_h": 24.9
+   "idade_h": 25.5
   },
   "promobit-3296376": {
    "fonte": "Promobit",
@@ -66,7 +66,7 @@
    "ressalvas": [],
    "id": "promobit-3296376",
    "publicado": "2026-12-05T08:38:10-0300",
-   "idade_h": 22.7
+   "idade_h": 23.2
   },
   "promobit-3296865": {
    "fonte": "Promobit",
@@ -83,7 +83,7 @@
    "ressalvas": [],
    "id": "promobit-3296865",
    "publicado": "2026-12-05T12:25:04-0300",
-   "idade_h": 18.9
+   "idade_h": 19.4
   },
   "gatry-2f5219d4-56b5-410e-9b76-c1b75102711d": {
    "fonte": "Gatry",
@@ -100,7 +100,7 @@
    "ressalvas": [],
    "id": "gatry-2f5219d4-56b5-410e-9b76-c1b75102711d",
    "publicado": "2026-12-05T16:17:13-0300",
-   "idade_h": 15.0
+   "idade_h": 15.6
   },
   "promobit-3297367": {
    "fonte": "Promobit",
@@ -117,7 +117,7 @@
    "ressalvas": [],
    "id": "promobit-3297367",
    "publicado": "2026-12-05T18:47:43-0300",
-   "idade_h": 12.5
+   "idade_h": 13.0
   },
   "promobit-3297411": {
    "fonte": "Promobit",
@@ -134,7 +134,7 @@
    "ressalvas": [],
    "id": "promobit-3297411",
    "publicado": "2026-12-05T19:30:08-0300",
-   "idade_h": 11.8
+   "idade_h": 12.3
   },
   "promobit-3297480": {
    "fonte": "Promobit",
@@ -151,7 +151,7 @@
    "ressalvas": [],
    "id": "promobit-3297480",
    "publicado": "2026-12-05T20:26:34-0300",
-   "idade_h": 10.8
+   "idade_h": 11.4
   },
   "tg-nerdofertas/158533-0": {
    "fonte": "Telegram",
@@ -170,7 +170,7 @@
    "publicado": "2026-12-06T00:13:24-0300",
    "canal": "Nerd Ofertas",
    "preco_de": null,
-   "idade_h": 7.1
+   "idade_h": 7.6
   },
   "tg-superofertasbr/35403-0": {
    "fonte": "Telegram",
@@ -189,7 +189,7 @@
    "publicado": "2026-12-06T00:13:42-0300",
    "canal": "Super Ofertas BR",
    "preco_de": null,
-   "idade_h": 7.1
+   "idade_h": 7.6
   },
   "tg-cjpromos/86880-0": {
    "fonte": "Telegram",
@@ -208,7 +208,7 @@
    "publicado": "2026-12-06T00:13:24-0300",
    "canal": "CJ Promoções",
    "preco_de": null,
-   "idade_h": 7.1
+   "idade_h": 7.6
   },
   "promobit-3297709": {
    "fonte": "Promobit",
@@ -225,7 +225,7 @@
    "ressalvas": [],
    "id": "promobit-3297709",
    "publicado": "2026-12-06T00:14:05-0300",
-   "idade_h": 7.1
+   "idade_h": 7.6
   },
   "promobit-3297708": {
    "fonte": "Promobit",
@@ -242,7 +242,7 @@
    "ressalvas": [],
    "id": "promobit-3297708",
    "publicado": "2026-12-06T00:13:45-0300",
-   "idade_h": 7.1
+   "idade_h": 7.6
   },
   "tg-hardmob_promo/488587-0": {
    "fonte": "Telegram",
@@ -261,7 +261,7 @@
    "publicado": "2026-12-06T00:42:48-0300",
    "canal": "Hardmob Promo",
    "preco_de": null,
-   "idade_h": 6.6
+   "idade_h": 7.1
   },
   "tg-OfertasDoDia/497235-0": {
    "fonte": "Telegram",
@@ -280,7 +280,7 @@
    "publicado": "2026-12-06T00:42:27-0300",
    "canal": "Ofertas do Dia",
    "preco_de": null,
-   "idade_h": 6.6
+   "idade_h": 7.1
   }
  },
  "alertados": {
@@ -328,81 +328,81 @@
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 15,
+   "buscas": 16,
    "barradas": 0
   },
   "Amazon": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 15,
+   "buscas": 16,
    "barradas": 9
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 15,
+   "buscas": 16,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 15,
+   "buscas": 16,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 15,
+   "buscas": 16,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 15,
+   "buscas": 16,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 15,
+   "buscas": 16,
    "barradas": 0
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 15,
+   "buscas": 16,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 15,
+   "buscas": 16,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 15,
+   "buscas": 16,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-06",
-   "buscas": 15,
+   "buscas": 16,
    "barradas": 0
   }
  },
- "ultima": "2026-12-06T07:17:14-03:00",
+ "ultima": "2026-12-06T07:50:19-03:00",
  "pular": [],
  "resumo_dia": "2026-12-05",
  "encerradas": {},
