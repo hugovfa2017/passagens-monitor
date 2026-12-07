@@ -1,4 +1,4 @@
-# PS5 — última varredura: 2026-12-07 05:17 (hora de Brasília)
+# PS5 — última varredura: 2026-12-07 05:50 (hora de Brasília)
 
 **Mais barato agora:** PS5 com leitor de disco por R$ 4.342 na Amazon com cupom GAMES15OFF · visto em 2 lugares, postado há 11h
 
@@ -6,7 +6,7 @@
    sem cupom: R$ 4.742,07 na KaBuM!
 - **PS5 Digital**: R$ 4.361,03 na KaBuM! · Magalu com cupom PLAY100 (sem cupom R$ 4.461,03) · à vista no Pix
    sem cupom: R$ 4.461,03 na KaBuM!
-   não confirmada: R$ 4.179,05 na Magazine Luiza · postado há 11h
+   não confirmada: R$ 4.179,05 na Magazine Luiza · postado há 12h
 - **PS5 Pro**: R$ 7.999 na KaBuM! · à vista no Pix, visto em 2 lugares
 
 ## Alertas
@@ -33,19 +33,19 @@ Telegram: sem mensagem nesta varredura
 
 ## Fontes
 
-- KaBuM!: ok, 30 itens · barrada em 1 de 11 buscas hoje
-- Amazon: ok, 44 itens · barrada em 3 de 11 buscas hoje
+- KaBuM!: ok, 29 itens · barrada em 1 de 12 buscas hoje
+- Amazon: ok, 43 itens · barrada em 3 de 12 buscas hoje
 - Americanas: ok, 13 itens
 - Fast Shop: ok, 5 itens
 - Webcontinental: ok, 50 itens
 - Bemol: ok, 2 itens
-- Zoom: ok, 22 itens · barrada em 1 de 11 buscas hoje
+- Zoom: ok, 21 itens · barrada em 1 de 12 buscas hoje
 - Promobit: ok, 12 itens
 - Gatry: ok, 1 itens (39 ofertas no feed)
 - Telegram: ok, 14 itens (23 de 23 canais)
 - Leilões: ok, 0 itens (3 de 3 sites)
 
-Descartados: 149 não é console PS5, 4 preço fora da faixa de PS5 com leitor de disco
+Descartados: 147 não é console PS5, 4 preço fora da faixa de PS5 com leitor de disco
 
 Painel: https://hugovfa2017.github.io/passagens-monitor/ps5/
 
