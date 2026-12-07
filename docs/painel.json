@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-07 00:21",
+  "quando": "2026-12-07 01:22",
   "alerta": null,
   "ordem": [
    "FOR",
@@ -65,28 +65,28 @@
   "fontes": {
    "Google": {
     "buscas": 19,
-    "voos": 415,
+    "voos": 424,
     "conferidos": 11,
     "ofertas": 12,
     "bloqueio": null,
     "listas": {
      "vazias": 0,
-     "repetidas": 0,
-     "exemplo": null
+     "repetidas": 4,
+     "exemplo": "dos | Pesquisa de voo | Só ida | 1 | Econômica | Fortaleza FOR · Mossoró MVF · Juazeiro do Norte JDO · Natal NAT | São Paulo GRU CGH · Campinas VCP | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca |  @ /travel/flights/search"
     },
     "diretos": {
-     "telas": 10,
-     "lidas": 10
+     "telas": 12,
+     "lidas": 12
     },
     "sem_preco": {},
-    "seg": 63
-   },
-   "Vai de Promo": {
-    "buscas": 9,
-    "com_voo": 9
+    "seg": 74
    },
    "MaxMilhas": {
     "buscas": 10,
+    "com_voo": 9
+   },
+   "Vai de Promo": {
+    "buscas": 9,
     "com_voo": 9
    },
    "Zupper": {
@@ -110,7 +110,7 @@
   },
   "taxa_mala": {
    "Gol": 146,
-   "LATAM": 118
+   "LATAM": 122
   },
   "grupos": [
    {
@@ -145,7 +145,7 @@
    "dia": "sáb 13/02"
   },
   "mais_barata": {
-   "d": "2027-02-24",
+   "d": "2027-02-19",
    "orig": "JDO",
    "dest": "GRU",
    "cia": "LATAM",
@@ -154,15 +154,15 @@
    "tipo": "direto",
    "pp": 364,
    "vend": "MaxMilhas",
-   "link": "https://www.maxmilhas.com.br/busca-passagens-aereas/OW/JDO/GRU/2027-02-24/1/0/0/EC",
-   "dia": "qua 24/02"
+   "link": "https://www.maxmilhas.com.br/busca-passagens-aereas/OW/JDO/GRU/2027-02-19/1/0/0/EC",
+   "dia": "sex 19/02"
   },
   "comprado": null,
   "lugares": [],
   "momento": {
    "sinal": "acompanhar",
    "motivos": [
-    "R$70 acima da média de 7 dias (R$356)",
+    "R$69 acima da média de 7 dias (R$357)",
     "para o Google, preço baixo (a rota costuma ficar entre R$730 e R$3.000)",
     "R$76 acima do alvo (R$350)"
    ]
@@ -695,7 +695,7 @@
   "d": "2027-02-12",
   "dia": "sex 12/02",
   "ne": "FOR",
-  "pp": 486,
+  "pp": 492,
   "conf": true
  },
  {
@@ -884,7 +884,7 @@
   "d": "2027-02-19",
   "dia": "sex 19/02",
   "ne": "JDO",
-  "pp": 368,
+  "pp": 364,
   "conf": true
  },
  {
@@ -956,7 +956,7 @@
   "d": "2027-02-21",
   "dia": "dom 21/02",
   "ne": "NAT",
-  "pp": 664,
+  "pp": 1149,
   "conf": false
  },
  {
