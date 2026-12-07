@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-06 22:22",
+  "quando": "2026-12-06 23:21",
   "alerta": null,
   "ordem": [
    "FOR",
@@ -65,29 +65,29 @@
   "fontes": {
    "Google": {
     "buscas": 19,
-    "voos": 427,
+    "voos": 421,
     "conferidos": 11,
     "ofertas": 11,
     "bloqueio": null,
     "listas": {
      "vazias": 0,
-     "repetidas": 3,
-     "exemplo": "dos | Pesquisa de voo | Só ida | 1 | Econômica | Fortaleza FOR · Mossoró MVF · Juazeiro do Norte JDO · Natal NAT | São Paulo GRU CGH · Campinas VCP | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca |  @ /travel/flights/search"
+     "repetidas": 0,
+     "exemplo": null
     },
     "diretos": {
-     "telas": 10,
-     "lidas": 10
+     "telas": 11,
+     "lidas": 11
     },
     "sem_preco": {},
-    "seg": 72
+    "seg": 41
+   },
+   "MaxMilhas": {
+    "buscas": 9,
+    "com_voo": 8
    },
    "Vai de Promo": {
     "buscas": 8,
     "com_voo": 8
-   },
-   "MaxMilhas": {
-    "buscas": 9,
-    "com_voo": 9
    },
    "Zupper": {
     "buscas": 8,
@@ -106,10 +106,10 @@
   },
   "mossoro": {
    "buscas": 1,
-   "voos": 2
+   "voos": 0
   },
   "taxa_mala": {
-   "Gol": 136,
+   "Gol": 166,
    "LATAM": 121
   },
   "grupos": [
@@ -139,7 +139,7 @@
    "saida": "13:20",
    "chegada": "16:55",
    "tipo": "direto",
-   "pp": 418,
+   "pp": 426,
    "vend": "MaxMilhas",
    "link": "https://www.maxmilhas.com.br/busca-passagens-aereas/OW/FOR/CGH/2027-02-13/1/0/0/EC",
    "dia": "sáb 13/02"
@@ -152,7 +152,7 @@
    "saida": "04:50",
    "chegada": "08:05",
    "tipo": "direto",
-   "pp": 343,
+   "pp": 350,
    "vend": "MaxMilhas",
    "link": "https://www.maxmilhas.com.br/busca-passagens-aereas/OW/JDO/GRU/2027-02-24/1/0/0/EC",
    "dia": "qua 24/02"
@@ -162,9 +162,9 @@
   "momento": {
    "sinal": "acompanhar",
    "motivos": [
-    "R$63 acima da média de 7 dias (R$355)",
+    "R$70 acima da média de 7 dias (R$356)",
     "para o Google, preço baixo (a rota costuma ficar entre R$730 e R$3.000)",
-    "R$68 acima do alvo (R$350)"
+    "R$76 acima do alvo (R$350)"
    ]
   },
   "fora": null,
@@ -628,6 +628,10 @@
    [
     "2026-12-06 22:22",
     418
+   ],
+   [
+    "2026-12-06 23:21",
+    426
    ]
   ]
  },
@@ -691,7 +695,7 @@
   "d": "2027-02-12",
   "dia": "sex 12/02",
   "ne": "FOR",
-  "pp": 476,
+  "pp": 505,
   "conf": true
  },
  {
@@ -718,7 +722,7 @@
   "d": "2027-02-13",
   "dia": "sáb 13/02",
   "ne": "FOR",
-  "pp": 418,
+  "pp": 426,
   "conf": true
  },
  {
@@ -781,7 +785,7 @@
   "d": "2027-02-15",
   "dia": "seg 15/02",
   "ne": "JDO",
-  "pp": 692,
+  "pp": 679,
   "conf": false
  },
  {
@@ -877,15 +881,6 @@
  {
   "tipo": "celula",
   "serie": "h.depois",
-  "d": "2027-02-18",
-  "dia": "qui 18/02",
-  "ne": "MVF",
-  "pp": 862,
-  "conf": true
- },
- {
-  "tipo": "celula",
-  "serie": "h.depois",
   "d": "2027-02-19",
   "dia": "sex 19/02",
   "ne": "JDO",
@@ -924,7 +919,7 @@
   "serie": "h.depois",
   "d": "2027-02-20",
   "dia": "sáb 20/02",
-  "ne": "NAT",
+  "ne": "JDO",
   "pp": 664,
   "conf": false
  },
@@ -933,8 +928,8 @@
   "serie": "h.depois",
   "d": "2027-02-20",
   "dia": "sáb 20/02",
-  "ne": "JDO",
-  "pp": 664,
+  "ne": "NAT",
+  "pp": 1139,
   "conf": false
  },
  {
@@ -988,7 +983,7 @@
   "d": "2027-02-22",
   "dia": "seg 22/02",
   "ne": "NAT",
-  "pp": 965,
+  "pp": 795,
   "conf": false
  },
  {
@@ -1024,7 +1019,7 @@
   "d": "2027-02-24",
   "dia": "qua 24/02",
   "ne": "JDO",
-  "pp": 343,
+  "pp": 350,
   "conf": true
  },
  {
@@ -1078,7 +1073,7 @@
   "d": "2027-02-26",
   "dia": "sex 26/02",
   "ne": "JDO",
-  "pp": 354,
+  "pp": 350,
   "conf": true
  },
  {
@@ -1114,8 +1109,8 @@
   "d": "2027-02-27",
   "dia": "sáb 27/02",
   "ne": "FOR",
-  "pp": 505,
-  "conf": false
+  "pp": 426,
+  "conf": true
  },
  {
   "tipo": "celula",
@@ -1132,7 +1127,7 @@
   "d": "2027-02-28",
   "dia": "dom 28/02",
   "ne": "JDO",
-  "pp": 362,
+  "pp": 367,
   "conf": true
  },
  {
