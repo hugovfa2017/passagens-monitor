@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-07 09:26",
+  "quando": "2026-12-07 10:25",
   "alerta": null,
   "ordem": [
    "FOR",
@@ -65,23 +65,24 @@
   "fontes": {
    "Google": {
     "buscas": 19,
-    "voos": 47,
+    "voos": 42,
     "conferidos": 11,
-    "ofertas": 7,
+    "ofertas": 8,
     "bloqueio": null,
     "listas": {
      "vazias": 17,
-     "repetidas": 18,
+     "repetidas": 19,
      "exemplo": "dos | Pesquisa de voo | Só ida | 1 | Econômica | Fortaleza FOR · Mossoró MVF · Juazeiro do Norte JDO · Natal NAT | São Paulo GRU CGH · Campinas VCP | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca |  @ /travel/flights/search"
     },
     "diretos": {
-     "telas": 7,
-     "lidas": 5
+     "telas": 9,
+     "lidas": 8
     },
     "sem_preco": {
-     "a lista não abriu": 6
+     "tela de compra sem vendedores": 3,
+     "a lista não abriu": 2
     },
-    "seg": 344
+    "seg": 280
    },
    "Vai de Promo": {
     "buscas": 8,
@@ -89,7 +90,7 @@
    },
    "MaxMilhas": {
     "buscas": 9,
-    "com_voo": 8
+    "com_voo": 9
    },
    "Zupper": {
     "buscas": 8,
@@ -108,11 +109,11 @@
   },
   "mossoro": {
    "buscas": 1,
-   "voos": 0
+   "voos": 2
   },
   "taxa_mala": {
    "Gol": 146,
-   "LATAM": 76
+   "LATAM": 77
   },
   "grupos": [
    {
@@ -141,7 +142,7 @@
    "saida": "13:20",
    "chegada": "16:55",
    "tipo": "direto",
-   "pp": 431,
+   "pp": 420,
    "vend": "Vai de Promo",
    "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/FORCGH270213/1/0/0/Y/",
    "dia": "sáb 13/02"
@@ -164,9 +165,9 @@
   "momento": {
    "sinal": "acompanhar",
    "motivos": [
-    "R$70 acima da média de 7 dias (R$361)",
+    "R$58 acima da média de 7 dias (R$362)",
     "para o Google, preço baixo (a rota costuma ficar entre R$730 e R$3.000)",
-    "R$81 acima do alvo (R$350)"
+    "R$70 acima do alvo (R$350)"
    ]
   },
   "fora": null,
@@ -638,8 +639,21 @@
    [
     "2026-12-07 09:26",
     431
+   ],
+   [
+    "2026-12-07 10:25",
+    420
    ]
   ]
+ },
+ {
+  "tipo": "celula",
+  "serie": "h.depois",
+  "d": "2027-02-11",
+  "dia": "qui 11/02",
+  "ne": "MVF",
+  "pp": 1102,
+  "conf": true
  },
  {
   "tipo": "celula",
@@ -647,7 +661,34 @@
   "d": "2027-02-13",
   "dia": "sáb 13/02",
   "ne": "FOR",
-  "pp": 431,
+  "pp": 420,
+  "conf": true
+ },
+ {
+  "tipo": "celula",
+  "serie": "h.depois",
+  "d": "2027-02-14",
+  "dia": "dom 14/02",
+  "ne": "FOR",
+  "pp": 481,
+  "conf": true
+ },
+ {
+  "tipo": "celula",
+  "serie": "h.depois",
+  "d": "2027-02-14",
+  "dia": "dom 14/02",
+  "ne": "JDO",
+  "pp": 618,
+  "conf": true
+ },
+ {
+  "tipo": "celula",
+  "serie": "h.depois",
+  "d": "2027-02-14",
+  "dia": "dom 14/02",
+  "ne": "NAT",
+  "pp": 1083,
   "conf": true
  },
  {
@@ -662,8 +703,8 @@
  {
   "tipo": "celula",
   "serie": "h.depois",
-  "d": "2027-02-27",
-  "dia": "sáb 27/02",
+  "d": "2027-02-26",
+  "dia": "sex 26/02",
   "ne": "JDO",
   "pp": 364,
   "conf": true
@@ -671,46 +712,19 @@
  {
   "tipo": "celula",
   "serie": "h.depois",
-  "d": "2027-02-27",
-  "dia": "sáb 27/02",
+  "d": "2027-02-26",
+  "dia": "sex 26/02",
   "ne": "FOR",
-  "pp": 426,
+  "pp": 420,
   "conf": true
  },
  {
   "tipo": "celula",
   "serie": "h.depois",
-  "d": "2027-02-27",
-  "dia": "sáb 27/02",
+  "d": "2027-02-26",
+  "dia": "sex 26/02",
   "ne": "NAT",
-  "pp": 767,
-  "conf": true
- },
- {
-  "tipo": "celula",
-  "serie": "h.depois",
-  "d": "2027-02-28",
-  "dia": "dom 28/02",
-  "ne": "JDO",
-  "pp": 364,
-  "conf": true
- },
- {
-  "tipo": "celula",
-  "serie": "h.depois",
-  "d": "2027-02-28",
-  "dia": "dom 28/02",
-  "ne": "FOR",
-  "pp": 477,
-  "conf": true
- },
- {
-  "tipo": "celula",
-  "serie": "h.depois",
-  "d": "2027-02-28",
-  "dia": "dom 28/02",
-  "ne": "NAT",
-  "pp": 1183,
+  "pp": 795,
   "conf": true
  }
 ]
