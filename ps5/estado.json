@@ -15,7 +15,7 @@
    "ressalvas": [],
    "id": "promobit-3297898",
    "publicado": "2026-12-06T09:48:58-0300",
-   "idade_h": 25.5
+   "idade_h": 26.0
   },
   "promobit-3298400": {
    "fonte": "Promobit",
@@ -508,7 +508,7 @@
    "ressalvas": [],
    "id": "promobit-3298814",
    "publicado": "2026-12-06T18:21:03-0300",
-   "idade_h": 16.9
+   "idade_h": 17.5
   },
   "promobit-3298916": {
    "fonte": "Promobit",
@@ -525,7 +525,7 @@
    "ressalvas": [],
    "id": "promobit-3298916",
    "publicado": "2026-12-06T19:12:11-0300",
-   "idade_h": 16.1
+   "idade_h": 16.6
   },
   "promobit-3298910": {
    "fonte": "Promobit",
@@ -559,7 +559,7 @@
    "ressalvas": [],
    "id": "promobit-3298876",
    "publicado": "2026-12-06T18:50:40-0300",
-   "idade_h": 16.4
+   "idade_h": 17.0
   },
   "promobit-3298948": {
    "fonte": "Promobit",
@@ -593,7 +593,7 @@
    "ressalvas": [],
    "id": "promobit-3299162",
    "publicado": "2026-12-06T23:46:04-0300",
-   "idade_h": 11.5
+   "idade_h": 12.1
   },
   "gatry-2f5219d4-56b5-410e-9b76-c1b75102711d": {
    "fonte": "Gatry",
@@ -632,7 +632,7 @@
    "publicado": "2026-12-07T09:13:56-0300",
    "canal": "MeuPlayStation",
    "preco_de": null,
-   "idade_h": 2.1
+   "idade_h": 2.6
   },
   "tg-promobyteacheips5/7098-0": {
    "fonte": "Telegram",
@@ -653,7 +653,7 @@
    "publicado": "2026-12-07T09:15:15-0300",
    "canal": "Promobyte Achei PS5",
    "preco_de": null,
-   "idade_h": 2.0
+   "idade_h": 2.6
   },
   "promobit-3299914": {
    "fonte": "Promobit",
@@ -670,7 +670,7 @@
    "ressalvas": [],
    "id": "promobit-3299914",
    "publicado": "2026-12-07T09:35:54-0300",
-   "idade_h": 1.7
+   "idade_h": 2.2
   },
   "promobit-3299868": {
    "fonte": "Promobit",
@@ -687,7 +687,7 @@
    "ressalvas": [],
    "id": "promobit-3299868",
    "publicado": "2026-12-07T09:27:17-0300",
-   "idade_h": 1.8
+   "idade_h": 2.4
   },
   "promobit-3299845": {
    "fonte": "Promobit",
@@ -721,7 +721,7 @@
    "ressalvas": [],
    "id": "promobit-3299768",
    "publicado": "2026-12-07T09:11:05-0300",
-   "idade_h": 2.1
+   "idade_h": 2.7
   },
   "tg-jogobarato/113913-0": {
    "fonte": "Telegram",
@@ -742,7 +742,7 @@
    "publicado": "2026-12-07T09:20:04-0300",
    "canal": "Jogo Barato",
    "preco_de": null,
-   "idade_h": 2.0
+   "idade_h": 2.5
   },
   "tg-superofertasbr/36102-0": {
    "fonte": "Telegram",
@@ -761,7 +761,7 @@
    "publicado": "2026-12-07T09:40:49-0300",
    "canal": "Super Ofertas BR",
    "preco_de": null,
-   "idade_h": 1.6
+   "idade_h": 2.2
   },
   "promobit-3300149": {
    "fonte": "Promobit",
@@ -778,7 +778,7 @@
    "ressalvas": [],
    "id": "promobit-3300149",
    "publicado": "2026-12-07T10:06:24-0300",
-   "idade_h": 1.2
+   "idade_h": 1.7
   },
   "promobit-3300483": {
    "fonte": "Promobit",
@@ -795,7 +795,41 @@
    "ressalvas": [],
    "id": "promobit-3300483",
    "publicado": "2026-12-07T11:09:06-0300",
-   "idade_h": 0.1
+   "idade_h": 0.7
+  },
+  "promobit-3300646": {
+   "fonte": "Promobit",
+   "loja": "Amazon",
+   "titulo": "Street Fighter 6 - Year 1 - 2 | Fighters Edition - Playstation 5",
+   "preco": 119.9,
+   "link": "https://www.promobit.com.br/oferta/street-fighter-6-year-1-2-fighters-edition-playstation-5-3300646/",
+   "tipo": "postada",
+   "origem": "promobit",
+   "cupom": null,
+   "cupom_origem": null,
+   "preco_sem_cupom": null,
+   "obs": "postado no Promobit",
+   "ressalvas": [],
+   "id": "promobit-3300646",
+   "publicado": "2026-12-07T11:33:12-0300",
+   "idade_h": 0.3
+  },
+  "promobit-3300654": {
+   "fonte": "Promobit",
+   "loja": "Amazon",
+   "titulo": "Mortal Kombat 1 - Playstation 5",
+   "preco": 129.9,
+   "link": "https://www.promobit.com.br/oferta/mortal-kombat-1-playstation-5-3300654/",
+   "tipo": "postada",
+   "origem": "promobit",
+   "cupom": null,
+   "cupom_origem": null,
+   "preco_sem_cupom": null,
+   "obs": "postado no Promobit",
+   "ressalvas": [],
+   "id": "promobit-3300654",
+   "publicado": "2026-12-07T11:33:24-0300",
+   "idade_h": 0.3
   }
  },
  "alertados": {
@@ -844,81 +878,81 @@
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-07",
-   "buscas": 23,
+   "buscas": 24,
    "barradas": 1
   },
   "Amazon": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-07",
-   "buscas": 23,
+   "buscas": 24,
    "barradas": 5
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-07",
-   "buscas": 23,
+   "buscas": 24,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-07",
-   "buscas": 23,
+   "buscas": 24,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-07",
-   "buscas": 23,
+   "buscas": 24,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-07",
-   "buscas": 23,
+   "buscas": 24,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-07",
-   "buscas": 23,
+   "buscas": 24,
    "barradas": 1
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-07",
-   "buscas": 23,
+   "buscas": 24,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-07",
-   "buscas": 23,
+   "buscas": 24,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-07",
-   "buscas": 23,
+   "buscas": 24,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-07",
-   "buscas": 23,
+   "buscas": 24,
    "barradas": 0
   }
  },
- "ultima": "2026-12-07T11:17:17-03:00",
+ "ultima": "2026-12-07T11:50:20-03:00",
  "pular": [],
  "resumo_dia": "2026-12-07",
  "encerradas": {
@@ -974,10 +1008,10 @@
   },
   {
    "loja": "Magazine Luiza",
-   "modelo": "digital",
-   "preco": 4752.03,
-   "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-edicao-digital-sony-4k",
-   "titulo": "PlayStation 5 Edição Digital 825GB"
+   "modelo": "leitor",
+   "preco": 5863.85,
+   "link": "https://www.zoom.com.br/console-de-video-game/playstation-5-slim-1tb-bundle-astro-bot-gran-turismo-7",
+   "titulo": "Console Sony PlayStation 5, Com Leitor de Discos, SSD 1TB, Controle Se"
   },
   {
    "loja": "Webcontinental",
