@@ -491,7 +491,7 @@
    "ressalvas": [],
    "id": "promobit-3302547",
    "publicado": "2026-12-07T19:21:39-0300",
-   "idade_h": 16.6
+   "idade_h": 17.1
   },
   "promobit-3302552": {
    "fonte": "Promobit",
@@ -508,7 +508,7 @@
    "ressalvas": [],
    "id": "promobit-3302552",
    "publicado": "2026-12-07T19:22:23-0300",
-   "idade_h": 16.6
+   "idade_h": 17.1
   },
   "promobit-3302522": {
    "fonte": "Promobit",
@@ -525,7 +525,7 @@
    "ressalvas": [],
    "id": "promobit-3302522",
    "publicado": "2026-12-07T19:15:04-0300",
-   "idade_h": 16.8
+   "idade_h": 17.3
   },
   "promobit-3302896": {
    "fonte": "Promobit",
@@ -542,7 +542,7 @@
    "ressalvas": [],
    "id": "promobit-3302896",
    "publicado": "2026-12-07T21:11:35-0300",
-   "idade_h": 14.8
+   "idade_h": 15.3
   },
   "promobit-3302891": {
    "fonte": "Promobit",
@@ -559,7 +559,7 @@
    "ressalvas": [],
    "id": "promobit-3302891",
    "publicado": "2026-12-07T21:10:53-0300",
-   "idade_h": 14.8
+   "idade_h": 15.3
   },
   "promobit-3303282": {
    "fonte": "Promobit",
@@ -576,7 +576,7 @@
    "ressalvas": [],
    "id": "promobit-3303282",
    "publicado": "2026-12-08T00:46:06-0300",
-   "idade_h": 11.2
+   "idade_h": 11.7
   },
   "tg-jogobarato/114064-0": {
    "fonte": "Telegram",
@@ -595,7 +595,7 @@
    "publicado": "2026-12-08T08:14:51-0300",
    "canal": "Jogo Barato",
    "preco_de": null,
-   "idade_h": 3.8
+   "idade_h": 4.3
   },
   "promobit-3303617": {
    "fonte": "Promobit",
@@ -612,7 +612,7 @@
    "ressalvas": [],
    "id": "promobit-3303617",
    "publicado": "2026-12-08T08:55:16-0300",
-   "idade_h": 3.1
+   "idade_h": 3.6
   },
   "promobit-3303529": {
    "fonte": "Promobit",
@@ -629,7 +629,7 @@
    "ressalvas": [],
    "id": "promobit-3303529",
    "publicado": "2026-12-08T08:32:00-0300",
-   "idade_h": 3.5
+   "idade_h": 4.0
   },
   "promobit-3303520": {
    "fonte": "Promobit",
@@ -646,7 +646,7 @@
    "ressalvas": [],
    "id": "promobit-3303520",
    "publicado": "2026-12-08T08:29:58-0300",
-   "idade_h": 3.5
+   "idade_h": 4.0
   },
   "promobit-3303961": {
    "fonte": "Promobit",
@@ -663,7 +663,24 @@
    "ressalvas": [],
    "id": "promobit-3303961",
    "publicado": "2026-12-08T10:01:08-0300",
-   "idade_h": 2.0
+   "idade_h": 2.5
+  },
+  "promobit-3304589": {
+   "fonte": "Promobit",
+   "loja": "Amazon",
+   "titulo": "Final Fantasy Xvi - Playstation 5",
+   "preco": 169.89,
+   "link": "https://www.promobit.com.br/oferta/final-fantasy-xvi-playstation-5-3304589/",
+   "tipo": "postada",
+   "origem": "promobit",
+   "cupom": null,
+   "cupom_origem": null,
+   "preco_sem_cupom": null,
+   "obs": "postado no Promobit",
+   "ressalvas": [],
+   "id": "promobit-3304589",
+   "publicado": "2026-12-08T11:59:16-0300",
+   "idade_h": 0.5
   }
  },
  "alertados": {
@@ -711,81 +728,81 @@
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 25,
+   "buscas": 26,
    "barradas": 0
   },
   "Amazon": {
-   "falhas": 2,
+   "falhas": 3,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 25,
-   "barradas": 6
+   "buscas": 26,
+   "barradas": 7
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 25,
+   "buscas": 26,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 25,
+   "buscas": 26,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 25,
+   "buscas": 26,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 25,
+   "buscas": 26,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 25,
+   "buscas": 26,
    "barradas": 0
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 25,
+   "buscas": 26,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 25,
+   "buscas": 26,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 25,
+   "buscas": 26,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 25,
+   "buscas": 26,
    "barradas": 0
   }
  },
- "ultima": "2026-12-08T12:00:35-03:00",
+ "ultima": "2026-12-08T12:30:27-03:00",
  "pular": [],
  "resumo_dia": "2026-12-08",
  "encerradas": {
@@ -831,13 +848,6 @@
    "preco": 4461.03,
    "link": "https://www.kabum.com.br/produto/989702/console-sony-playstation-5-ssd-825gb-controle-sem-fio-dualsense-2-jogos-digitais-edicao-digital",
    "titulo": "Console Sony PlayStation 5, SSD 825GB, Controle Sem Fio DualSense + 2 Jogos Digitais, Edição Digital"
-  },
-  {
-   "loja": "KaBuM!",
-   "modelo": "leitor",
-   "preco": 5099,
-   "link": "https://www.kabum.com.br/produto/934759/console-sony-playstation-5-com-leitor-de-discos-ssd-1tb-controle-sem-fio-dualsense-2-jogos",
-   "titulo": "Console Sony PlayStation 5, Com Leitor de Discos, SSD 1TB, Controle Sem Fio DualSense + 2 Jogos"
   },
   {
    "loja": "Magazine Luiza",
