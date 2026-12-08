@@ -491,7 +491,7 @@
    "ressalvas": [],
    "id": "promobit-3302547",
    "publicado": "2026-12-07T19:21:39-0300",
-   "idade_h": 17.1
+   "idade_h": 17.6
   },
   "promobit-3302552": {
    "fonte": "Promobit",
@@ -508,7 +508,7 @@
    "ressalvas": [],
    "id": "promobit-3302552",
    "publicado": "2026-12-07T19:22:23-0300",
-   "idade_h": 17.1
+   "idade_h": 17.6
   },
   "promobit-3302522": {
    "fonte": "Promobit",
@@ -542,7 +542,7 @@
    "ressalvas": [],
    "id": "promobit-3302896",
    "publicado": "2026-12-07T21:11:35-0300",
-   "idade_h": 15.3
+   "idade_h": 15.8
   },
   "promobit-3302891": {
    "fonte": "Promobit",
@@ -559,7 +559,7 @@
    "ressalvas": [],
    "id": "promobit-3302891",
    "publicado": "2026-12-07T21:10:53-0300",
-   "idade_h": 15.3
+   "idade_h": 15.8
   },
   "promobit-3303282": {
    "fonte": "Promobit",
@@ -576,7 +576,7 @@
    "ressalvas": [],
    "id": "promobit-3303282",
    "publicado": "2026-12-08T00:46:06-0300",
-   "idade_h": 11.7
+   "idade_h": 12.2
   },
   "tg-jogobarato/114064-0": {
    "fonte": "Telegram",
@@ -595,7 +595,7 @@
    "publicado": "2026-12-08T08:14:51-0300",
    "canal": "Jogo Barato",
    "preco_de": null,
-   "idade_h": 4.3
+   "idade_h": 4.8
   },
   "promobit-3303617": {
    "fonte": "Promobit",
@@ -612,7 +612,7 @@
    "ressalvas": [],
    "id": "promobit-3303617",
    "publicado": "2026-12-08T08:55:16-0300",
-   "idade_h": 3.6
+   "idade_h": 4.1
   },
   "promobit-3303529": {
    "fonte": "Promobit",
@@ -629,7 +629,7 @@
    "ressalvas": [],
    "id": "promobit-3303529",
    "publicado": "2026-12-08T08:32:00-0300",
-   "idade_h": 4.0
+   "idade_h": 4.5
   },
   "promobit-3303520": {
    "fonte": "Promobit",
@@ -646,7 +646,7 @@
    "ressalvas": [],
    "id": "promobit-3303520",
    "publicado": "2026-12-08T08:29:58-0300",
-   "idade_h": 4.0
+   "idade_h": 4.5
   },
   "promobit-3303961": {
    "fonte": "Promobit",
@@ -663,7 +663,7 @@
    "ressalvas": [],
    "id": "promobit-3303961",
    "publicado": "2026-12-08T10:01:08-0300",
-   "idade_h": 2.5
+   "idade_h": 3.0
   },
   "promobit-3304589": {
    "fonte": "Promobit",
@@ -680,7 +680,67 @@
    "ressalvas": [],
    "id": "promobit-3304589",
    "publicado": "2026-12-08T11:59:16-0300",
-   "idade_h": 0.5
+   "idade_h": 1.0
+  },
+  "promobit-3304783": {
+   "fonte": "Promobit",
+   "loja": "Mercado Livre",
+   "titulo": "Playstation 5 1TB Slim Disk - Pacote Astro Bot E Gran Turismo 7 Branco",
+   "preco": 4844.9,
+   "link": "https://www.promobit.com.br/oferta/playstation-5-1tb-slim-disk-pacote-astro-bot-e-gran-turismo-7-branco-3304783/",
+   "tipo": "postada",
+   "origem": "promobit",
+   "cupom": null,
+   "cupom_origem": null,
+   "preco_sem_cupom": null,
+   "obs": "postado no Promobit",
+   "ressalvas": [],
+   "id": "promobit-3304783",
+   "publicado": "2026-12-08T12:40:26-0300",
+   "idade_h": 0.3
+  },
+  "tg-promobyteacheips5/7107-0": {
+   "fonte": "Telegram",
+   "loja": "Amazon",
+   "titulo": "PS5 Slim Digital + 2 Games",
+   "preco": 4599.0,
+   "link": "https://t.me/promobyteacheips5/7107",
+   "tipo": "grupo",
+   "origem": "promobyteacheips5",
+   "cupom": "15MARVEL",
+   "cupom_origem": "postado",
+   "preco_sem_cupom": null,
+   "obs": "postado no canal Promobyte Achei PS5",
+   "ressalvas": [
+    "assinante Prime",
+    "parcelado"
+   ],
+   "id": "tg-promobyteacheips5/7107-0",
+   "publicado": "2026-12-08T12:42:27-0300",
+   "canal": "Promobyte Achei PS5",
+   "preco_de": null,
+   "idade_h": 0.3
+  },
+  "tg-promobyteacheips5/7108-0": {
+   "fonte": "Telegram",
+   "loja": "Mercado Livre",
+   "titulo": "PS5 SLIM 1TB COM LEITOR DE DISCO MÍDIA FÍSICA + 2 JOGOS (ASTRO BOT E GRAN TURISMO 7) 💿",
+   "preco": 4844.0,
+   "link": "https://t.me/promobyteacheips5/7108",
+   "tipo": "grupo",
+   "origem": "promobyteacheips5",
+   "cupom": null,
+   "cupom_origem": null,
+   "preco_sem_cupom": null,
+   "obs": "postado no canal Promobyte Achei PS5",
+   "ressalvas": [
+    "cartão Mercado Pago"
+   ],
+   "id": "tg-promobyteacheips5/7108-0",
+   "publicado": "2026-12-08T12:54:58-0300",
+   "canal": "Promobyte Achei PS5",
+   "preco_de": null,
+   "idade_h": 0.1
   }
  },
  "alertados": {
@@ -728,81 +788,81 @@
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 26,
+   "buscas": 27,
    "barradas": 0
   },
   "Amazon": {
-   "falhas": 3,
+   "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 26,
+   "buscas": 27,
    "barradas": 7
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 26,
+   "buscas": 27,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 26,
+   "buscas": 27,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 26,
+   "buscas": 27,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 26,
+   "buscas": 27,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 26,
+   "buscas": 27,
    "barradas": 0
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 26,
+   "buscas": 27,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 26,
+   "buscas": 27,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 26,
+   "buscas": 27,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 26,
+   "buscas": 27,
    "barradas": 0
   }
  },
- "ultima": "2026-12-08T12:30:27-03:00",
+ "ultima": "2026-12-08T13:00:34-03:00",
  "pular": [],
  "resumo_dia": "2026-12-08",
  "encerradas": {
@@ -817,21 +877,21 @@
   {
    "loja": "Amazon",
    "modelo": "digital",
-   "preco": 4599,
-   "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
-   "titulo": "PlayStation®5 Slim Digital 825GB – Pacote ASTRO BOT e Gran Turismo 7"
+   "preco": 4399.0,
+   "link": "https://www.amazon.com.br/dp/B0GWNKJDCZ",
+   "titulo": "Sony PlayStation 5 Edição Digital 825GB 1 Controle"
   },
   {
    "loja": "Amazon",
    "modelo": "leitor",
-   "preco": 4999,
-   "link": "https://www.zoom.com.br/console-de-video-game/playstation-5-slim-1tb-bundle-astro-bot-gran-turismo-7",
+   "preco": 4999.0,
+   "link": "https://www.amazon.com.br/dp/B0F8R9NDXC",
    "titulo": "PlayStation®5 Slim Disk - Pacote ASTRO BOT e Gran Turismo 7"
   },
   {
    "loja": "Americanas",
    "modelo": "digital",
-   "preco": 4369.05,
+   "preco": 4599.0,
    "link": "https://www.americanas.com.br/playstation-5-edicao-digital-825gb-1-controle-branco-sony-8299917/p",
    "titulo": "Console PlayStation 5 Edição Digital 825GB 1 Controle Branco Sony"
   },
