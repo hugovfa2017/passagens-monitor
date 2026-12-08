@@ -1,22 +1,5 @@
 {
  "postadas": {
-  "promobit-3298814": {
-   "fonte": "Promobit",
-   "loja": "Amazon",
-   "titulo": "Marvel's Spider-Man 2 PS5",
-   "preco": 124.0,
-   "link": "https://www.promobit.com.br/oferta/marvels-spider-man-2-ps5-3298814/",
-   "tipo": "postada",
-   "origem": "promobit",
-   "cupom": "GAMES150FF",
-   "cupom_origem": "postado",
-   "preco_sem_cupom": null,
-   "obs": "postado no Promobit",
-   "ressalvas": [],
-   "id": "promobit-3298814",
-   "publicado": "2026-12-06T18:21:03-0300",
-   "idade_h": 18.5
-  },
   "promobit-3298916": {
    "fonte": "Promobit",
    "loja": "Amazon",
@@ -440,7 +423,7 @@
    "ressalvas": [],
    "id": "promobit-3302118",
    "publicado": "2026-12-07T17:19:07-0300",
-   "idade_h": 12.7
+   "idade_h": 13.1
   },
   "promobit-3302141": {
    "fonte": "Promobit",
@@ -525,7 +508,7 @@
    "ressalvas": [],
    "id": "promobit-3302217",
    "publicado": "2026-12-07T17:46:03-0300",
-   "idade_h": 12.2
+   "idade_h": 12.7
   },
   "promobit-3302376": {
    "fonte": "Promobit",
@@ -542,7 +525,7 @@
    "ressalvas": [],
    "id": "promobit-3302376",
    "publicado": "2026-12-07T18:31:53-0300",
-   "idade_h": 11.5
+   "idade_h": 11.9
   },
   "promobit-3302374": {
    "fonte": "Promobit",
@@ -559,7 +542,7 @@
    "ressalvas": [],
    "id": "promobit-3302374",
    "publicado": "2026-12-07T18:30:16-0300",
-   "idade_h": 11.5
+   "idade_h": 11.9
   },
   "promobit-3302375": {
    "fonte": "Promobit",
@@ -576,7 +559,7 @@
    "ressalvas": [],
    "id": "promobit-3302375",
    "publicado": "2026-12-07T18:30:59-0300",
-   "idade_h": 11.5
+   "idade_h": 11.9
   },
   "promobit-3302547": {
    "fonte": "Promobit",
@@ -593,7 +576,7 @@
    "ressalvas": [],
    "id": "promobit-3302547",
    "publicado": "2026-12-07T19:21:39-0300",
-   "idade_h": 10.6
+   "idade_h": 11.1
   },
   "promobit-3302552": {
    "fonte": "Promobit",
@@ -610,7 +593,7 @@
    "ressalvas": [],
    "id": "promobit-3302552",
    "publicado": "2026-12-07T19:22:23-0300",
-   "idade_h": 10.6
+   "idade_h": 11.1
   },
   "promobit-3302522": {
    "fonte": "Promobit",
@@ -627,7 +610,7 @@
    "ressalvas": [],
    "id": "promobit-3302522",
    "publicado": "2026-12-07T19:15:04-0300",
-   "idade_h": 10.8
+   "idade_h": 11.2
   },
   "tg-jogobarato/114035-0": {
    "fonte": "Telegram",
@@ -648,7 +631,7 @@
    "publicado": "2026-12-07T19:17:34-0300",
    "canal": "Jogo Barato",
    "preco_de": null,
-   "idade_h": 10.7
+   "idade_h": 11.1
   },
   "tg-jogobarato/114045-0": {
    "fonte": "Telegram",
@@ -667,7 +650,7 @@
    "publicado": "2026-12-07T20:46:11-0300",
    "canal": "Jogo Barato",
    "preco_de": null,
-   "idade_h": 9.2
+   "idade_h": 9.7
   },
   "promobit-3302896": {
    "fonte": "Promobit",
@@ -684,7 +667,7 @@
    "ressalvas": [],
    "id": "promobit-3302896",
    "publicado": "2026-12-07T21:11:35-0300",
-   "idade_h": 8.8
+   "idade_h": 9.2
   },
   "promobit-3302891": {
    "fonte": "Promobit",
@@ -701,7 +684,7 @@
    "ressalvas": [],
    "id": "promobit-3302891",
    "publicado": "2026-12-07T21:10:53-0300",
-   "idade_h": 8.8
+   "idade_h": 9.2
   },
   "tg-jogobarato/114053-0": {
    "fonte": "Telegram",
@@ -720,7 +703,7 @@
    "publicado": "2026-12-07T21:39:52-0300",
    "canal": "Jogo Barato",
    "preco_de": null,
-   "idade_h": 8.3
+   "idade_h": 8.8
   },
   "promobit-3303282": {
    "fonte": "Promobit",
@@ -737,7 +720,7 @@
    "ressalvas": [],
    "id": "promobit-3303282",
    "publicado": "2026-12-08T00:46:06-0300",
-   "idade_h": 5.2
+   "idade_h": 5.7
   }
  },
  "alertados": {
@@ -785,81 +768,81 @@
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 13,
+   "buscas": 14,
    "barradas": 0
   },
   "Amazon": {
-   "falhas": 1,
+   "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 13,
+   "buscas": 14,
    "barradas": 3
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 13,
+   "buscas": 14,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 13,
+   "buscas": 14,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 13,
+   "buscas": 14,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 13,
+   "buscas": 14,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 13,
+   "buscas": 14,
    "barradas": 0
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 13,
+   "buscas": 14,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 13,
+   "buscas": 14,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 13,
+   "buscas": 14,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 13,
+   "buscas": 14,
    "barradas": 0
   }
  },
- "ultima": "2026-12-08T06:00:29-03:00",
+ "ultima": "2026-12-08T06:25:39-03:00",
  "pular": [],
  "resumo_dia": "2026-12-07",
  "encerradas": {
@@ -874,15 +857,15 @@
   {
    "loja": "Amazon",
    "modelo": "digital",
-   "preco": 4599,
-   "link": "https://www.zoom.com.br/console-de-video-game/console-playstation-5-slim-825gb-sony-ps5-edicao-digital-bundle-4k",
+   "preco": 4599.0,
+   "link": "https://www.amazon.com.br/dp/B0FPGF9J2J",
    "titulo": "PlayStation®5 Slim Digital 825GB – Pacote ASTRO BOT e Gran Turismo 7"
   },
   {
    "loja": "Amazon",
    "modelo": "leitor",
-   "preco": 4999,
-   "link": "https://www.zoom.com.br/console-de-video-game/playstation-5-slim-1tb-bundle-astro-bot-gran-turismo-7",
+   "preco": 4999.0,
+   "link": "https://www.amazon.com.br/dp/B0F8R9NDXC",
    "titulo": "PlayStation®5 Slim Disk - Pacote ASTRO BOT e Gran Turismo 7"
   },
   {
