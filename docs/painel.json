@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-07 22:21",
+  "quando": "2026-12-07 23:22",
   "alerta": null,
   "ordem": [
    "FOR",
@@ -65,7 +65,7 @@
   "fontes": {
    "Google": {
     "buscas": 19,
-    "voos": 417,
+    "voos": 415,
     "conferidos": 12,
     "ofertas": 12,
     "bloqueio": null,
@@ -79,7 +79,7 @@
      "lidas": 12
     },
     "sem_preco": {},
-    "seg": 50
+    "seg": 56
    },
    "Vai de Promo": {
     "buscas": 8,
@@ -87,10 +87,6 @@
    },
    "MaxMilhas": {
     "buscas": 9,
-    "com_voo": 8
-   },
-   "Zupper": {
-    "buscas": 8,
     "com_voo": 8
    },
    "123milhas": {
@@ -102,6 +98,10 @@
     "buscas": 4,
     "com_voo": 0,
     "pulado": true
+   },
+   "Zupper": {
+    "buscas": 8,
+    "com_voo": 6
    }
   },
   "mossoro": {
@@ -169,10 +169,6 @@
   },
   "fora": null,
   "historico": [
-   [
-    "2026-11-23 21:22",
-    369
-   ],
    [
     "2026-11-23 22:27",
     368
@@ -995,7 +991,7 @@
   "d": "2027-02-23",
   "dia": "ter 23/02",
   "ne": "FOR",
-  "pp": 443,
+  "pp": 444,
   "conf": true
  },
  {
@@ -1031,7 +1027,7 @@
   "d": "2027-02-24",
   "dia": "qua 24/02",
   "ne": "FOR",
-  "pp": 444,
+  "pp": 443,
   "conf": true
  },
  {
@@ -1121,7 +1117,7 @@
   "d": "2027-02-27",
   "dia": "sáb 27/02",
   "ne": "NAT",
-  "pp": 970,
+  "pp": 795,
   "conf": false
  },
  {
