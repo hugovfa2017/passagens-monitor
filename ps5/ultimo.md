@@ -1,9 +1,9 @@
-# PS5 — última varredura: 2026-12-08 06:25 (hora de Brasília)
+# PS5 — última varredura: 2026-12-08 07:00 (hora de Brasília)
 
-**Mais barato agora:** PS5 Digital por R$ 4.257 no Mercado Livre · postado há 21h
+**Mais barato agora:** PS5 Digital por R$ 4.257 no Mercado Livre · postado há 22h
 
 - **PS5 com leitor de disco**: R$ 4.742,07 na KaBuM! · à vista no Pix
-- **PS5 Digital**: R$ 4.257 no Mercado Livre · postado há 21h
+- **PS5 Digital**: R$ 4.257 no Mercado Livre · postado há 22h
 - **PS5 Pro**: R$ 7.990 na KaBuM! · à vista no Pix, visto em 2 lugares
 
 ## Alertas
@@ -29,7 +29,7 @@ Telegram: sem mensagem nesta varredura
 ## Fontes
 
 - KaBuM!: ok, 31 itens
-- Amazon: ok, 47 itens · barrada em 3 de 14 buscas hoje
+- Amazon: ok, 47 itens · barrada em 3 de 15 buscas hoje
 - Americanas: ok, 12 itens
 - Fast Shop: ok, 5 itens
 - Webcontinental: ok, 50 itens
@@ -40,6 +40,6 @@ Telegram: sem mensagem nesta varredura
 - Telegram: ok, 23 itens (23 de 23 canais)
 - Leilões: ok, 0 itens (3 de 3 sites)
 
-Descartados: 151 não é console PS5, 7 preço fora da faixa de PS5 com leitor de disco
+Descartados: 150 não é console PS5, 7 preço fora da faixa de PS5 com leitor de disco
 
 Painel: https://hugovfa2017.github.io/passagens-monitor/ps5/
