@@ -1,10 +1,10 @@
-# PS5 — última varredura: 2026-12-08 14:00 (hora de Brasília)
+# PS5 — última varredura: 2026-12-08 14:30 (hora de Brasília)
 
 **Mais barato agora:** PS5 Digital por R$ 4.257 no Mercado Livre · postado há 29h
 
 - **PS5 com leitor de disco**: R$ 4.742,07 na KaBuM! · à vista no Pix
 - **PS5 Digital**: R$ 4.257 no Mercado Livre · postado há 29h
-- **PS5 Pro**: R$ 7.990 na Amazon · à vista
+- **PS5 Pro**: R$ 7.999 na Amazon · à vista
 
 ## Alertas
 
@@ -16,7 +16,6 @@ Telegram: sem mensagem nesta varredura
 
 - KaBuM!: `MORDIDA600` (Cupom KaBuM!: R$ 600 OFF em eletrônicos e componentes) → PS5 Digital de R$ 4.461,03 por ~R$ 3.861,03; `10ZINHO` (10% OFF em informática e eletrônicos com cupom KaBuM!) → PS5 Digital de R$ 4.461,03 por ~R$ 4.014,93; `TONOKABUM` (Cupom KaBuM!: 5% OFF em eletrônicos) → PS5 Digital de R$ 4.461,03 por ~R$ 4.237,98; `PLAY100` (R$ 100 OFF em consoles e acessórios gamer com cupom KaBuM!) → PS5 Digital de R$ 4.461,03 por ~R$ 4.361,03
 - Magazine Luiza: `INFLU150BLACK` (Cupom de desconto Magalu: R$ 150 OFF em todo o site) → PS5 Digital de R$ 4.599 por ~R$ 4.449; `INFLU100` (Cupom de desconto Magazine Luiza: R$100 OFF em todo o site) → PS5 Digital de R$ 4.599 por ~R$ 4.499; `PROMOBIT100` (Cupom de desconto Magazine Luiza: R$ 100 OFF em todo o site) → PS5 Digital de R$ 4.599 por ~R$ 4.499
-- Americanas: `PROMOBIT` (Cupom de desconto Americanas: R$ 250 OFF em todo o site) → PS5 com leitor de disco de R$ 4.849,99 por ~R$ 4.599,99
 - Mercado Livre: `MELIIY` (10% OFF em compras acima de R$119, limite de R$40 Cupom: «MELIIY»)
 
 ## À parte: importado
@@ -26,19 +25,19 @@ Telegram: sem mensagem nesta varredura
 
 ## Fontes
 
-- KaBuM!: ok, 27 itens
-- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 9 de 29 buscas hoje
-- Americanas: ok, 11 itens
+- KaBuM!: ok, 26 itens
+- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 10 de 30 buscas hoje
+- Americanas: ok, 10 itens
 - Fast Shop: ok, 5 itens
-- Webcontinental: ok, 49 itens
+- Webcontinental: ok, 50 itens
 - Bemol: ok, 2 itens
-- Zoom: ok, 19 itens
+- Zoom: ok, 18 itens
 - Promobit: ok, 11 itens
 - Gatry: ok, 0 itens (40 ofertas no feed)
 - Telegram: ok, 26 itens (23 de 23 canais)
 - Leilões: ok, 0 itens (3 de 3 sites)
 
-Descartados: 123 não é console PS5, 4 preço fora da faixa de PS5 com leitor de disco
+Descartados: 125 não é console PS5, 4 preço fora da faixa de PS5 com leitor de disco
 
 Painel: https://hugovfa2017.github.io/passagens-monitor/ps5/
 

@@ -508,7 +508,7 @@
    "ressalvas": [],
    "id": "promobit-3302552",
    "publicado": "2026-12-07T19:22:23-0300",
-   "idade_h": 18.6
+   "idade_h": 19.1
   },
   "promobit-3302522": {
    "fonte": "Promobit",
@@ -542,7 +542,7 @@
    "ressalvas": [],
    "id": "promobit-3302896",
    "publicado": "2026-12-07T21:11:35-0300",
-   "idade_h": 16.8
+   "idade_h": 17.3
   },
   "promobit-3302891": {
    "fonte": "Promobit",
@@ -559,7 +559,7 @@
    "ressalvas": [],
    "id": "promobit-3302891",
    "publicado": "2026-12-07T21:10:53-0300",
-   "idade_h": 16.8
+   "idade_h": 17.3
   },
   "promobit-3303282": {
    "fonte": "Promobit",
@@ -576,7 +576,7 @@
    "ressalvas": [],
    "id": "promobit-3303282",
    "publicado": "2026-12-08T00:46:06-0300",
-   "idade_h": 13.2
+   "idade_h": 13.7
   },
   "tg-jogobarato/114064-0": {
    "fonte": "Telegram",
@@ -595,7 +595,7 @@
    "publicado": "2026-12-08T08:14:51-0300",
    "canal": "Jogo Barato",
    "preco_de": null,
-   "idade_h": 5.8
+   "idade_h": 6.3
   },
   "promobit-3303617": {
    "fonte": "Promobit",
@@ -612,7 +612,7 @@
    "ressalvas": [],
    "id": "promobit-3303617",
    "publicado": "2026-12-08T08:55:16-0300",
-   "idade_h": 5.1
+   "idade_h": 5.6
   },
   "promobit-3303529": {
    "fonte": "Promobit",
@@ -629,7 +629,7 @@
    "ressalvas": [],
    "id": "promobit-3303529",
    "publicado": "2026-12-08T08:32:00-0300",
-   "idade_h": 5.5
+   "idade_h": 6.0
   },
   "promobit-3303520": {
    "fonte": "Promobit",
@@ -646,7 +646,7 @@
    "ressalvas": [],
    "id": "promobit-3303520",
    "publicado": "2026-12-08T08:29:58-0300",
-   "idade_h": 5.5
+   "idade_h": 6.0
   },
   "promobit-3303961": {
    "fonte": "Promobit",
@@ -663,7 +663,7 @@
    "ressalvas": [],
    "id": "promobit-3303961",
    "publicado": "2026-12-08T10:01:08-0300",
-   "idade_h": 4.0
+   "idade_h": 4.5
   },
   "promobit-3304589": {
    "fonte": "Promobit",
@@ -680,7 +680,7 @@
    "ressalvas": [],
    "id": "promobit-3304589",
    "publicado": "2026-12-08T11:59:16-0300",
-   "idade_h": 2.0
+   "idade_h": 2.5
   },
   "promobit-3304783": {
    "fonte": "Promobit",
@@ -697,7 +697,7 @@
    "ressalvas": [],
    "id": "promobit-3304783",
    "publicado": "2026-12-08T12:40:26-0300",
-   "idade_h": 1.3
+   "idade_h": 1.8
   },
   "tg-promobyteacheips5/7107-0": {
    "fonte": "Telegram",
@@ -719,7 +719,7 @@
    "publicado": "2026-12-08T12:42:27-0300",
    "canal": "Promobyte Achei PS5",
    "preco_de": null,
-   "idade_h": 1.3
+   "idade_h": 1.8
   },
   "tg-promobyteacheips5/7108-0": {
    "fonte": "Telegram",
@@ -740,7 +740,24 @@
    "publicado": "2026-12-08T12:54:58-0300",
    "canal": "Promobyte Achei PS5",
    "preco_de": null,
-   "idade_h": 1.1
+   "idade_h": 1.6
+  },
+  "promobit-3305156": {
+   "fonte": "Promobit",
+   "loja": "Amazon",
+   "titulo": "Jogo Captain Tsubasa 2 World Fighters - PS5 - Mídia Física",
+   "preco": 143.94,
+   "link": "https://www.promobit.com.br/oferta/jogo-captain-tsubasa-2-world-fighters-ps5-midia-fisica-3305156/",
+   "tipo": "postada",
+   "origem": "promobit",
+   "cupom": "CASANATAL40",
+   "cupom_origem": "postado",
+   "preco_sem_cupom": null,
+   "obs": "postado no Promobit",
+   "ressalvas": [],
+   "id": "promobit-3305156",
+   "publicado": "2026-12-08T14:20:09-0300",
+   "idade_h": 0.2
   }
  },
  "alertados": {
@@ -788,81 +805,81 @@
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 29,
+   "buscas": 30,
    "barradas": 0
   },
   "Amazon": {
-   "falhas": 2,
+   "falhas": 3,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 29,
-   "barradas": 9
+   "buscas": 30,
+   "barradas": 10
   },
   "Americanas": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 29,
+   "buscas": 30,
    "barradas": 0
   },
   "Fast Shop": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 29,
+   "buscas": 30,
    "barradas": 0
   },
   "Webcontinental": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 29,
+   "buscas": 30,
    "barradas": 0
   },
   "Bemol": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 29,
+   "buscas": 30,
    "barradas": 0
   },
   "Zoom": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 29,
+   "buscas": 30,
    "barradas": 0
   },
   "Promobit": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 29,
+   "buscas": 30,
    "barradas": 0
   },
   "Gatry": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 29,
+   "buscas": 30,
    "barradas": 0
   },
   "Telegram": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 29,
+   "buscas": 30,
    "barradas": 0
   },
   "Leilões": {
    "falhas": 0,
    "ja_funcionou": true,
    "dia": "2026-12-08",
-   "buscas": 29,
+   "buscas": 30,
    "barradas": 0
   }
  },
- "ultima": "2026-12-08T14:00:33-03:00",
+ "ultima": "2026-12-08T14:30:31-03:00",
  "pular": [],
  "resumo_dia": "2026-12-08",
  "encerradas": {
@@ -884,16 +901,9 @@
   {
    "loja": "Amazon",
    "modelo": "leitor",
-   "preco": 4999,
+   "preco": 5099,
    "link": "https://www.zoom.com.br/console-de-video-game/playstation-5-slim-1tb-bundle-astro-bot-gran-turismo-7",
    "titulo": "PlayStation®5 Slim Disk - Pacote ASTRO BOT e Gran Turismo 7"
-  },
-  {
-   "loja": "Americanas",
-   "modelo": "leitor",
-   "preco": 4849.99,
-   "link": "https://www.americanas.com.br/console-playstation-5-1tb-–-astro-bot-e-gran-turismo-7-/p",
-   "titulo": "Console PlayStation 5 Slim Bundle Sony 1TB Branco com ASTRO BOT e Gran Turismo 7"
   },
   {
    "loja": "KaBuM!",
