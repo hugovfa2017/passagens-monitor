@@ -1,10 +1,10 @@
-# PS5 — última varredura: 2026-12-07 20:30 (hora de Brasília)
+# PS5 — última varredura: 2026-12-07 21:00 (hora de Brasília)
 
-**Mais barato agora:** PS5 Digital por R$ 4.257 no Mercado Livre · postado há 11h
+**Mais barato agora:** PS5 Digital por R$ 4.257 no Mercado Livre · postado há 12h
 
 - **PS5 com leitor de disco**: R$ 4.760 na Webcontinental · Lojas Colombo SA · visto em 2 lugares
    não confirmada: R$ 4.646,03 na Magazine Luiza com cupom INFLU300 · o post não diz o modelo, postado há 6h
-- **PS5 Digital**: R$ 4.257 no Mercado Livre · postado há 11h
+- **PS5 Digital**: R$ 4.257 no Mercado Livre · postado há 12h
 - **PS5 Pro**: R$ 7.999 na Amazon · à vista
 
 ## Alertas
@@ -26,16 +26,16 @@ Telegram: sem mensagem nesta varredura
 
 ## Fontes
 
-- KaBuM!: ok, 26 itens · barrada em 1 de 41 buscas hoje
-- Amazon: falhou (Bloqueado: HTTP 503 (barrou o robô)) · barrada em 18 de 41 buscas hoje
+- KaBuM!: ok, 25 itens · barrada em 1 de 42 buscas hoje
+- Amazon: falhou (Bloqueado: a Amazon pediu verificação (página sem resultados)) · barrada em 19 de 42 buscas hoje
 - Americanas: ok, 11 itens
 - Fast Shop: ok, 5 itens
 - Webcontinental: ok, 50 itens
 - Bemol: ok, 3 itens
-- Zoom: ok, 18 itens · barrada em 1 de 41 buscas hoje
+- Zoom: ok, 18 itens · barrada em 1 de 42 buscas hoje
 - Promobit: ok, 11 itens
 - Gatry: ok, 0 itens (40 ofertas no feed)
-- Telegram: ok, 26 itens (23 de 23 canais)
+- Telegram: ok, 27 itens (23 de 23 canais)
 - Leilões: ok, 0 itens (3 de 3 sites)
 
 Descartados: 151 não é console PS5, 4 preço fora da faixa de PS5 com leitor de disco
