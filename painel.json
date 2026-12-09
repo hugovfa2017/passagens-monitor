@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-09 06:22",
+  "quando": "2026-12-09 07:19",
   "alerta": null,
   "ordem": [
    "FOR",
@@ -67,19 +67,9 @@
     "buscas": 19,
     "voos": 0,
     "conferidos": 0,
-    "ofertas": 2,
-    "bloqueio": null,
-    "listas": {
-     "vazias": 19,
-     "repetidas": 19,
-     "exemplo": "dos | Pesquisa de voo | Só ida | 1 | Econômica | Fortaleza FOR · Mossoró MVF · Juazeiro do Norte JDO · Natal NAT | São Paulo GRU CGH · Campinas VCP | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca |  @ /travel/flights/search"
-    },
-    "diretos": {
-     "telas": 2,
-     "lidas": 2
-    },
-    "sem_preco": {},
-    "seg": 187
+    "ofertas": 0,
+    "bloqueio": " |  | Sobre esta página |  | Nossos sistemas detectaram tráfego incomum na sua rede de computadores. Esta página verifica se é realmente você, e não um robô, que está enviando as solicitações. Por que isso ac",
+    "seg": 3
    },
    "Vai de Promo": {
     "buscas": 2,
@@ -87,7 +77,7 @@
    },
    "MaxMilhas": {
     "buscas": 3,
-    "com_voo": 2
+    "com_voo": 3
    },
    "Zupper": {
     "buscas": 2,
@@ -104,7 +94,7 @@
   },
   "mossoro": {
    "buscas": 1,
-   "voos": 0
+   "voos": 4
   },
   "taxa_mala": {
    "Gol": 163,
@@ -158,10 +148,9 @@
   "comprado": null,
   "lugares": [],
   "momento": {
-   "sinal": "acompanhar",
+   "sinal": "esperar",
    "motivos": [
     "R$65 acima da média de 7 dias (R$378)",
-    "para o Google, preço baixo (a rota costuma ficar entre R$680 e R$2.650)",
     "R$93 acima do alvo (R$350)"
    ]
   },
@@ -640,6 +629,15 @@
     443
    ]
   ]
+ },
+ {
+  "tipo": "celula",
+  "serie": "h.depois",
+  "d": "2027-02-18",
+  "dia": "qui 18/02",
+  "ne": "MVF",
+  "pp": 906,
+  "conf": true
  },
  {
   "tipo": "celula",
