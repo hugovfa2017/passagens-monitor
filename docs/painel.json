@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-10 16:22",
+  "quando": "2026-12-10 17:21",
   "alerta": null,
   "ordem": [
    "FOR",
@@ -65,7 +65,7 @@
   "fontes": {
    "Google": {
     "buscas": 19,
-    "voos": 408,
+    "voos": 401,
     "conferidos": 11,
     "ofertas": 12,
     "bloqueio": null,
@@ -79,11 +79,11 @@
      "lidas": 12
     },
     "sem_preco": {},
-    "seg": 48
+    "seg": 47
    },
    "MaxMilhas": {
     "buscas": 9,
-    "com_voo": 8
+    "com_voo": 9
    },
    "Vai de Promo": {
     "buscas": 8,
@@ -106,11 +106,11 @@
   },
   "mossoro": {
    "buscas": 1,
-   "voos": 0
+   "voos": 2
   },
   "taxa_mala": {
-   "Gol": 146,
-   "LATAM": 131
+   "Gol": 163,
+   "LATAM": 144
   },
   "grupos": [
    {
@@ -139,32 +139,32 @@
    "saida": "02:20",
    "chegada": "06:05",
    "tipo": "direto",
-   "pp": 475,
-   "vend": "Vai de Promo",
-   "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/FORGRU270223/1/0/0/Y/",
+   "pp": 467,
+   "vend": "MaxMilhas",
+   "link": "https://www.maxmilhas.com.br/busca-passagens-aereas/OW/FOR/GRU/2027-02-23/1/0/0/EC",
    "dia": "ter 23/02"
   },
   "mais_barata": {
-   "d": "2027-02-10",
+   "d": "2027-02-18",
    "orig": "JDO",
    "dest": "GRU",
-   "cia": "Gol",
-   "saida": "04:50",
-   "chegada": "08:05",
+   "cia": "LATAM",
+   "saida": "18:30",
+   "chegada": "21:35",
    "tipo": "direto",
-   "pp": 386,
-   "vend": "MaxMilhas",
-   "link": "https://www.maxmilhas.com.br/busca-passagens-aereas/OW/JDO/GRU/2027-02-10/1/0/0/EC",
-   "dia": "qua 10/02"
+   "pp": 389,
+   "vend": "Vai de Promo",
+   "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/JDOGRU270218/1/0/0/Y/",
+   "dia": "qui 18/02"
   },
   "comprado": null,
   "lugares": [],
   "momento": {
    "sinal": "acompanhar",
    "motivos": [
-    "R$84 acima da média de 7 dias (R$391)",
+    "R$75 acima da média de 7 dias (R$392)",
     "para o Google, preço baixo (a rota costuma ficar entre R$600 e R$2.850)",
-    "R$125 acima do alvo (R$350)"
+    "R$117 acima do alvo (R$350)"
    ]
   },
   "fora": null,
@@ -652,6 +652,10 @@
    [
     "2026-12-10 16:22",
     475
+   ],
+   [
+    "2026-12-10 17:21",
+    467
    ]
   ]
  },
@@ -661,7 +665,7 @@
   "d": "2027-02-10",
   "dia": "qua 10/02",
   "ne": "JDO",
-  "pp": 386,
+  "pp": 390,
   "conf": true
  },
  {
@@ -670,7 +674,7 @@
   "d": "2027-02-10",
   "dia": "qua 10/02",
   "ne": "FOR",
-  "pp": 801,
+  "pp": 861,
   "conf": false
  },
  {
@@ -697,7 +701,7 @@
   "d": "2027-02-11",
   "dia": "qui 11/02",
   "ne": "FOR",
-  "pp": 786,
+  "pp": 833,
   "conf": false
  },
  {
@@ -715,7 +719,7 @@
   "d": "2027-02-12",
   "dia": "sex 12/02",
   "ne": "FOR",
-  "pp": 462,
+  "pp": 467,
   "conf": true
  },
  {
@@ -789,6 +793,15 @@
   "ne": "NAT",
   "pp": 1068,
   "conf": false
+ },
+ {
+  "tipo": "celula",
+  "serie": "h.depois",
+  "d": "2027-02-14",
+  "dia": "dom 14/02",
+  "ne": "MVF",
+  "pp": 1093,
+  "conf": true
  },
  {
   "tipo": "celula",
@@ -877,7 +890,7 @@
   "d": "2027-02-18",
   "dia": "qui 18/02",
   "ne": "JDO",
-  "pp": 386,
+  "pp": 389,
   "conf": true
  },
  {
@@ -1012,7 +1025,7 @@
   "d": "2027-02-23",
   "dia": "ter 23/02",
   "ne": "FOR",
-  "pp": 475,
+  "pp": 467,
   "conf": true
  },
  {
@@ -1039,7 +1052,7 @@
   "d": "2027-02-24",
   "dia": "qua 24/02",
   "ne": "FOR",
-  "pp": 462,
+  "pp": 467,
   "conf": true
  },
  {
@@ -1075,7 +1088,7 @@
   "d": "2027-02-25",
   "dia": "qui 25/02",
   "ne": "FOR",
-  "pp": 475,
+  "pp": 467,
   "conf": true
  },
  {
@@ -1129,7 +1142,7 @@
   "d": "2027-02-27",
   "dia": "sáb 27/02",
   "ne": "FOR",
-  "pp": 462,
+  "pp": 467,
   "conf": true
  },
  {
