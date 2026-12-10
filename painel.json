@@ -2,8 +2,8 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-09 21:22",
-  "alerta": "🔥 Hora de comprar: H, volta R$342 (alvo R$350)\nCom 7+ dias de antecedência, dá para desistir em até 24 h sem custo (ANAC). Prefira emissão imediata.",
+  "quando": "2026-12-09 22:22",
+  "alerta": null,
   "ordem": [
    "FOR",
    "MVF",
@@ -65,7 +65,7 @@
   "fontes": {
    "Google": {
     "buscas": 19,
-    "voos": 389,
+    "voos": 385,
     "conferidos": 11,
     "ofertas": 11,
     "bloqueio": null,
@@ -75,18 +75,18 @@
      "exemplo": "dos | Pesquisa de voo | Só ida | 1 | Econômica | Fortaleza FOR · Mossoró MVF · Juazeiro do Norte JDO · Natal NAT | São Paulo GRU CGH · Campinas VCP | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca |  @ /travel/flights/search"
     },
     "diretos": {
-     "telas": 11,
-     "lidas": 11
+     "telas": 10,
+     "lidas": 10
     },
     "sem_preco": {},
-    "seg": 94
-   },
-   "Vai de Promo": {
-    "buscas": 8,
-    "com_voo": 8
+    "seg": 92
    },
    "MaxMilhas": {
     "buscas": 9,
+    "com_voo": 9
+   },
+   "Vai de Promo": {
+    "buscas": 8,
     "com_voo": 8
    },
    "Zupper": {
@@ -106,11 +106,11 @@
   },
   "mossoro": {
    "buscas": 1,
-   "voos": 0
+   "voos": 2
   },
   "taxa_mala": {
-   "Gol": 146,
-   "LATAM": 92
+   "Gol": 158,
+   "LATAM": 75
   },
   "grupos": [
    {
@@ -132,33 +132,31 @@
   "alvo": 350,
   "igual_a": null,
   "recomendada": {
-   "d": "2027-02-25",
+   "d": "2027-02-10",
    "orig": "JDO",
    "dest": "GRU",
-   "cia": "LATAM",
-   "saida": "03:20",
-   "chegada": "06:25",
+   "cia": "Gol",
+   "saida": "04:50",
+   "chegada": "08:05",
    "tipo": "direto",
-   "pp": 342,
+   "pp": 360,
    "vend": "MaxMilhas",
-   "link": "https://www.maxmilhas.com.br/busca-passagens-aereas/OW/JDO/GRU/2027-02-25/1/0/0/EC",
-   "dia": "qui 25/02"
+   "link": "https://www.maxmilhas.com.br/busca-passagens-aereas/OW/JDO/GRU/2027-02-10/1/0/0/EC",
+   "dia": "qua 10/02"
   },
   "mais_barata": null,
   "comprado": null,
   "lugares": [],
   "momento": {
-   "sinal": "bom",
+   "sinal": "acompanhar",
    "motivos": [
-    "abaixo do alvo de R$350"
+    "R$38 acima do menor de 7 dias (R$322)",
+    "para o Google, preço baixo (a rota costuma ficar entre R$830 e R$3.050)",
+    "R$10 acima do alvo (R$350)"
    ]
   },
   "fora": null,
   "historico": [
-   [
-    "2026-11-25 15:23",
-    369
-   ],
    [
     "2026-11-25 21:24",
     362
@@ -622,6 +620,10 @@
    [
     "2026-12-09 16:23",
     342
+   ],
+   [
+    "2026-12-09 22:22",
+    360
    ]
   ]
  },
@@ -686,15 +688,6 @@
   "dia": "sex 12/02",
   "ne": "FOR",
   "pp": 490,
-  "conf": false
- },
- {
-  "tipo": "celula",
-  "serie": "h.depois",
-  "d": "2027-02-12",
-  "dia": "sex 12/02",
-  "ne": "NAT",
-  "pp": 685,
   "conf": true
  },
  {
@@ -704,6 +697,15 @@
   "dia": "sex 12/02",
   "ne": "JDO",
   "pp": 720,
+  "conf": false
+ },
+ {
+  "tipo": "celula",
+  "serie": "h.depois",
+  "d": "2027-02-12",
+  "dia": "sex 12/02",
+  "ne": "NAT",
+  "pp": 943,
   "conf": false
  },
  {
@@ -759,6 +761,15 @@
   "ne": "NAT",
   "pp": 1068,
   "conf": false
+ },
+ {
+  "tipo": "celula",
+  "serie": "h.depois",
+  "d": "2027-02-14",
+  "dia": "dom 14/02",
+  "ne": "MVF",
+  "pp": 1122,
+  "conf": true
  },
  {
   "tipo": "celula",
@@ -839,7 +850,7 @@
   "dia": "qua 17/02",
   "ne": "NAT",
   "pp": 795,
-  "conf": false
+  "conf": true
  },
  {
   "tipo": "celula",
@@ -875,7 +886,7 @@
   "dia": "sex 19/02",
   "ne": "JDO",
   "pp": 426,
-  "conf": true
+  "conf": false
  },
  {
   "tipo": "celula",
@@ -954,8 +965,8 @@
   "serie": "h.depois",
   "d": "2027-02-22",
   "dia": "seg 22/02",
-  "ne": "FOR",
-  "pp": 540,
+  "ne": "JDO",
+  "pp": 388,
   "conf": true
  },
  {
@@ -963,8 +974,8 @@
   "serie": "h.depois",
   "d": "2027-02-22",
   "dia": "seg 22/02",
-  "ne": "JDO",
-  "pp": 674,
+  "ne": "FOR",
+  "pp": 540,
   "conf": false
  },
  {
@@ -1036,7 +1047,7 @@
   "d": "2027-02-25",
   "dia": "qui 25/02",
   "ne": "JDO",
-  "pp": 342,
+  "pp": 380,
   "conf": true
  },
  {
@@ -1090,7 +1101,7 @@
   "d": "2027-02-27",
   "dia": "sáb 27/02",
   "ne": "JDO",
-  "pp": 380,
+  "pp": 388,
   "conf": true
  },
  {
