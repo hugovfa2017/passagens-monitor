@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-10 08:21",
+  "quando": "2026-12-10 09:22",
   "alerta": null,
   "ordem": [
    "FOR",
@@ -65,31 +65,35 @@
   "fontes": {
    "Google": {
     "buscas": 19,
-    "voos": 418,
+    "voos": 381,
     "conferidos": 11,
     "ofertas": 11,
     "bloqueio": null,
     "listas": {
-     "vazias": 0,
-     "repetidas": 0,
-     "exemplo": null
+     "vazias": 1,
+     "repetidas": 4,
+     "exemplo": "dos | Pesquisa de voo | Só ida | 1 | Econômica | Fortaleza FOR · Mossoró MVF · Juazeiro do Norte JDO · Natal NAT | São Paulo GRU CGH · Campinas VCP | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca |  @ /travel/flights/search"
     },
     "diretos": {
      "telas": 11,
      "lidas": 11
     },
     "sem_preco": {},
-    "seg": 44
+    "seg": 93
+   },
+   "MaxMilhas": {
+    "buscas": 9,
+    "com_voo": 9
    },
    "Vai de Promo": {
     "buscas": 8,
     "com_voo": 8
    },
-   "MaxMilhas": {
-    "buscas": 9,
+   "Zupper": {
+    "buscas": 8,
     "com_voo": 8
    },
-   "Zupper": {
+   "Viaza": {
     "buscas": 8,
     "com_voo": 8
    },
@@ -97,16 +101,11 @@
     "buscas": 4,
     "com_voo": 0,
     "pulado": true
-   },
-   "Viaza": {
-    "buscas": 4,
-    "com_voo": 0,
-    "pulado": true
    }
   },
   "mossoro": {
    "buscas": 1,
-   "voos": 0
+   "voos": 2
   },
   "taxa_mala": {
    "Gol": 146,
@@ -139,9 +138,9 @@
    "saida": "02:10",
    "chegada": "05:30",
    "tipo": "direto",
-   "pp": 443,
-   "vend": "MaxMilhas",
-   "link": "https://www.maxmilhas.com.br/busca-passagens-aereas/OW/FOR/GRU/2027-02-24/1/0/0/EC",
+   "pp": 452,
+   "vend": "Vai de Promo",
+   "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/FORGRU270224/1/0/0/Y/",
    "dia": "qua 24/02"
   },
   "mais_barata": {
@@ -162,9 +161,9 @@
   "momento": {
    "sinal": "acompanhar",
    "motivos": [
-    "R$57 acima da média de 7 dias (R$386)",
+    "R$65 acima da média de 7 dias (R$387)",
     "para o Google, preço baixo (a rota costuma ficar entre R$680 e R$2.650)",
-    "R$93 acima do alvo (R$350)"
+    "R$102 acima do alvo (R$350)"
    ]
   },
   "fora": null,
@@ -644,6 +643,10 @@
    [
     "2026-12-10 08:21",
     443
+   ],
+   [
+    "2026-12-10 09:22",
+    452
    ]
   ]
  },
@@ -707,7 +710,7 @@
   "d": "2027-02-12",
   "dia": "sex 12/02",
   "ne": "FOR",
-  "pp": 478,
+  "pp": 476,
   "conf": true
  },
  {
@@ -860,7 +863,7 @@
   "d": "2027-02-17",
   "dia": "qua 17/02",
   "ne": "NAT",
-  "pp": 795,
+  "pp": 778,
   "conf": true
  },
  {
@@ -1001,33 +1004,6 @@
  {
   "tipo": "celula",
   "serie": "h.depois",
-  "d": "2027-02-23",
-  "dia": "ter 23/02",
-  "ne": "FOR",
-  "pp": 610,
-  "conf": false
- },
- {
-  "tipo": "celula",
-  "serie": "h.depois",
-  "d": "2027-02-23",
-  "dia": "ter 23/02",
-  "ne": "JDO",
-  "pp": 679,
-  "conf": false
- },
- {
-  "tipo": "celula",
-  "serie": "h.depois",
-  "d": "2027-02-23",
-  "dia": "ter 23/02",
-  "ne": "NAT",
-  "pp": 795,
-  "conf": false
- },
- {
-  "tipo": "celula",
-  "serie": "h.depois",
   "d": "2027-02-24",
   "dia": "qua 24/02",
   "ne": "JDO",
@@ -1040,7 +1016,7 @@
   "d": "2027-02-24",
   "dia": "qua 24/02",
   "ne": "FOR",
-  "pp": 443,
+  "pp": 452,
   "conf": true
  },
  {
@@ -1067,7 +1043,7 @@
   "d": "2027-02-25",
   "dia": "qui 25/02",
   "ne": "FOR",
-  "pp": 478,
+  "pp": 476,
   "conf": true
  },
  {
@@ -1078,6 +1054,15 @@
   "ne": "NAT",
   "pp": 964,
   "conf": false
+ },
+ {
+  "tipo": "celula",
+  "serie": "h.depois",
+  "d": "2027-02-25",
+  "dia": "qui 25/02",
+  "ne": "MVF",
+  "pp": 906,
+  "conf": true
  },
  {
   "tipo": "celula",
@@ -1094,7 +1079,7 @@
   "d": "2027-02-26",
   "dia": "sex 26/02",
   "ne": "FOR",
-  "pp": 512,
+  "pp": 639,
   "conf": false
  },
  {
