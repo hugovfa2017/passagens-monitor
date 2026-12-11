@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-11 06:19",
+  "quando": "2026-12-11 07:19",
   "alerta": null,
   "ordem": [
    "FOR",
@@ -71,13 +71,13 @@
     "bloqueio": " |  | Sobre esta página |  | Nossos sistemas detectaram tráfego incomum na sua rede de computadores. Esta página verifica se é realmente você, e não um robô, que está enviando as solicitações. Por que isso ac",
     "seg": 3
    },
-   "MaxMilhas": {
-    "buscas": 3,
-    "com_voo": 2
-   },
    "Vai de Promo": {
     "buscas": 2,
     "com_voo": 2
+   },
+   "MaxMilhas": {
+    "buscas": 3,
+    "com_voo": 3
    },
    "Zupper": {
     "buscas": 2,
@@ -94,7 +94,7 @@
   },
   "mossoro": {
    "buscas": 1,
-   "voos": 0
+   "voos": 5
   },
   "taxa_mala": {
    "Gol": 163,
@@ -150,16 +150,12 @@
   "momento": {
    "sinal": "esperar",
    "motivos": [
-    "R$63 acima da média de 7 dias (R$398)",
+    "R$62 acima da média de 7 dias (R$399)",
     "R$111 acima do alvo (R$350)"
    ]
   },
   "fora": null,
   "historico": [
-   [
-    "2026-11-27 00:27",
-    316
-   ],
    [
     "2026-11-27 06:22",
     365
@@ -662,6 +658,15 @@
   "dia": "ter 23/02",
   "ne": "FOR",
   "pp": 461,
+  "conf": true
+ },
+ {
+  "tipo": "celula",
+  "serie": "h.depois",
+  "d": "2027-02-28",
+  "dia": "dom 28/02",
+  "ne": "MVF",
+  "pp": 666,
   "conf": true
  }
 ]
