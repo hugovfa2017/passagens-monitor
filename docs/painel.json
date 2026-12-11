@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-10 22:22",
+  "quando": "2026-12-10 23:22",
   "alerta": null,
   "ordem": [
    "FOR",
@@ -65,13 +65,13 @@
   "fontes": {
    "Google": {
     "buscas": 19,
-    "voos": 388,
+    "voos": 414,
     "conferidos": 11,
     "ofertas": 11,
     "bloqueio": null,
     "listas": {
      "vazias": 0,
-     "repetidas": 3,
+     "repetidas": 1,
      "exemplo": "dos | Pesquisa de voo | Só ida | 1 | Econômica | Fortaleza FOR · Mossoró MVF · Juazeiro do Norte JDO · Natal NAT | São Paulo GRU CGH · Campinas VCP | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca |  @ /travel/flights/search"
     },
     "diretos": {
@@ -79,7 +79,7 @@
      "lidas": 11
     },
     "sem_preco": {},
-    "seg": 69
+    "seg": 48
    },
    "Vai de Promo": {
     "buscas": 8,
@@ -89,16 +89,16 @@
     "buscas": 9,
     "com_voo": 8
    },
-   "Zupper": {
+   "Viaza": {
     "buscas": 8,
-    "com_voo": 8
+    "com_voo": 5
    },
    "123milhas": {
     "buscas": 4,
     "com_voo": 0,
     "pulado": true
    },
-   "Viaza": {
+   "Zupper": {
     "buscas": 4,
     "com_voo": 0,
     "pulado": true
@@ -108,10 +108,7 @@
    "buscas": 1,
    "voos": 0
   },
-  "taxa_mala": {
-   "Gol": 136,
-   "LATAM": 127
-  },
+  "taxa_mala": {},
   "grupos": [
    {
     "id": "h",
