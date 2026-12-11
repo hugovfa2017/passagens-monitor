@@ -1,8 +1,8 @@
-# Passagens: última busca em 2026-12-11 16:21
+# Passagens: última busca em 2026-12-11 17:21
 
-✈️ Passagens · sex 11/12, 16:21
+✈️ Passagens · sex 11/12, 17:21
 Preço por pessoa, sem mala, conferido nesta busca.
-↘️ H, volta −R$1
+😌 Sem mudança desde a última busca.
 
 🧍 H
 Volta · 10 a 28/02
@@ -14,10 +14,10 @@ Volta · 10 a 28/02
 ⭐ R$388 · dom 28/02 · 03h20 Juazeiro → 06h25 Guarulhos · LATAM 3889, direto · clique aqui (LATAM)
 • R$393 · qui 25/02 · 04h50 Juazeiro → 08h05 Guarulhos · Gol 1581, direto · clique aqui (MaxMilhas)
 • R$426 · qua 10/02 · 03h20 Juazeiro → 06h25 Guarulhos · LATAM 3889, direto · clique aqui (LATAM)
-📅 Outras datas conferidas: qua 24/02 R$460 (Fortaleza) · qui 18/02 R$464 (Fortaleza) · ter 16/02 R$479 (Fortaleza) · qua 17/02 R$479 (Fortaleza)
-Outras datas, preço ainda não conferido: dom 21/02 R$426 · sex 12/02 R$571
+📅 Outras datas conferidas: qua 24/02 R$454 (Fortaleza) · qua 17/02 R$464 (Fortaleza) · ter 16/02 R$479 (Fortaleza) · qui 18/02 R$479 (Fortaleza)
+Outras datas, preço ainda não conferido: dom 21/02 R$426 · dom 14/02 R$571
 
-⭐ = melhor opção pela ordem Fortaleza, Mossoró, Juazeiro, Natal · 🧳 mala de 23 kg: +R$144 a R$152 por trecho · 123milhas, Viaza não responderam
+⭐ = melhor opção pela ordem Fortaleza, Mossoró, Juazeiro, Natal · Mossoró: nenhum voo à venda · 🧳 mala de 23 kg: +R$146 a R$152 por trecho · 123milhas, Viaza não responderam
 
 Telegram: TELEGRAM_ENVIADO
 
