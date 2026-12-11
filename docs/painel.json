@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-11 02:21",
+  "quando": "2026-12-11 03:21",
   "alerta": null,
   "ordem": [
    "FOR",
@@ -65,28 +65,28 @@
   "fontes": {
    "Google": {
     "buscas": 19,
-    "voos": 414,
+    "voos": 429,
     "conferidos": 11,
     "ofertas": 11,
     "bloqueio": null,
     "listas": {
      "vazias": 0,
-     "repetidas": 1,
-     "exemplo": "dos | Pesquisa de voo | Só ida | 1 | Econômica | Fortaleza FOR · Mossoró MVF · Juazeiro do Norte JDO · Natal NAT | São Paulo GRU CGH · Campinas VCP | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca |  @ /travel/flights/search"
+     "repetidas": 0,
+     "exemplo": null
     },
     "diretos": {
      "telas": 11,
      "lidas": 11
     },
     "sem_preco": {},
-    "seg": 62
-   },
-   "Vai de Promo": {
-    "buscas": 8,
-    "com_voo": 8
+    "seg": 42
    },
    "MaxMilhas": {
     "buscas": 9,
+    "com_voo": 8
+   },
+   "Vai de Promo": {
+    "buscas": 8,
     "com_voo": 8
    },
    "Zupper": {
@@ -162,7 +162,7 @@
   "momento": {
    "sinal": "acompanhar",
    "motivos": [
-    "R$65 acima da média de 7 dias (R$396)",
+    "R$64 acima da média de 7 dias (R$397)",
     "para o Google, preço baixo (a rota costuma ficar entre R$600 e R$2.850)",
     "R$111 acima do alvo (R$350)"
    ]
@@ -1160,7 +1160,7 @@
   "d": "2027-02-28",
   "dia": "dom 28/02",
   "ne": "FOR",
-  "pp": 725,
+  "pp": 721,
   "conf": false
  },
  {
