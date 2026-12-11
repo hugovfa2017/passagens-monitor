@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-11 03:21",
+  "quando": "2026-12-11 04:21",
   "alerta": null,
   "ordem": [
    "FOR",
@@ -81,13 +81,13 @@
     "sem_preco": {},
     "seg": 42
    },
-   "MaxMilhas": {
-    "buscas": 9,
-    "com_voo": 8
-   },
    "Vai de Promo": {
     "buscas": 8,
-    "com_voo": 8
+    "com_voo": 7
+   },
+   "MaxMilhas": {
+    "buscas": 9,
+    "com_voo": 9
    },
    "Zupper": {
     "buscas": 8,
@@ -106,7 +106,7 @@
   },
   "mossoro": {
    "buscas": 1,
-   "voos": 0
+   "voos": 3
   },
   "taxa_mala": {
    "Gol": 152,
@@ -953,7 +953,7 @@
   "d": "2027-02-20",
   "dia": "sáb 20/02",
   "ne": "NAT",
-  "pp": 795,
+  "pp": 1139,
   "conf": false
  },
  {
@@ -1090,6 +1090,15 @@
   "ne": "NAT",
   "pp": 976,
   "conf": false
+ },
+ {
+  "tipo": "celula",
+  "serie": "h.depois",
+  "d": "2027-02-25",
+  "dia": "qui 25/02",
+  "ne": "MVF",
+  "pp": 1431,
+  "conf": true
  },
  {
   "tipo": "celula",

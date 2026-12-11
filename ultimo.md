@@ -1,6 +1,6 @@
-# Passagens: última busca em 2026-12-11 03:21
+# Passagens: última busca em 2026-12-11 04:21
 
-✈️ Passagens · sex 11/12, 03:21
+✈️ Passagens · sex 11/12, 04:21
 Preço por pessoa, sem mala, conferido nesta busca.
 😌 Sem mudança desde a última busca.
 
@@ -26,7 +26,7 @@ Volta · 10 a 28/02
 📅 Outras datas conferidas: qua 24/02 R$452 (Fortaleza) · sáb 13/02 R$610 (Fortaleza) · sex 12/02 R$620 (Natal)
 Outras datas, preço ainda não conferido: seg 15/02 R$610 · qua 17/02 R$610
 
-⭐ = melhor opção pela ordem Fortaleza, Mossoró, Juazeiro, Natal · Mossoró: nenhum voo à venda · 🧳 mala de 23 kg: +R$106 a R$152 por trecho · 123milhas, Viaza não responderam
+⭐ = melhor opção pela ordem Fortaleza, Mossoró, Juazeiro, Natal · 🧳 mala de 23 kg: +R$106 a R$152 por trecho · 123milhas, Viaza não responderam
 
 Telegram: TELEGRAM_ENVIADO
 
