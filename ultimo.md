@@ -1,6 +1,6 @@
-# Passagens: última busca em 2026-12-11 01:21
+# Passagens: última busca em 2026-12-11 02:21
 
-✈️ Passagens · sex 11/12, 01:21
+✈️ Passagens · sex 11/12, 02:21
 Preço por pessoa, sem mala, conferido nesta busca.
 😌 Sem mudança desde a última busca.
 
@@ -16,10 +16,10 @@ Volta · 10 a 28/02
 • R$382 · qui 18/02 · 18h30 Juazeiro → 21h35 Guarulhos · LATAM 4687, direto · clique aqui (Zupper)
 • R$382 · dom 21/02 · 18h30 Juazeiro → 21h35 Guarulhos · LATAM 4687, direto · clique aqui (Zupper)
 • R$382 · qui 25/02 · 03h20 Juazeiro → 06h25 Guarulhos · LATAM 3889, direto · clique aqui (Zupper)
-• R$390 · qua 10/02 · 04h50 Juazeiro → 08h05 Guarulhos · Gol 1581, direto · clique aqui (MaxMilhas)
-• R$390 · qui 18/02 · 18h55 Juazeiro → 22h10 Guarulhos · Gol 1579, direto · clique aqui (MaxMilhas)
 • R$390 · dom 21/02 · 19h05 Juazeiro → 22h20 Guarulhos · Gol 1579, direto · clique aqui (MaxMilhas)
 • R$390 · qui 25/02 · 04h50 Juazeiro → 08h05 Guarulhos · Gol 1581, direto · clique aqui (MaxMilhas)
+• R$401 · qua 10/02 · 04h50 Juazeiro → 08h05 Guarulhos · Gol 1581, direto · clique aqui (Vai de Promo)
+• R$401 · qui 18/02 · 18h55 Juazeiro → 22h10 Guarulhos · Gol 1579, direto · clique aqui (Vai de Promo)
 • R$426 · sex 26/02 · 03h20 Juazeiro → 06h25 Guarulhos · LATAM 3889, direto · clique aqui (LATAM)
 • R$426 · dom 28/02 · 03h20 Juazeiro → 06h25 Guarulhos · LATAM 3889, direto · clique aqui (LATAM)
 • R$441 · sáb 27/02 · 03h20 Juazeiro → 06h25 Guarulhos · LATAM 3889, direto · clique aqui (LATAM)
