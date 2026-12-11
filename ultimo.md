@@ -1,30 +1,22 @@
-# Passagens: última busca em 2026-12-10 23:22
+# Passagens: última busca em 2026-12-11 00:19
 
-✈️ Passagens · qui 10/12, 23:22
+✈️ Passagens · sex 11/12, 00:19
 Preço por pessoa, sem mala, conferido nesta busca.
-😌 Sem mudança desde a última busca.
+📈 H, volta +R$25
 
 🧍 H
 Volta · 10 a 28/02
-⭐ R$436 · ter 23/02 · Gol 1559, direto
+⭐ R$461 · ter 23/02 · Gol 1559, direto
 └ 02h20 Fortaleza → 06h05 Guarulhos · MaxMilhas
 💸 Mais barata: R$389 · qui 18/02 · LATAM 4687, direto
 └ 18h30 Juazeiro → 21h35 Guarulhos · Vai de Promo
-🟡 Acompanhar: R$41 acima da média de 7 dias (R$395) · para o Google, preço baixo (a rota costuma ficar entre R$600 e R$2.850) · R$86 acima do alvo (R$350)
-🔗 Todas até R$450 nesta busca (9), da mais barata:
+⏳ Esperar: R$66 acima da média de 7 dias (R$395) · R$111 acima do alvo (R$350)
+🔗 Todas até R$450 nesta busca (2), da mais barata:
 • R$389 · qui 18/02 · 18h30 Juazeiro → 21h35 Guarulhos · LATAM 4687, direto · clique aqui (Vai de Promo)
-• R$390 · qua 10/02 · 04h50 Juazeiro → 08h05 Guarulhos · Gol 1581, direto · clique aqui (MaxMilhas)
 • R$390 · qui 18/02 · 18h55 Juazeiro → 22h10 Guarulhos · Gol 1579, direto · clique aqui (MaxMilhas)
-• R$418 · qua 10/02 · 03h20 Juazeiro → 06h25 Guarulhos · LATAM 3889, direto · clique aqui (Vai de Promo)
-• R$426 · dom 21/02 · 18h30 Juazeiro → 21h35 Guarulhos · LATAM 4687, direto · clique aqui (LATAM)
-• R$426 · sex 26/02 · 04h50 Juazeiro → 08h05 Guarulhos · Gol 1581, direto · clique aqui (Gol)
-• R$426 · dom 28/02 · 03h20 Juazeiro → 06h25 Guarulhos · LATAM 3889, direto · clique aqui (LATAM)
-⭐ R$436 · ter 23/02 · 02h20 Fortaleza → 06h05 Guarulhos · Gol 1559, direto · clique aqui (MaxMilhas)
-• R$436 · qui 25/02 · 02h20 Fortaleza → 06h05 Guarulhos · Gol 1559, direto · clique aqui (MaxMilhas)
-📅 Outras datas conferidas: sex 12/02 R$455 (Fortaleza) · qua 24/02 R$455 (Fortaleza) · sáb 27/02 R$455 (Fortaleza) · sáb 13/02 R$610 (Fortaleza)
-Outras datas, preço ainda não conferido: seg 15/02 R$610 · qua 17/02 R$610
+📅 Outras datas conferidas: dom 21/02 R$2.482 (Mossoró)
 
-⭐ = melhor opção pela ordem Fortaleza, Mossoró, Juazeiro, Natal · Mossoró: nenhum voo à venda · 123milhas, Zupper não responderam
+⭐ = melhor opção pela ordem Fortaleza, Mossoró, Juazeiro, Natal · o Google pediu verificação nesta busca · 123milhas, Viaza, Zupper não responderam
 
 Telegram: TELEGRAM_ENVIADO
 
