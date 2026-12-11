@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-11 04:21",
+  "quando": "2026-12-11 05:21",
   "alerta": null,
   "ordem": [
    "FOR",
@@ -65,7 +65,7 @@
   "fontes": {
    "Google": {
     "buscas": 19,
-    "voos": 429,
+    "voos": 430,
     "conferidos": 11,
     "ofertas": 11,
     "bloqueio": null,
@@ -79,15 +79,15 @@
      "lidas": 11
     },
     "sem_preco": {},
-    "seg": 42
-   },
-   "Vai de Promo": {
-    "buscas": 8,
-    "com_voo": 7
+    "seg": 46
    },
    "MaxMilhas": {
     "buscas": 9,
-    "com_voo": 9
+    "com_voo": 8
+   },
+   "Vai de Promo": {
+    "buscas": 8,
+    "com_voo": 8
    },
    "Zupper": {
     "buscas": 8,
@@ -106,7 +106,7 @@
   },
   "mossoro": {
    "buscas": 1,
-   "voos": 3
+   "voos": 0
   },
   "taxa_mala": {
    "Gol": 152,
@@ -162,7 +162,7 @@
   "momento": {
    "sinal": "acompanhar",
    "motivos": [
-    "R$64 acima da média de 7 dias (R$397)",
+    "R$63 acima da média de 7 dias (R$398)",
     "para o Google, preço baixo (a rota costuma ficar entre R$600 e R$2.850)",
     "R$111 acima do alvo (R$350)"
    ]
@@ -953,7 +953,7 @@
   "d": "2027-02-20",
   "dia": "sáb 20/02",
   "ne": "NAT",
-  "pp": 1139,
+  "pp": 795,
   "conf": false
  },
  {
@@ -1090,15 +1090,6 @@
   "ne": "NAT",
   "pp": 976,
   "conf": false
- },
- {
-  "tipo": "celula",
-  "serie": "h.depois",
-  "d": "2027-02-25",
-  "dia": "qui 25/02",
-  "ne": "MVF",
-  "pp": 1431,
-  "conf": true
  },
  {
   "tipo": "celula",
