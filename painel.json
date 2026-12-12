@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-12 19:22",
+  "quando": "2026-12-12 20:21",
   "alerta": null,
   "ordem": [
    "FOR",
@@ -65,13 +65,13 @@
   "fontes": {
    "Google": {
     "buscas": 19,
-    "voos": 388,
+    "voos": 410,
     "conferidos": 11,
     "ofertas": 11,
     "bloqueio": null,
     "listas": {
-     "vazias": 1,
-     "repetidas": 4,
+     "vazias": 0,
+     "repetidas": 1,
      "exemplo": "dos | Pesquisa de voo | Só ida | 1 | Econômica | Fortaleza FOR · Mossoró MVF · Juazeiro do Norte JDO · Natal NAT | São Paulo GRU CGH · Campinas VCP | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca |  @ /travel/flights/search"
     },
     "diretos": {
@@ -79,7 +79,7 @@
      "lidas": 11
     },
     "sem_preco": {},
-    "seg": 88
+    "seg": 45
    },
    "MaxMilhas": {
     "buscas": 9,
@@ -840,7 +840,7 @@
   "d": "2027-02-16",
   "dia": "ter 16/02",
   "ne": "FOR",
-  "pp": 497,
+  "pp": 502,
   "conf": true
  },
  {
@@ -894,7 +894,7 @@
   "d": "2027-02-18",
   "dia": "qui 18/02",
   "ne": "JDO",
-  "pp": 416,
+  "pp": 426,
   "conf": true
  },
  {
@@ -904,15 +904,6 @@
   "dia": "qui 18/02",
   "ne": "FOR",
   "pp": 610,
-  "conf": false
- },
- {
-  "tipo": "celula",
-  "serie": "h.depois",
-  "d": "2027-02-18",
-  "dia": "qui 18/02",
-  "ne": "NAT",
-  "pp": 1516,
   "conf": false
  },
  {
@@ -948,7 +939,7 @@
   "d": "2027-02-20",
   "dia": "sáb 20/02",
   "ne": "FOR",
-  "pp": 497,
+  "pp": 502,
   "conf": true
  },
  {
@@ -993,8 +984,8 @@
   "d": "2027-02-22",
   "dia": "seg 22/02",
   "ne": "FOR",
-  "pp": 665,
-  "conf": false
+  "pp": 502,
+  "conf": true
  },
  {
   "tipo": "celula",
@@ -1011,7 +1002,34 @@
   "d": "2027-02-22",
   "dia": "seg 22/02",
   "ne": "NAT",
-  "pp": 795,
+  "pp": 1037,
+  "conf": false
+ },
+ {
+  "tipo": "celula",
+  "serie": "h.depois",
+  "d": "2027-02-23",
+  "dia": "ter 23/02",
+  "ne": "FOR",
+  "pp": 605,
+  "conf": false
+ },
+ {
+  "tipo": "celula",
+  "serie": "h.depois",
+  "d": "2027-02-23",
+  "dia": "ter 23/02",
+  "ne": "JDO",
+  "pp": 665,
+  "conf": false
+ },
+ {
+  "tipo": "celula",
+  "serie": "h.depois",
+  "d": "2027-02-23",
+  "dia": "ter 23/02",
+  "ne": "NAT",
+  "pp": 966,
   "conf": false
  },
  {
@@ -1102,7 +1120,7 @@
   "dia": "sáb 27/02",
   "ne": "JDO",
   "pp": 431,
-  "conf": true
+  "conf": false
  },
  {
   "tipo": "celula",
