@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-12 04:21",
+  "quando": "2026-12-12 05:21",
   "alerta": "🔥 Hora de comprar: H, volta R$349 (alvo R$350)\nCom 7+ dias de antecedência, dá para desistir em até 24 h sem custo (ANAC). Prefira emissão imediata.",
   "ordem": [
    "FOR",
@@ -65,7 +65,7 @@
   "fontes": {
    "Google": {
     "buscas": 19,
-    "voos": 414,
+    "voos": 421,
     "conferidos": 11,
     "ofertas": 11,
     "bloqueio": null,
@@ -75,15 +75,15 @@
      "exemplo": null
     },
     "diretos": {
-     "telas": 10,
-     "lidas": 10
+     "telas": 11,
+     "lidas": 11
     },
     "sem_preco": {},
-    "seg": 52
+    "seg": 40
    },
    "MaxMilhas": {
     "buscas": 9,
-    "com_voo": 9
+    "com_voo": 8
    },
    "Zupper": {
     "buscas": 8,
@@ -107,7 +107,7 @@
   },
   "mossoro": {
    "buscas": 1,
-   "voos": 1
+   "voos": 0
   },
   "taxa_mala": {
    "Gol": 119,
@@ -711,15 +711,6 @@
  {
   "tipo": "celula",
   "serie": "h.depois",
-  "d": "2027-02-11",
-  "dia": "qui 11/02",
-  "ne": "MVF",
-  "pp": 1069,
-  "conf": true
- },
- {
-  "tipo": "celula",
-  "serie": "h.depois",
   "d": "2027-02-12",
   "dia": "sex 12/02",
   "ne": "NAT",
@@ -777,7 +768,7 @@
   "d": "2027-02-14",
   "dia": "dom 14/02",
   "ne": "FOR",
-  "pp": 503,
+  "pp": 471,
   "conf": true
  },
  {
@@ -939,7 +930,7 @@
   "d": "2027-02-20",
   "dia": "sáb 20/02",
   "ne": "FOR",
-  "pp": 471,
+  "pp": 503,
   "conf": true
  },
  {
