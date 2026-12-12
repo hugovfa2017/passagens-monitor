@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-12 07:22",
+  "quando": "2026-12-12 08:09",
   "alerta": null,
   "ordem": [
    "FOR",
@@ -65,29 +65,29 @@
   "fontes": {
    "Google": {
     "buscas": 19,
-    "voos": 370,
+    "voos": 398,
     "conferidos": 11,
-    "ofertas": 11,
+    "ofertas": 12,
     "bloqueio": null,
     "listas": {
-     "vazias": 2,
-     "repetidas": 6,
+     "vazias": 1,
+     "repetidas": 1,
      "exemplo": "dos | Pesquisa de voo | Só ida | 1 | Econômica | Fortaleza FOR · Mossoró MVF · Juazeiro do Norte JDO · Natal NAT | São Paulo GRU CGH · Campinas VCP | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca |  @ /travel/flights/search"
     },
     "diretos": {
-     "telas": 11,
-     "lidas": 11
+     "telas": 12,
+     "lidas": 12
     },
     "sem_preco": {},
-    "seg": 96
+    "seg": 95
    },
    "MaxMilhas": {
-    "buscas": 9,
+    "buscas": 10,
     "com_voo": 9
    },
    "Zupper": {
-    "buscas": 8,
-    "com_voo": 8
+    "buscas": 9,
+    "com_voo": 9
    },
    "123milhas": {
     "buscas": 4,
@@ -107,11 +107,11 @@
   },
   "mossoro": {
    "buscas": 1,
-   "voos": 2
+   "voos": 0
   },
   "taxa_mala": {
    "Gol": 136,
-   "LATAM": 121
+   "LATAM": 146
   },
   "grupos": [
    {
@@ -158,10 +158,6 @@
   },
   "fora": null,
   "historico": [
-   [
-    "2026-11-28 06:25",
-    340
-   ],
    [
     "2026-11-28 07:25",
     334
@@ -794,11 +790,29 @@
  {
   "tipo": "celula",
   "serie": "h.depois",
-  "d": "2027-02-14",
-  "dia": "dom 14/02",
-  "ne": "MVF",
-  "pp": 1104,
-  "conf": true
+  "d": "2027-02-15",
+  "dia": "seg 15/02",
+  "ne": "FOR",
+  "pp": 610,
+  "conf": false
+ },
+ {
+  "tipo": "celula",
+  "serie": "h.depois",
+  "d": "2027-02-15",
+  "dia": "seg 15/02",
+  "ne": "JDO",
+  "pp": 678,
+  "conf": false
+ },
+ {
+  "tipo": "celula",
+  "serie": "h.depois",
+  "d": "2027-02-15",
+  "dia": "seg 15/02",
+  "ne": "NAT",
+  "pp": 1191,
+  "conf": false
  },
  {
   "tipo": "celula",
@@ -878,7 +892,7 @@
   "d": "2027-02-18",
   "dia": "qui 18/02",
   "ne": "NAT",
-  "pp": 795,
+  "pp": 1068,
   "conf": false
  },
  {
@@ -923,7 +937,7 @@
   "d": "2027-02-20",
   "dia": "sáb 20/02",
   "ne": "NAT",
-  "pp": 663,
+  "pp": 650,
   "conf": false
  },
  {
@@ -968,7 +982,7 @@
   "d": "2027-02-22",
   "dia": "seg 22/02",
   "ne": "FOR",
-  "pp": 488,
+  "pp": 503,
   "conf": true
  },
  {
@@ -1014,6 +1028,33 @@
   "dia": "ter 23/02",
   "ne": "NAT",
   "pp": 964,
+  "conf": false
+ },
+ {
+  "tipo": "celula",
+  "serie": "h.depois",
+  "d": "2027-02-24",
+  "dia": "qua 24/02",
+  "ne": "FOR",
+  "pp": 455,
+  "conf": true
+ },
+ {
+  "tipo": "celula",
+  "serie": "h.depois",
+  "d": "2027-02-24",
+  "dia": "qua 24/02",
+  "ne": "JDO",
+  "pp": 678,
+  "conf": false
+ },
+ {
+  "tipo": "celula",
+  "serie": "h.depois",
+  "d": "2027-02-24",
+  "dia": "qua 24/02",
+  "ne": "NAT",
+  "pp": 795,
   "conf": false
  },
  {
@@ -1105,23 +1146,5 @@
   "ne": "JDO",
   "pp": 388,
   "conf": true
- },
- {
-  "tipo": "celula",
-  "serie": "h.depois",
-  "d": "2027-02-28",
-  "dia": "dom 28/02",
-  "ne": "FOR",
-  "pp": 503,
-  "conf": false
- },
- {
-  "tipo": "celula",
-  "serie": "h.depois",
-  "d": "2027-02-28",
-  "dia": "dom 28/02",
-  "ne": "NAT",
-  "pp": 1399,
-  "conf": false
  }
 ]
