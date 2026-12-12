@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-12 09:21",
+  "quando": "2026-12-12 10:23",
   "alerta": null,
   "ordem": [
    "FOR",
@@ -65,31 +65,29 @@
   "fontes": {
    "Google": {
     "buscas": 19,
-    "voos": 421,
+    "voos": 392,
     "conferidos": 11,
-    "ofertas": 11,
+    "ofertas": 10,
     "bloqueio": null,
     "listas": {
-     "vazias": 0,
-     "repetidas": 2,
+     "vazias": 1,
+     "repetidas": 5,
      "exemplo": "dos | Pesquisa de voo | Só ida | 1 | Econômica | Fortaleza FOR · Mossoró MVF · Juazeiro do Norte JDO · Natal NAT | São Paulo GRU CGH · Campinas VCP | Filtros | Todos os filtros | Escalas | Companhias aéreas | Bagagens | Preço | Horários | Emissões | Aeroportos de conexão | Duração | Resultados da busca |  @ /travel/flights/search"
     },
     "diretos": {
      "telas": 11,
-     "lidas": 11
+     "lidas": 10
     },
-    "sem_preco": {},
-    "seg": 51
+    "sem_preco": {
+     "a lista não abriu": 1
+    },
+    "seg": 168
    },
    "MaxMilhas": {
     "buscas": 9,
     "com_voo": 8
    },
    "Zupper": {
-    "buscas": 8,
-    "com_voo": 8
-   },
-   "Viaza": {
     "buscas": 8,
     "com_voo": 8
    },
@@ -102,6 +100,11 @@
     "buscas": 4,
     "com_voo": 0,
     "pulado": true
+   },
+   "Viaza": {
+    "buscas": 4,
+    "com_voo": 0,
+    "pulado": true
    }
   },
   "mossoro": {
@@ -110,7 +113,7 @@
   },
   "taxa_mala": {
    "Gol": 132,
-   "LATAM": 140
+   "LATAM": 121
   },
   "grupos": [
    {
@@ -139,9 +142,9 @@
    "saida": "03:20",
    "chegada": "06:25",
    "tipo": "direto",
-   "pp": 381,
-   "vend": "Viaza",
-   "link": "https://www.viaza.com.br/busca/passagens/ow/jdo/gru?p=1-0-0&dd=2027-02-28",
+   "pp": 388,
+   "vend": "CIA LATAM",
+   "link": "https://www.google.com/travel/flights/booking?tfs=CBwQAhptEgoyMDI3LTAyLTI4IiAKA0pETxIKMjAyNy0wMi0yOBoDR1JVKgJMQTIEMzg4OWoHCAESA0ZPUmoHCAESA01WRmoHCAESA0pET2oHCAESA05BVHIHCAESA0dSVXIHCAESA0NHSHIHCAESA1ZDUEABSAFwAYIBCwj___________8BmAEC&hl=pt-BR&gl=BR&curr=BRL",
    "dia": "dom 28/02"
   },
   "mais_barata": null,
@@ -150,17 +153,13 @@
   "momento": {
    "sinal": "acompanhar",
    "motivos": [
-    "R$59 acima do menor de 7 dias (R$322)",
+    "R$66 acima do menor de 7 dias (R$322)",
     "para o Google, preço baixo (a rota costuma ficar entre R$730 e R$2.550)",
-    "R$31 acima do alvo (R$350)"
+    "R$38 acima do alvo (R$350)"
    ]
   },
   "fora": null,
   "historico": [
-   [
-    "2026-11-28 07:25",
-    334
-   ],
    [
     "2026-11-28 09:23",
     350
@@ -652,6 +651,10 @@
    [
     "2026-12-12 09:21",
     381
+   ],
+   [
+    "2026-12-12 10:23",
+    388
    ]
   ]
  },
@@ -662,7 +665,7 @@
   "dia": "qua 10/02",
   "ne": "JDO",
   "pp": 449,
-  "conf": false
+  "conf": true
  },
  {
   "tipo": "celula",
@@ -769,8 +772,8 @@
   "d": "2027-02-14",
   "dia": "dom 14/02",
   "ne": "FOR",
-  "pp": 471,
-  "conf": true
+  "pp": 605,
+  "conf": false
  },
  {
   "tipo": "celula",
@@ -841,7 +844,7 @@
   "d": "2027-02-16",
   "dia": "ter 16/02",
   "ne": "JDO",
-  "pp": 678,
+  "pp": 679,
   "conf": false
  },
  {
@@ -931,7 +934,7 @@
   "d": "2027-02-20",
   "dia": "sáb 20/02",
   "ne": "FOR",
-  "pp": 503,
+  "pp": 471,
   "conf": true
  },
  {
@@ -985,7 +988,7 @@
   "d": "2027-02-22",
   "dia": "seg 22/02",
   "ne": "FOR",
-  "pp": 481,
+  "pp": 471,
   "conf": true
  },
  {
@@ -1057,7 +1060,7 @@
   "d": "2027-02-24",
   "dia": "qua 24/02",
   "ne": "NAT",
-  "pp": 795,
+  "pp": 1068,
   "conf": false
  },
  {
@@ -1066,7 +1069,7 @@
   "d": "2027-02-25",
   "dia": "qui 25/02",
   "ne": "JDO",
-  "pp": 381,
+  "pp": 388,
   "conf": true
  },
  {
@@ -1102,7 +1105,7 @@
   "d": "2027-02-26",
   "dia": "sex 26/02",
   "ne": "FOR",
-  "pp": 503,
+  "pp": 455,
   "conf": true
  },
  {
@@ -1117,37 +1120,10 @@
  {
   "tipo": "celula",
   "serie": "h.depois",
-  "d": "2027-02-27",
-  "dia": "sáb 27/02",
-  "ne": "JDO",
-  "pp": 426,
-  "conf": false
- },
- {
-  "tipo": "celula",
-  "serie": "h.depois",
-  "d": "2027-02-27",
-  "dia": "sáb 27/02",
-  "ne": "FOR",
-  "pp": 610,
-  "conf": false
- },
- {
-  "tipo": "celula",
-  "serie": "h.depois",
-  "d": "2027-02-27",
-  "dia": "sáb 27/02",
-  "ne": "NAT",
-  "pp": 1395,
-  "conf": false
- },
- {
-  "tipo": "celula",
-  "serie": "h.depois",
   "d": "2027-02-28",
   "dia": "dom 28/02",
   "ne": "JDO",
-  "pp": 381,
+  "pp": 388,
   "conf": true
  },
  {
