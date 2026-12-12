@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-12 02:18",
+  "quando": "2026-12-12 03:18",
   "alerta": "🔥 Hora de comprar: H, volta R$349 (alvo R$350)\nCom 7+ dias de antecedência, dá para desistir em até 24 h sem custo (ANAC). Prefira emissão imediata.",
   "ordem": [
    "FOR",
@@ -73,7 +73,7 @@
    },
    "MaxMilhas": {
     "buscas": 2,
-    "com_voo": 2
+    "com_voo": 1
    },
    "Zupper": {
     "buscas": 1,
@@ -94,7 +94,7 @@
   },
   "mossoro": {
    "buscas": 1,
-   "voos": 5
+   "voos": 0
   },
   "taxa_mala": {
    "Gol": 119,
@@ -648,15 +648,6 @@
   "dia": "dom 28/02",
   "ne": "JDO",
   "pp": 349,
-  "conf": true
- },
- {
-  "tipo": "celula",
-  "serie": "h.depois",
-  "d": "2027-02-28",
-  "dia": "dom 28/02",
-  "ne": "MVF",
-  "pp": 650,
   "conf": true
  }
 ]
