@@ -2,7 +2,7 @@
  {
   "tipo": "resumo",
   "versao": 2,
-  "quando": "2026-12-11 22:18",
+  "quando": "2026-12-11 23:18",
   "alerta": null,
   "ordem": [
    "FOR",
@@ -73,13 +73,9 @@
    },
    "MaxMilhas": {
     "buscas": 2,
-    "com_voo": 1
+    "com_voo": 2
    },
    "Vai de Promo": {
-    "buscas": 1,
-    "com_voo": 1
-   },
-   "Zupper": {
     "buscas": 1,
     "com_voo": 1
    },
@@ -90,16 +86,17 @@
    "Viaza": {
     "buscas": 1,
     "com_voo": 0
+   },
+   "Zupper": {
+    "buscas": 1,
+    "com_voo": 0
    }
   },
   "mossoro": {
    "buscas": 1,
-   "voos": 0
+   "voos": 3
   },
-  "taxa_mala": {
-   "Gol": 119,
-   "LATAM": 75
-  },
+  "taxa_mala": {},
   "grupos": [
    {
     "id": "h",
@@ -127,9 +124,9 @@
    "saida": "03:20",
    "chegada": "06:25",
    "tipo": "direto",
-   "pp": 389,
-   "vend": "Zupper",
-   "link": "https://www.zupper.com.br/resultados?type=oneWay&adultQty=1&childrenQty=0&infantQty=0&onlyBusinessClass=false&slices=%5B%7B%22originAirport%22%3A%22JDO%22%2C%22destinationAirport%22%3A%22GRU%22%2C%22departureDate%22%3A%222027-02-28%22%7D%5D",
+   "pp": 403,
+   "vend": "Vai de Promo",
+   "link": "https://www.vaidepromo.com.br/passagens-aereas/pesquisa/JDOGRU270228/1/0/0/Y/",
    "dia": "dom 28/02"
   },
   "mais_barata": null,
@@ -138,8 +135,8 @@
   "momento": {
    "sinal": "acompanhar",
    "motivos": [
-    "R$67 acima do menor de 7 dias (R$322)",
-    "R$39 acima do alvo (R$350)"
+    "R$81 acima do menor de 7 dias (R$322)",
+    "R$53 acima do alvo (R$350)"
    ]
   },
   "fora": null,
@@ -635,8 +632,21 @@
    [
     "2026-12-11 22:18",
     389
+   ],
+   [
+    "2026-12-11 23:18",
+    403
    ]
   ]
+ },
+ {
+  "tipo": "celula",
+  "serie": "h.depois",
+  "d": "2027-02-25",
+  "dia": "qui 25/02",
+  "ne": "MVF",
+  "pp": 877,
+  "conf": true
  },
  {
   "tipo": "celula",
@@ -644,7 +654,7 @@
   "d": "2027-02-28",
   "dia": "dom 28/02",
   "ne": "JDO",
-  "pp": 389,
+  "pp": 403,
   "conf": true
  }
 ]
