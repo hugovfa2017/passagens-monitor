@@ -1,25 +1,19 @@
-# Passagens: última busca em 2026-12-12 17:22
+# Passagens: última busca em 2026-12-12 18:18
 
-✈️ Passagens · sáb 12/12, 17:22
+✈️ Passagens · sáb 12/12, 18:18
 Preço por pessoa, sem mala, conferido nesta busca.
-↘️ H, volta −R$7
+📈 H, volta +R$8
 
 🧍 H
 Volta · 10 a 28/02
-⭐ R$381 · dom 28/02 · LATAM 3889, direto
-└ 03h20 Juazeiro → 06h25 Guarulhos · Viaza
-🟡 Acompanhar: R$59 acima do menor de 7 dias (R$322) · para o Google, preço baixo (a rota costuma ficar entre R$730 e R$2.550) · R$31 acima do alvo (R$350)
-🔗 Todas até R$450 nesta busca (6), da mais barata:
-• R$381 · qui 25/02 · 03h20 Juazeiro → 06h25 Guarulhos · LATAM 3889, direto · clique aqui (Viaza)
-⭐ R$381 · dom 28/02 · 03h20 Juazeiro → 06h25 Guarulhos · LATAM 3889, direto · clique aqui (Viaza)
-• R$401 · qui 18/02 · 18h55 Juazeiro → 22h10 Guarulhos · Gol 1579, direto · clique aqui (Viaza)
-• R$426 · sex 19/02 · 03h20 Juazeiro → 06h25 Guarulhos · LATAM 3889, direto · clique aqui (LATAM)
-• R$426 · dom 21/02 · 03h20 Juazeiro → 06h25 Guarulhos · LATAM 3889, direto · clique aqui (LATAM)
-• R$426 · sáb 27/02 · 03h20 Juazeiro → 06h25 Guarulhos · LATAM 3889, direto · clique aqui (LATAM)
-📅 Outras datas conferidas: ter 16/02 R$480 (Fortaleza) · sáb 20/02 R$480 (Fortaleza) · sex 26/02 R$480 (Fortaleza) · qua 24/02 R$495 (Fortaleza)
-Outras datas, preço ainda não conferido: qua 10/02 R$434 · dom 14/02 R$605
+⭐ R$389 · dom 28/02 · LATAM 3889, direto
+└ 03h20 Juazeiro → 06h25 Guarulhos · Zupper
+🟡 Acompanhar: R$67 acima do menor de 7 dias (R$322) · R$39 acima do alvo (R$350)
+🔗 Todas até R$450 nesta busca (1), da mais barata:
+⭐ R$389 · dom 28/02 · 03h20 Juazeiro → 06h25 Guarulhos · LATAM 3889, direto · clique aqui (Zupper)
+📅 Outras datas conferidas: qui 25/02 R$944 (Mossoró)
 
-⭐ = melhor opção pela ordem Fortaleza, Mossoró, Juazeiro, Natal · Mossoró: nenhum voo à venda · 🧳 mala de 23 kg: +R$121 a R$132 por trecho · 123milhas, Vai de Promo não responderam
+⭐ = melhor opção pela ordem Fortaleza, Mossoró, Juazeiro, Natal · 🧳 mala de 23 kg: +R$119 a R$121 por trecho · o Google pediu verificação nesta busca · 123milhas, Vai de Promo, Viaza não responderam
 
 Telegram: TELEGRAM_ENVIADO
 
