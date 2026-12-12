@@ -1,6 +1,6 @@
-# Passagens: última busca em 2026-12-12 03:18
+# Passagens: última busca em 2026-12-12 04:21
 
-✈️ Passagens · sáb 12/12, 03:18
+✈️ Passagens · sáb 12/12, 04:21
 Preço por pessoa, sem mala, conferido nesta busca.
 🔥 Hora de comprar: H, volta R$349 (alvo R$350)
 Com 7+ dias de antecedência, dá para desistir em até 24 h sem custo (ANAC). Prefira emissão imediata.
@@ -10,10 +10,15 @@ Volta · 10 a 28/02
 ⭐ ✅ R$349 · dom 28/02 · LATAM 3889, direto
 └ 03h20 Juazeiro → 06h25 Guarulhos · Zupper
 🟢 Bom momento: abaixo do alvo de R$350
-🔗 Todas até R$450 nesta busca (1), da mais barata:
+🔗 Todas até R$450 nesta busca (4), da mais barata:
+• R$349 · qui 25/02 · 03h20 Juazeiro → 06h25 Guarulhos · LATAM 3889, direto · clique aqui (Zupper)
 ⭐ R$349 · dom 28/02 · 03h20 Juazeiro → 06h25 Guarulhos · LATAM 3889, direto · clique aqui (Zupper)
+• R$426 · qui 18/02 · 18h55 Juazeiro → 22h10 Guarulhos · Gol 1579, direto · clique aqui (Gol)
+• R$426 · dom 21/02 · 18h30 Juazeiro → 21h35 Guarulhos · LATAM 4687, direto · clique aqui (LATAM)
+📅 Outras datas conferidas: qua 24/02 R$452 (Fortaleza) · ter 16/02 R$471 (Fortaleza) · sáb 20/02 R$471 (Fortaleza) · seg 22/02 R$471 (Fortaleza)
+Outras datas, preço ainda não conferido: sáb 27/02 R$426 · qua 10/02 R$449
 
-⭐ = melhor opção pela ordem Fortaleza, Mossoró, Juazeiro, Natal · Mossoró: nenhum voo à venda · 🧳 mala de 23 kg: +R$66 a R$119 por trecho · o Google pediu verificação nesta busca · 123milhas, Vai de Promo, Viaza não responderam
+⭐ = melhor opção pela ordem Fortaleza, Mossoró, Juazeiro, Natal · 🧳 mala de 23 kg: +R$119 a R$124 por trecho · 123milhas, Vai de Promo, Viaza não responderam
 
 Telegram: TELEGRAM_ENVIADO
 
